@@ -1,0 +1,59 @@
+name: Aktualizácia cien
+
+on:
+  schedule:
+    - cron: '41 */5 * * *'   # každých 5 hodín
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write   # uloženie data/
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - name: Testy
+        run: npm test
+      - name: Čerstvé ceny
+        env:
+          VEREJNE: '1'
+        run: node scripts/aktualizuj.mjs
+      - name: Stavba stránky
+        run: node scripts/stranka.mjs
+      - name: Uložiť ceny
+        run: |
+          git config user.name "stender-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          node scripts/save-data.mjs
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,6 @@
+{"products":[
+{"handle":"columbia-puffect-jacket-black","title":"Columbia Puffect Jacket Black","vendor":"Columbia","product_type":"apparel","body_html":"<p>Insulated.</p>","tags":["department-Men","color-black"],"options":[{"name":"size"}],"images":[{"src":"https://cdn.shopify.com/a.png?v=1"}],
+ "variants":[{"option1":"Small","price":"80.00","compare_at_price":"160.00","available":true},{"option1":"X-Large","price":"80.00","compare_at_price":"160.00","available":false},{"option1":"2XL","price":"95.00","compare_at_price":"160.00","available":true}]},
+{"handle":"sold-out","title":"Hoodie","vendor":"Obey","product_type":"Apparel","body_html":"","tags":[],"options":[{"name":"Size"}],"images":[{"src":"https://x.test/b.png"}],"variants":[{"option1":"M","price":"30","compare_at_price":"60","available":false}]},
+{"handle":"mug","title":"Titanium Mug","vendor":"Snow Peak","product_type":"Non Apparel","body_html":"","tags":[],"options":[],"images":[{"src":"https://x.test/c.png"}],"variants":[{"price":"10","compare_at_price":"40","available":true}]}
+]}

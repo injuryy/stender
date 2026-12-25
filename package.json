@@ -1,0 +1,11 @@
+{
+  "name": "oblecenie",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "aktualizuj": "node scripts/aktualizuj.mjs",
+    "over": "node scripts/over.mjs",
+    "test": "node --test test/*.test.mjs"
+  }
+}

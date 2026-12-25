@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#ffffff">
+<title>Štender</title>
+<link rel="icon" href="ikona.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<svg class="sprite" aria-hidden="true">
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20.3 4.6 13a4.9 4.9 0 0 1 0-7 4.9 4.9 0 0 1 7 0l.4.5.4-.5a4.9 4.9 0 0 1 7 0 4.9 4.9 0 0 1 0 7z"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+  <symbol id="i-filter" viewBox="0 0 24 24"><path d="M3 7h9m6 0h3M3 17h3m6 0h9"/><circle cx="15" cy="7" r="2.6"/><circle cx="9" cy="17" r="2.6"/></symbol>
+  <symbol id="i-left" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+  <symbol id="i-right" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+  <symbol id="i-out" viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></symbol>
+  <symbol id="i-hanger" viewBox="0 0 64 40"><path d="M27 8a5 5 0 1 1 7 4.6C32.5 13.5 32 14.5 32 17l25 14c3 2 2 6-2 6H9c-4 0-5-4-2-6l25-14"/></symbol>
+</svg>
+<a class="skip" href="#obsah">Preskočiť na obsah</a>
+<header class="top" id="top">
+  <div class="top-in">
+    <a class="logo" href="./" aria-label="Štender, úvod">Štender</a>
+    <nav class="nav" id="nav" aria-label="Hlavné oddelenia"></nav>
+    <form class="search" id="search" role="search" action="ponuky">
+      <svg class="ico" aria-hidden="true"><use href="#i-search"/></svg>
+      <input type="search" name="q" id="q" placeholder="Značka alebo kus" aria-label="Hľadať značku alebo kus" autocomplete="off" maxlength="80">
+    </form>
+    <a class="favlink" id="favlink" href="oblubene"><svg class="ico" aria-hidden="true"><use href="#i-heart"/></svg><span id="favcount"></span></a>
+  </div>
+</header>
+<main id="obsah" tabindex="-1"><noscript>Štender potrebuje zapnutý JavaScript.</noscript></main>
+<footer class="foot" id="foot"></footer>
+<div class="sr" id="live" role="status" aria-live="polite"></div>
+</body>
+</html>

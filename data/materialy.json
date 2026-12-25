@@ -44,6 +44,7 @@
  "uskees:5005-coriander-twill-workwear-pants": [
   "bavlna"
  ],
+ "uskees:5016-charcoal-twill-commuter-pants": [],
  "careofcarl:tiger-of-sweden-des-jeans-ecru-2": [
   "bavlna"
  ],
@@ -987,7 +988,6 @@
  "bushman:kupacie-kratasy-gao-green": [
   "polyester"
  ],
- "bushman:tricko-malia-ii-blue": [],
  "bushman:mikina-lambert-dark-khaki": [
   "bavlna"
  ],
@@ -1052,5 +1052,8 @@
  "sportrysy:rossignol-outerlimits-insulated-ski-jacket-w-pale-lilac": [
   "nylon"
  ],
- "uskees:5016-charcoal-twill-commuter-pants": []
+ "bushman:topanky-paws-blue": [
+  "bavlna",
+  "ľan"
+ ]
 }

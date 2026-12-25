@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T19:30:41.304Z",
+ "updatedAt": "2026-12-25T19:32:26.316Z",
  "shops": [
   {
    "id": "cultizm",
@@ -8,7 +8,7 @@
    "shipsToSk": true,
    "shippingNote": "Ceny sú pre Slovensko, poštovné ukáže košík.",
    "trust": "Nemecký obchod z Münsteru, špecialista na denim.",
-   "checkedAt": "2026-12-25T19:30:13.378Z",
+   "checkedAt": "2026-12-25T19:31:59.541Z",
    "status": "ok",
    "error": null
   },
@@ -19,7 +19,7 @@
    "shipsToSk": true,
    "shippingNote": "Posiela z Británie. Clo je podľa obchodu zaplatené, poštovné ukáže košík.",
    "trust": "Vlastný obchod značky pracovného oblečenia. Číslo firmy sme nenašli, over si ho pred nákupom.",
-   "checkedAt": "2026-12-25T19:30:12.807Z",
+   "checkedAt": "2026-12-25T19:31:59.376Z",
    "status": "ok",
    "error": null
   },
@@ -30,7 +30,7 @@
    "shipsToSk": true,
    "shippingNote": "Doručuje do celej EÚ, poštovné ukáže košík.",
    "trust": "Care of Carl AB, Borås, Švédsko, č. 556800-5739, vrátenie 14 dní.",
-   "checkedAt": "2026-12-25T19:30:29.793Z",
+   "checkedAt": "2026-12-25T19:32:16.735Z",
    "status": "ok",
    "error": null
   },
@@ -41,7 +41,7 @@
    "shipsToSk": true,
    "shippingNote": "Zásielkovňa 3,99 €, od 200 € zadarmo.",
    "trust": "Footshop a.s., Praha, IČO 14027348, slovenský obchod, predajňa v Bratislave.",
-   "checkedAt": "2026-12-25T19:30:24.626Z",
+   "checkedAt": "2026-12-25T19:32:12.068Z",
    "status": "ok",
    "error": null
   },
@@ -52,7 +52,7 @@
    "shipsToSk": true,
    "shippingNote": "Slovensko je v zozname krajín, poštovné ukáže košík.",
    "trust": "skatedeluxe GmbH, HRB 514731 Jena, DIČ DE319570125, vrátenie 30 dní.",
-   "checkedAt": "2026-12-25T19:30:23.943Z",
+   "checkedAt": "2026-12-25T19:32:10.988Z",
    "status": "ok",
    "error": null
   },
@@ -63,7 +63,7 @@
    "shipsToSk": true,
    "shippingNote": "Slovenská verzia obchodu, poštovné ukáže košík.",
    "trust": "Vlastný obchod značky: EDWIN Europe GmbH, HRB 705371 Freiburg.",
-   "checkedAt": "2026-12-25T19:30:14.759Z",
+   "checkedAt": "2026-12-25T19:32:01.218Z",
    "status": "ok",
    "error": null
   },
@@ -74,7 +74,7 @@
    "shipsToSk": true,
    "shippingNote": "Packeta 3,99 €, od 40 € zadarmo.",
    "trust": "Vlastný obchod českej značky: STIGMA DISTRIBUTION, s.r.o., Plzeň, IČO 25206338, vrátenie 30 dní.",
-   "checkedAt": "2026-12-25T19:30:24.061Z",
+   "checkedAt": "2026-12-25T19:32:10.124Z",
    "status": "ok",
    "error": null
   },
@@ -85,7 +85,7 @@
    "shipsToSk": true,
    "shippingNote": "Slovenský obchod v EUR, poštovné ukáže košík.",
    "trust": "Vlastný obchod českej značky, IČO 27719278.",
-   "checkedAt": "2026-12-25T19:30:41.245Z",
+   "checkedAt": "2026-12-25T19:32:26.216Z",
    "status": "ok",
    "error": null
   },
@@ -96,7 +96,7 @@
    "shipsToSk": true,
    "shippingNote": "Slovenský obchod, poštovné ukáže košík.",
    "trust": "Vlastný obchod značky, Bratislava, IČO 51704501.",
-   "checkedAt": "2026-12-25T19:30:36.135Z",
+   "checkedAt": "2026-12-25T19:32:24.192Z",
    "status": "ok",
    "error": null
   },
@@ -107,7 +107,7 @@
    "shipsToSk": true,
    "shippingNote": "Slovenský obchod, poštovné ukáže košík.",
    "trust": "RYSY GROUP s.r.o., Poprad, IČO 36458074, kamenné predajne.",
-   "checkedAt": "2026-12-25T19:30:38.681Z",
+   "checkedAt": "2026-12-25T19:32:26.293Z",
    "status": "ok",
    "error": null
   }
@@ -144,7 +144,7 @@
     "https://static.ftshp.digital/img/p/1/7/9/2/7/5/9/1792759-full_product.jpg"
    ],
    "url": "https://www.footshop.sk/sk/vesty/491629-the-north-face-u-nse-tech-vest-tnf-black.html",
-   "checkedAt": "2026-12-25T19:30:24.626Z"
+   "checkedAt": "2026-12-25T19:32:12.068Z"
   },
   {
    "id": "bushman:saty-runa-dark-green",
@@ -178,7 +178,7 @@
     "https://bushman.sk/content/images/product/list/90872.jpg"
    ],
    "url": "https://bushman.sk/saty-runa-dark-green/",
-   "checkedAt": "2026-12-25T19:30:36.135Z"
+   "checkedAt": "2026-12-25T19:32:24.192Z"
   },
   {
    "id": "bushman:saty-milne-dark-blue",
@@ -213,7 +213,7 @@
     "https://bushman.sk/content/images/product/list/91167.jpg"
    ],
    "url": "https://bushman.sk/saty-milne-dark-blue/",
-   "checkedAt": "2026-12-25T19:30:36.135Z"
+   "checkedAt": "2026-12-25T19:32:24.192Z"
   },
   {
    "id": "bushman:bunda-nora-dark-khaki",
@@ -246,7 +246,7 @@
     "https://bushman.sk/content/images/product/list/87634.jpg"
    ],
    "url": "https://bushman.sk/bunda-nora-dark-khaki/",
-   "checkedAt": "2026-12-25T19:30:36.135Z"
+   "checkedAt": "2026-12-25T19:32:24.192Z"
   },
   {
    "id": "bushman:mikina-devon-burgundy",
@@ -278,7 +278,7 @@
     "https://bushman.sk/content/images/product/list/89759.jpg"
    ],
    "url": "https://bushman.sk/mikina-devon-burgundy/",
-   "checkedAt": "2026-12-25T19:30:36.135Z"
+   "checkedAt": "2026-12-25T19:32:24.192Z"
   },
   {
    "id": "bushman:tricko-bitsy-white",
@@ -309,7 +309,7 @@
     "https://bushman.sk/content/images/product/list/85399.jpg"
    ],
    "url": "https://bushman.sk/tricko-bitsy-white/",
-   "checkedAt": "2026-12-25T19:30:36.135Z"
+   "checkedAt": "2026-12-25T19:32:24.192Z"
   },
   {
    "id": "bushman:topanky-trapper-grey",
@@ -340,7 +340,7 @@
     "https://bushman.sk/content/images/product/list/81184.jpg"
    ],
    "url": "https://bushman.sk/topanky-trapper-grey/",
-   "checkedAt": "2026-12-25T19:30:36.135Z"
+   "checkedAt": "2026-12-25T19:32:24.192Z"
   },
   {
    "id": "bushman:topanky-trapper-sandy-brown",
@@ -372,7 +372,7 @@
     "https://bushman.sk/content/images/product/list/81190.jpg"
    ],
    "url": "https://bushman.sk/topanky-trapper-sandy-brown/",
-   "checkedAt": "2026-12-25T19:30:36.135Z"
+   "checkedAt": "2026-12-25T19:32:24.192Z"
   },
   {
    "id": "bushman:kosela-elbert-terracotta",
@@ -403,7 +403,7 @@
     "https://bushman.sk/content/images/product/list/85877.jpg"
    ],
    "url": "https://bushman.sk/kosela-elbert-terracotta/",
-   "checkedAt": "2026-12-25T19:30:36.135Z"
+   "checkedAt": "2026-12-25T19:32:24.192Z"
   },
   {
    "id": "bushman:kosela-orion-brown",
@@ -435,7 +435,7 @@
     "https://bushman.sk/content/images/product/list/82017.jpg"
    ],
    "url": "https://bushman.sk/kosela-orion-brown/",
-   "checkedAt": "2026-12-25T19:30:36.135Z"
+   "checkedAt": "2026-12-25T19:32:24.192Z"
   },
   {
    "id": "bushman:vesta-reika-black",
@@ -466,7 +466,7 @@
     "https://bushman.sk/content/images/product/list/84531.jpg"
    ],
    "url": "https://bushman.sk/vesta-reika-black/",
-   "checkedAt": "2026-12-25T19:30:36.135Z"
+   "checkedAt": "2026-12-25T19:32:24.192Z"
   },
   {
    "id": "bushman:mikina-devon-sandy-brown",
@@ -498,7 +498,7 @@
     "https://bushman.sk/content/images/product/list/89764.jpg"
    ],
    "url": "https://bushman.sk/mikina-devon-sandy-brown/",
-   "checkedAt": "2026-12-25T19:30:36.135Z"
+   "checkedAt": "2026-12-25T19:32:24.192Z"
   },
   {
    "id": "bushman:mikina-ylva-burgundy",
@@ -530,7 +530,7 @@
     "https://bushman.sk/content/images/product/list/90875.jpg"
    ],
    "url": "https://bushman.sk/mikina-ylva-burgundy/",
-   "checkedAt": "2026-12-25T19:30:36.135Z"
+   "checkedAt": "2026-12-25T19:32:24.192Z"
   },
   {
    "id": "bushman:kosela-ortit-brown",
@@ -561,7 +561,7 @@
     "https://bushman.sk/content/images/product/list/90945.jpg"
    ],
    "url": "https://bushman.sk/kosela-ortit-brown/",
-   "checkedAt": "2026-12-25T19:30:36.135Z"
+   "checkedAt": "2026-12-25T19:32:24.192Z"
   },
   {
    "id": "careofcarl:tiger-of-sweden-des-jeans-ecru-2",
@@ -594,7 +594,7 @@
     "https://www.careofcarl.com/bilder/artiklar/28907111r.jpg?m=1743694606"
    ],
    "url": "https://www.careofcarl.com/en/tiger-of-sweden-des-jeans-ecru-2",
-   "checkedAt": "2026-12-25T19:30:29.793Z"
+   "checkedAt": "2026-12-25T19:32:16.735Z"
   },
   {
    "id": "careofcarl:les-deux-charlie-poppy-aop-short-sleeve-shirt-olive-night",
@@ -625,7 +625,7 @@
     "https://www.careofcarl.com/bilder/artiklar/30521011r.jpg?m=1771592539"
    ],
    "url": "https://www.careofcarl.com/en/les-deux-charlie-poppy-aop-short-sleeve-shirt-olive-night",
-   "checkedAt": "2026-12-25T19:30:29.793Z"
+   "checkedAt": "2026-12-25T19:32:16.735Z"
   },
   {
    "id": "bushman:tricko-natalie-ii-bsh-lime",
@@ -661,7 +661,7 @@
     "https://bushman.sk/content/images/product/list/88524.jpg"
    ],
    "url": "https://bushman.sk/tricko-natalie-ii-bsh-lime/",
-   "checkedAt": "2026-12-25T19:30:36.135Z"
+   "checkedAt": "2026-12-25T19:32:24.192Z"
   },
   {
    "id": "bushman:tricko-natalie-ii-bsh-terracotta",
@@ -697,7 +697,7 @@
     "https://bushman.sk/content/images/product/list/88526.jpg"
    ],
    "url": "https://bushman.sk/tricko-natalie-ii-bsh-terracotta/",
-   "checkedAt": "2026-12-25T19:30:36.135Z"
+   "checkedAt": "2026-12-25T19:32:24.192Z"
   },
   {
    "id": "bushman:tricko-natalie-ii-bsh-yellow",
@@ -733,7 +733,7 @@
     "https://bushman.sk/content/images/product/list/88528.jpg"
    ],
    "url": "https://bushman.sk/tricko-natalie-ii-bsh-yellow/",
-   "checkedAt": "2026-12-25T19:30:36.135Z"
+   "checkedAt": "2026-12-25T19:32:24.192Z"
   },
   {
    "id": "bushman:tricko-osire-beige",
@@ -765,7 +765,7 @@
     "https://bushman.sk/content/images/product/list/89777.jpg"
    ],
    "url": "https://bushman.sk/tricko-osire-beige/",
-   "checkedAt": "2026-12-25T19:30:36.135Z"
+   "checkedAt": "2026-12-25T19:32:24.192Z"
   },
   {
    "id": "footshop:540898",
@@ -796,7 +796,7 @@
     "https://static.ftshp.digital/img/p/1/9/2/4/4/6/2/1924462-full_product.webp"
    ],
    "url": "https://www.footshop.sk/sk/mikiny/540898-columbia-sequoia-grove-ii-printed-half-zip-black-wizard-island-tonal.html",
-   "checkedAt": "2026-12-25T19:30:24.626Z"
+   "checkedAt": "2026-12-25T19:32:12.068Z"
   },
   {
    "id": "bushman:saty-kleena-olive",
@@ -832,7 +832,7 @@
     "https://bushman.sk/content/images/product/list/89819.jpg"
    ],
    "url": "https://bushman.sk/saty-kleena-olive/",
-   "checkedAt": "2026-12-25T19:30:36.135Z"
+   "checkedAt": "2026-12-25T19:32:24.192Z"
   },
   {
    "id": "footshop:384160",
@@ -868,7 +868,7 @@
     "https://static.ftshp.digital/img/p/1/4/2/9/7/4/1/1429741-full_product.jpg"
    ],
    "url": "https://www.footshop.sk/sk/panske-vesty/384160-ftshp-silver-lining-quilted-vest-unisex-brown.html",
-   "checkedAt": "2026-12-25T19:30:24.626Z"
+   "checkedAt": "2026-12-25T19:32:12.068Z"
   },
   {
    "id": "skatedeluxe:antix-reflecta-softshell-jacket-black_p151449",
@@ -900,7 +900,7 @@
     "https://cdn.skatedeluxe.com/thumb/U1bgwuTf1tcA0-z9ac_kNePxC98=/fit-in/300x350/filters:fill(white):brightness(-4)/product/151449-6-Antix-ReflectaSoftshell.jpg?v=1"
    ],
    "url": "https://www.skatedeluxe.com/en/p/antix-reflecta-softshell-jacket-black_p151449",
-   "checkedAt": "2026-12-25T19:30:23.943Z",
+   "checkedAt": "2026-12-25T19:32:10.988Z",
    "stockUnknown": true
   },
   {
@@ -935,7 +935,7 @@
     "https://cdn.shopify.com/s/files/1/0962/3833/8388/files/Carhartt_WIP_Kander_Short_Kander_Check_Black_1463.jpg?v=1777301897&width=700"
    ],
    "url": "https://cultizm.com/products/carhartt-wip-kander-short-kander-check-black",
-   "checkedAt": "2026-12-25T19:30:13.378Z"
+   "checkedAt": "2026-12-25T19:31:59.541Z"
   },
   {
    "id": "horsefeathers:bunda-chuck-distort_z39958",
@@ -968,7 +968,7 @@
     "https://horsefeathers.b-cdn.net/data/tmp/2/8/111888_2.jpg?1721313428_1"
    ],
    "url": "https://www.horsefeathers.sk/bunda-chuck-distort_z39958/",
-   "checkedAt": "2026-12-25T19:30:24.061Z"
+   "checkedAt": "2026-12-25T19:32:10.124Z"
   },
   {
    "id": "bushman:penazenka-flipo-green-uni",
@@ -995,7 +995,7 @@
     "https://bushman.sk/content/images/product/list/88204.jpg"
    ],
    "url": "https://bushman.sk/penazenka-flipo-green-uni/",
-   "checkedAt": "2026-12-25T19:30:36.135Z"
+   "checkedAt": "2026-12-25T19:32:24.192Z"
   },
   {
    "id": "uskees:3052-coach-jacket-pastel-yellow-check",
@@ -1033,7 +1033,7 @@
     "https://cdn.shopify.com/s/files/1/0047/6921/8632/files/3052-pastel-yellow-coach-jacket-collar.jpg?v=1772183256&width=700"
    ],
    "url": "https://uskees.com/products/3052-coach-jacket-pastel-yellow-check",
-   "checkedAt": "2026-12-25T19:30:12.807Z"
+   "checkedAt": "2026-12-25T19:31:59.376Z"
   },
   {
    "id": "bushman:kratasy-oli-khaki",
@@ -1064,7 +1064,7 @@
     "https://bushman.sk/content/images/product/list/86254.jpg"
    ],
    "url": "https://bushman.sk/kratasy-oli-khaki/",
-   "checkedAt": "2026-12-25T19:30:36.135Z"
+   "checkedAt": "2026-12-25T19:32:24.192Z"
   },
   {
    "id": "uskees:3006-khaki-twill-blazer",
@@ -1102,7 +1102,7 @@
     "https://cdn.shopify.com/s/files/1/0047/6921/8632/files/3006-khaki-twill-blazer-collar.jpg?v=1776668776&width=700"
    ],
    "url": "https://uskees.com/products/3006-khaki-twill-blazer",
-   "checkedAt": "2026-12-25T19:30:12.807Z"
+   "checkedAt": "2026-12-25T19:31:59.376Z"
   },
   {
    "id": "meatfly:damska-snb-ski-bunda-meatfly-gaia-beet-red_z128795",
@@ -1132,7 +1132,7 @@
     "https://www.meatfly.sk/data/tmp/2/3/143523_2.jpg?1699029669_1"
    ],
    "url": "https://www.meatfly.sk/damska-snb-ski-bunda-meatfly-gaia-beet-red_z128795/",
-   "checkedAt": "2026-12-25T19:30:41.245Z",
+   "checkedAt": "2026-12-25T19:32:26.216Z",
    "stockUnknown": true
   },
   {
@@ -1164,7 +1164,7 @@
     "https://www.careofcarl.com/bilder/artiklar/30566411r.jpg?m=1776085039"
    ],
    "url": "https://www.careofcarl.com/en/morris-jeffrey-summer-chinos-off-white",
-   "checkedAt": "2026-12-25T19:30:29.793Z"
+   "checkedAt": "2026-12-25T19:32:16.735Z"
   },
   {
    "id": "uskees:7023-ski-club-t-shirt-white",
@@ -1200,7 +1200,7 @@
     "https://cdn.shopify.com/s/files/1/0047/6921/8632/files/7023-white-ski-club-tee-front.jpg?v=1787066583&width=700"
    ],
    "url": "https://uskees.com/products/7023-ski-club-t-shirt-white",
-   "checkedAt": "2026-12-25T19:30:12.807Z"
+   "checkedAt": "2026-12-25T19:31:59.376Z"
   },
   {
    "id": "uskees:3006-unions-drill-blazer-buckthorn",
@@ -1238,7 +1238,7 @@
     "https://cdn.shopify.com/s/files/1/0047/6921/8632/files/3006-buckthorn-drill-blazer-back.jpg?v=1787143900&width=700"
    ],
    "url": "https://uskees.com/products/3006-unions-drill-blazer-buckthorn",
-   "checkedAt": "2026-12-25T19:30:12.807Z"
+   "checkedAt": "2026-12-25T19:31:59.376Z"
   },
   {
    "id": "uskees:3006-unions-drill-blazer-oatmeal",
@@ -1276,7 +1276,7 @@
     "https://cdn.shopify.com/s/files/1/0047/6921/8632/files/3006-oatmeal-drill-blazer-back.jpg?v=1787144062&width=700"
    ],
    "url": "https://uskees.com/products/3006-unions-drill-blazer-oatmeal",
-   "checkedAt": "2026-12-25T19:30:12.807Z"
+   "checkedAt": "2026-12-25T19:31:59.376Z"
   },
   {
    "id": "bushman:penazenka-hipo-green-uni",
@@ -1303,7 +1303,7 @@
     "https://bushman.sk/content/images/product/list/88208.jpg"
    ],
    "url": "https://bushman.sk/penazenka-hipo-green-uni/",
-   "checkedAt": "2026-12-25T19:30:36.135Z"
+   "checkedAt": "2026-12-25T19:32:24.192Z"
   },
   {
    "id": "careofcarl:nn07-deon-printed-short-sleeve-shirt-navy-blue",
@@ -1337,7 +1337,7 @@
     "https://www.careofcarl.com/bilder/artiklar/31565811r.jpg?m=1778240509"
    ],
    "url": "https://www.careofcarl.com/en/nn07-deon-printed-short-sleeve-shirt-navy-blue",
-   "checkedAt": "2026-12-25T19:30:29.793Z"
+   "checkedAt": "2026-12-25T19:32:16.735Z"
   },
   {
    "id": "footshop:475162",
@@ -1370,7 +1370,7 @@
     "https://static.ftshp.digital/img/p/1/7/0/0/9/4/1/1700941-full_product.jpg"
    ],
    "url": "https://www.footshop.sk/sk/tricka/475162-jordan-men-s-graphic-t-shirt-off-noir.html",
-   "checkedAt": "2026-12-25T19:30:24.626Z"
+   "checkedAt": "2026-12-25T19:32:12.068Z"
   },
   {
    "id": "footshop:547951",
@@ -1401,7 +1401,7 @@
     "https://static.ftshp.digital/img/p/1/9/4/0/2/2/1/1940221-full_product.webp"
    ],
    "url": "https://www.footshop.sk/sk/vesty/547951-the-north-face-lhotse-light-insulated-vest-tnf-black.html",
-   "checkedAt": "2026-12-25T19:30:24.626Z"
+   "checkedAt": "2026-12-25T19:32:12.068Z"
   },
   {
    "id": "bushman:tricko-zee-terracotta",
@@ -1438,7 +1438,7 @@
     "https://bushman.sk/content/images/product/list/92559.jpg"
    ],
    "url": "https://bushman.sk/tricko-zee-terracotta/",
-   "checkedAt": "2026-12-25T19:30:36.135Z"
+   "checkedAt": "2026-12-25T19:32:24.192Z"
   },
   {
    "id": "careofcarl:nn07-theo-linen-trousers-oat",
@@ -1472,7 +1472,7 @@
     "https://www.careofcarl.com/bilder/artiklar/29047211r.jpg?m=1747221676"
    ],
    "url": "https://www.careofcarl.com/en/nn07-theo-linen-trousers-oat",
-   "checkedAt": "2026-12-25T19:30:29.793Z"
+   "checkedAt": "2026-12-25T19:32:16.735Z"
   },
   {
    "id": "bushman:tricko-natalie-ii-yellow",
@@ -1507,7 +1507,7 @@
     "https://bushman.sk/content/images/product/list/88123.jpg"
    ],
    "url": "https://bushman.sk/tricko-natalie-ii-yellow/",
-   "checkedAt": "2026-12-25T19:30:36.135Z"
+   "checkedAt": "2026-12-25T19:32:24.192Z"
   },
   {
    "id": "uskees:3052-coach-jacket-navy",
@@ -1544,7 +1544,7 @@
     "https://cdn.shopify.com/s/files/1/0047/6921/8632/files/3052-navy-coach-jacket-collar.jpg?v=1772217559&width=700"
    ],
    "url": "https://uskees.com/products/3052-coach-jacket-navy",
-   "checkedAt": "2026-12-25T19:30:12.807Z"
+   "checkedAt": "2026-12-25T19:31:59.376Z"
   },
   {
    "id": "meatfly:snb-ski-ponozky-meatfly-leeway-green-mountains_z122876",
@@ -1574,7 +1574,7 @@
     "https://www.meatfly.sk/data/tmp/2/3/119823_2.jpg?1639049355_1"
    ],
    "url": "https://www.meatfly.sk/snb-ski-ponozky-meatfly-leeway-green-mountains_z122876/",
-   "checkedAt": "2026-12-25T19:30:41.245Z",
+   "checkedAt": "2026-12-25T19:32:26.216Z",
    "stockUnknown": true
   },
   {
@@ -1606,7 +1606,7 @@
     "https://www.meatfly.sk/data/tmp/2/9/119829_2.jpg?1639049437_1"
    ],
    "url": "https://www.meatfly.sk/snb-ski-ponozky-meatfly-leeway-pink-grey_z122875/",
-   "checkedAt": "2026-12-25T19:30:41.245Z",
+   "checkedAt": "2026-12-25T19:32:26.216Z",
    "stockUnknown": true
   },
   {
@@ -1638,7 +1638,7 @@
     "https://www.meatfly.sk/data/tmp/2/2/119832_2.jpg?1639049470_1"
    ],
    "url": "https://www.meatfly.sk/snb-ski-ponozky-meatfly-leeway-safety-green-grey_z122874/",
-   "checkedAt": "2026-12-25T19:30:41.245Z",
+   "checkedAt": "2026-12-25T19:32:26.216Z",
    "stockUnknown": true
   },
   {
@@ -1671,7 +1671,7 @@
     "https://www.careofcarl.com/bilder/artiklar/30594011r.jpg?m=1776426276"
    ],
    "url": "https://www.careofcarl.com/en/morris-james-washed-linen-5-pocket-pants-olive",
-   "checkedAt": "2026-12-25T19:30:29.793Z"
+   "checkedAt": "2026-12-25T19:32:16.735Z"
   },
   {
    "id": "footshop:500143",
@@ -1705,7 +1705,7 @@
     "https://static.ftshp.digital/img/p/1/8/3/4/1/1/1/1834111-full_product.jpg"
    ],
    "url": "https://www.footshop.sk/sk/panske-tricka/500143-carhartt-wip-s-s-i-hartt-t-shirt-unisex-black.html",
-   "checkedAt": "2026-12-25T19:30:24.626Z"
+   "checkedAt": "2026-12-25T19:32:12.068Z"
   },
   {
    "id": "uskees:7023-north-league-t-shirt-cyan",
@@ -1741,7 +1741,7 @@
     "https://cdn.shopify.com/s/files/1/0047/6921/8632/files/7023-cyan-north-league-tee-front.jpg?v=1787132845&width=700"
    ],
    "url": "https://uskees.com/products/7023-north-league-t-shirt-cyan",
-   "checkedAt": "2026-12-25T19:30:12.807Z"
+   "checkedAt": "2026-12-25T19:31:59.376Z"
   },
   {
    "id": "uskees:7023-north-league-t-shirt-racing-green",
@@ -1777,7 +1777,7 @@
     "https://cdn.shopify.com/s/files/1/0047/6921/8632/files/7023-racing-green-north-league-tee-front.jpg?v=1787132766&width=700"
    ],
    "url": "https://uskees.com/products/7023-north-league-t-shirt-racing-green",
-   "checkedAt": "2026-12-25T19:30:12.807Z"
+   "checkedAt": "2026-12-25T19:31:59.376Z"
   },
   {
    "id": "uskees:7023-pennant-t-shirt-cyan",
@@ -1814,7 +1814,7 @@
     "https://cdn.shopify.com/s/files/1/0047/6921/8632/files/7023-cyan-pennant-tee-back.jpg?v=1787066330&width=700"
    ],
    "url": "https://uskees.com/products/7023-pennant-t-shirt-cyan",
-   "checkedAt": "2026-12-25T19:30:12.807Z"
+   "checkedAt": "2026-12-25T19:31:59.376Z"
   },
   {
    "id": "uskees:7023-slugger-t-shirt-burgundy",
@@ -1850,7 +1850,7 @@
     "https://cdn.shopify.com/s/files/1/0047/6921/8632/files/7023-burgundy-slugger-tee-front.jpg?v=1787132929&width=700"
    ],
    "url": "https://uskees.com/products/7023-slugger-t-shirt-burgundy",
-   "checkedAt": "2026-12-25T19:30:12.807Z"
+   "checkedAt": "2026-12-25T19:31:59.376Z"
   },
   {
    "id": "uskees:7023-slugger-t-shirt-white",
@@ -1886,7 +1886,7 @@
     "https://cdn.shopify.com/s/files/1/0047/6921/8632/files/7023-white-slugger-tee-front.jpg?v=1787133006&width=700"
    ],
    "url": "https://uskees.com/products/7023-slugger-t-shirt-white",
-   "checkedAt": "2026-12-25T19:30:12.807Z"
+   "checkedAt": "2026-12-25T19:31:59.376Z"
   },
   {
    "id": "uskees:7022-champ-shorts-grey-marl",
@@ -1923,7 +1923,7 @@
     "https://cdn.shopify.com/s/files/1/0047/6921/8632/files/7022-grey-marl-champ-shorts-back-pocket.jpg?v=1772221500&width=700"
    ],
    "url": "https://uskees.com/products/7022-champ-shorts-grey-marl",
-   "checkedAt": "2026-12-25T19:30:12.807Z"
+   "checkedAt": "2026-12-25T19:31:59.376Z"
   },
   {
    "id": "skatedeluxe:skatedeluxe-puffer-vest-black_p140171",
@@ -1954,7 +1954,7 @@
     "https://cdn.skatedeluxe.com/thumb/_kW8Qd24scMyb3lpWU5c43pZXxk=/fit-in/300x350/filters:fill(white):brightness(-4)/product/140171-6-skatedeluxe-Puffer.jpg"
    ],
    "url": "https://www.skatedeluxe.com/en/p/skatedeluxe-puffer-vest-black_p140171",
-   "checkedAt": "2026-12-25T19:30:23.943Z",
+   "checkedAt": "2026-12-25T19:32:10.988Z",
    "stockUnknown": true
   },
   {
@@ -1986,7 +1986,7 @@
     "https://cdn.skatedeluxe.com/thumb/sEHBu3-ABPNe91Q_OBW7ZIsxiRs=/fit-in/300x350/filters:fill(white):brightness(-4)/product/148279-5-skatedeluxe-Puffer.jpg"
    ],
    "url": "https://www.skatedeluxe.com/en/p/skatedeluxe-puffer-vest-navy_p148279",
-   "checkedAt": "2026-12-25T19:30:23.943Z",
+   "checkedAt": "2026-12-25T19:32:10.988Z",
    "stockUnknown": true
   },
   {
@@ -2025,7 +2025,7 @@
     "https://cdn.shopify.com/s/files/1/0047/6921/8632/files/6011-blue-pebble-plaid-shirt-collar.jpg?v=1773393487&width=700"
    ],
    "url": "https://uskees.com/products/6011-timber-leah-shirt-blue-pebble-plaid",
-   "checkedAt": "2026-12-25T19:30:12.807Z"
+   "checkedAt": "2026-12-25T19:31:59.376Z"
   },
   {
    "id": "uskees:6011-timber-leah-shirt-sand-pebble-plaid",
@@ -2063,7 +2063,7 @@
     "https://cdn.shopify.com/s/files/1/0047/6921/8632/files/6011-sand-pebble-plaid-shirt-collar.jpg?v=1773393496&width=700"
    ],
    "url": "https://uskees.com/products/6011-timber-leah-shirt-sand-pebble-plaid",
-   "checkedAt": "2026-12-25T19:30:12.807Z"
+   "checkedAt": "2026-12-25T19:31:59.376Z"
   },
   {
    "id": "bushman:kupacie-kratasy-gao-green",
@@ -2098,7 +2098,7 @@
     "https://bushman.sk/content/images/product/list/89319.jpg"
    ],
    "url": "https://bushman.sk/kupacie-kratasy-gao-green/",
-   "checkedAt": "2026-12-25T19:30:36.135Z"
+   "checkedAt": "2026-12-25T19:32:24.192Z"
   },
   {
    "id": "careofcarl:knowledgecotton-apparel-box-short-sleeve-stripe-shirt-blue-stripe",
@@ -2129,7 +2129,7 @@
     "https://www.careofcarl.com/bilder/artiklar/31329411r.jpg?m=1772195382"
    ],
    "url": "https://www.careofcarl.com/en/knowledgecotton-apparel-box-short-sleeve-stripe-shirt-blue-stripe",
-   "checkedAt": "2026-12-25T19:30:29.793Z"
+   "checkedAt": "2026-12-25T19:32:16.735Z"
   },
   {
    "id": "bushman:tricko-malia-ii-blue",
@@ -2158,7 +2158,7 @@
     "https://bushman.sk/content/images/product/list/83795.jpg"
    ],
    "url": "https://bushman.sk/tricko-malia-ii-blue/",
-   "checkedAt": "2026-12-25T19:30:36.135Z"
+   "checkedAt": "2026-12-25T19:32:24.192Z"
   },
   {
    "id": "uskees:5023-ripstop-cargo-shorts-old-black",
@@ -2195,7 +2195,7 @@
     "https://cdn.shopify.com/s/files/1/0047/6921/8632/files/5023-black-prev-ripstop-cargo-shorts-back-2.jpg?v=1787338188&width=700"
    ],
    "url": "https://uskees.com/products/5023-ripstop-cargo-shorts-old-black",
-   "checkedAt": "2026-12-25T19:30:12.807Z"
+   "checkedAt": "2026-12-25T19:31:59.376Z"
   },
   {
    "id": "uskees:5024-ripstop-utility-shorts-old-black",
@@ -2232,7 +2232,7 @@
     "https://cdn.shopify.com/s/files/1/0047/6921/8632/files/5024-black-prev-ripstop-utility-shorts-waist.jpg?v=1787243152&width=700"
    ],
    "url": "https://uskees.com/products/5024-ripstop-utility-shorts-old-black",
-   "checkedAt": "2026-12-25T19:30:12.807Z"
+   "checkedAt": "2026-12-25T19:31:59.376Z"
   },
   {
    "id": "uskees:3045-black-ripstop-field-jacket",
@@ -2269,7 +2269,7 @@
     "https://cdn.shopify.com/s/files/1/0047/6921/8632/files/3045-black-ripstop-military-field-jacket-collar.jpg?v=1769956888&width=700"
    ],
    "url": "https://uskees.com/products/3045-black-ripstop-field-jacket",
-   "checkedAt": "2026-12-25T19:30:12.807Z"
+   "checkedAt": "2026-12-25T19:31:59.376Z"
   },
   {
    "id": "uskees:3045-blueberry-ripstop-field-jacket",
@@ -2306,7 +2306,7 @@
     "https://cdn.shopify.com/s/files/1/0047/6921/8632/files/3045-blueberry-ripstop-field-jacket-collar.jpg?v=1769956252&width=700"
    ],
    "url": "https://uskees.com/products/3045-blueberry-ripstop-field-jacket",
-   "checkedAt": "2026-12-25T19:30:12.807Z"
+   "checkedAt": "2026-12-25T19:31:59.376Z"
   },
   {
    "id": "uskees:3045-ivy-green-ripstop-field-jacket",
@@ -2343,7 +2343,7 @@
     "https://cdn.shopify.com/s/files/1/0047/6921/8632/files/3045-ivy-green-ripstop-field-jacket-collar.jpg?v=1769957154&width=700"
    ],
    "url": "https://uskees.com/products/3045-ivy-green-ripstop-field-jacket",
-   "checkedAt": "2026-12-25T19:30:12.807Z"
+   "checkedAt": "2026-12-25T19:31:59.376Z"
   },
   {
    "id": "uskees:3045-khaki-ripstop-field-jacket",
@@ -2380,7 +2380,7 @@
     "https://cdn.shopify.com/s/files/1/0047/6921/8632/files/3045-khaki-ripstop-field-jacket-collar.jpg?v=1769955728&width=700"
    ],
    "url": "https://uskees.com/products/3045-khaki-ripstop-field-jacket",
-   "checkedAt": "2026-12-25T19:30:12.807Z"
+   "checkedAt": "2026-12-25T19:31:59.376Z"
   },
   {
    "id": "cultizm:carhartt-wip-brader-short-rinsed-black",
@@ -2412,7 +2412,7 @@
     "https://cdn.shopify.com/s/files/1/0962/3833/8388/files/I036872_89_02-ST-02.jpg?v=1782217772&width=700"
    ],
    "url": "https://cultizm.com/products/carhartt-wip-brader-short-rinsed-black",
-   "checkedAt": "2026-12-25T19:30:13.378Z"
+   "checkedAt": "2026-12-25T19:31:59.541Z"
   },
   {
    "id": "careofcarl:jlindeberg-simon-knitted-shorts-moonbeam",
@@ -2446,7 +2446,7 @@
     "https://www.careofcarl.com/bilder/artiklar/30919011r.jpg?m=1772720430"
    ],
    "url": "https://www.careofcarl.com/en/jlindeberg-simon-knitted-shorts-moonbeam",
-   "checkedAt": "2026-12-25T19:30:29.793Z"
+   "checkedAt": "2026-12-25T19:32:16.735Z"
   },
   {
    "id": "careofcarl:nn07-kay-relaxed-fit-cotton-drawstring-shorts-navy-blue",
@@ -2479,7 +2479,7 @@
     "https://www.careofcarl.com/bilder/artiklar/31567011r.jpg?m=1779192970"
    ],
    "url": "https://www.careofcarl.com/en/nn07-kay-relaxed-fit-cotton-drawstring-shorts-navy-blue",
-   "checkedAt": "2026-12-25T19:30:29.793Z"
+   "checkedAt": "2026-12-25T19:32:16.735Z"
   },
   {
    "id": "meatfly:snb-ski-okuliare-meatfly-norton-blue-mountains_z133175",
@@ -2507,7 +2507,7 @@
     "https://www.meatfly.sk/data/tmp/2/2/165132_2.jpg?1763128710_1"
    ],
    "url": "https://www.meatfly.sk/snb-ski-okuliare-meatfly-norton-blue-mountains_z133175/",
-   "checkedAt": "2026-12-25T19:30:41.245Z",
+   "checkedAt": "2026-12-25T19:32:26.216Z",
    "stockUnknown": true
   },
   {
@@ -2534,7 +2534,7 @@
     "https://www.meatfly.sk/data/tmp/2/9/165139_2.jpg?1763128734_1"
    ],
    "url": "https://www.meatfly.sk/snb-ski-okuliare-meatfly-norton-clouds_z133176/",
-   "checkedAt": "2026-12-25T19:30:41.245Z",
+   "checkedAt": "2026-12-25T19:32:26.216Z",
    "stockUnknown": true
   },
   {
@@ -2566,7 +2566,7 @@
     "https://bushman.sk/content/images/product/list/90847.jpg"
    ],
    "url": "https://bushman.sk/mikina-lambert-dark-khaki/",
-   "checkedAt": "2026-12-25T19:30:36.135Z"
+   "checkedAt": "2026-12-25T19:32:24.192Z"
   },
   {
    "id": "bushman:nohavice-nanga-i-blue",
@@ -2597,7 +2597,7 @@
     "https://bushman.sk/content/images/product/list/80426.jpg"
    ],
    "url": "https://bushman.sk/nohavice-nanga-i-blue/",
-   "checkedAt": "2026-12-25T19:30:36.135Z"
+   "checkedAt": "2026-12-25T19:32:24.192Z"
   },
   {
    "id": "cultizm:nudie-jeans-lean-dean-well-worn",
@@ -2629,7 +2629,7 @@
     "https://cdn.shopify.com/s/files/1/0962/3833/8388/files/lean-dean-well-worn_3_1280x1280_af07358c-4fd8-4986-9328-0a3aace4dba8.webp?v=1753742212&width=700"
    ],
    "url": "https://cultizm.com/products/nudie-jeans-lean-dean-well-worn",
-   "checkedAt": "2026-12-25T19:30:13.378Z"
+   "checkedAt": "2026-12-25T19:31:59.541Z"
   },
   {
    "id": "cultizm:nudie-jeans-steady-eddie-ii-stitched-blue",
@@ -2664,7 +2664,7 @@
     "https://cdn.shopify.com/s/files/1/0962/3833/8388/files/Steaddy-Eddie-II-Stichted-Blue_04_1280x1280_afcd0ff8-c2b0-43c9-9630-fc556aad103d.jpg?v=1753720977&width=700"
    ],
    "url": "https://cultizm.com/products/nudie-jeans-steady-eddie-ii-stitched-blue",
-   "checkedAt": "2026-12-25T19:30:13.378Z"
+   "checkedAt": "2026-12-25T19:31:59.541Z"
   },
   {
    "id": "bushman:tricko-natalie-ii-old-rose",
@@ -2698,7 +2698,7 @@
     "https://bushman.sk/content/images/product/list/82092.jpg"
    ],
    "url": "https://bushman.sk/tricko-natalie-ii-old-rose/",
-   "checkedAt": "2026-12-25T19:30:36.135Z"
+   "checkedAt": "2026-12-25T19:32:24.192Z"
   },
   {
    "id": "bushman:tricko-natalie-ii-terracotta",
@@ -2732,7 +2732,7 @@
     "https://bushman.sk/content/images/product/list/86528.jpg"
    ],
    "url": "https://bushman.sk/tricko-natalie-ii-terracotta/",
-   "checkedAt": "2026-12-25T19:30:36.135Z"
+   "checkedAt": "2026-12-25T19:32:24.192Z"
   },
   {
    "id": "uskees:3052-coach-jacket-clay",
@@ -2768,7 +2768,7 @@
     "https://cdn.shopify.com/s/files/1/0047/6921/8632/files/3052-clay-coach-jacket-collar.jpg?v=1772218033&width=700"
    ],
    "url": "https://uskees.com/products/3052-coach-jacket-clay",
-   "checkedAt": "2026-12-25T19:30:12.807Z"
+   "checkedAt": "2026-12-25T19:31:59.376Z"
   },
   {
    "id": "uskees:7012-champ-joggers-grey-marl",
@@ -2805,7 +2805,7 @@
     "https://cdn.shopify.com/s/files/1/0047/6921/8632/files/7012-grey-marl-champ-joggers-back-pocket.jpg?v=1772220628&width=700"
    ],
    "url": "https://uskees.com/products/7012-champ-joggers-grey-marl",
-   "checkedAt": "2026-12-25T19:30:12.807Z"
+   "checkedAt": "2026-12-25T19:31:59.376Z"
   },
   {
    "id": "bushman:nohavice-birsay-stone",
@@ -2839,7 +2839,7 @@
     "https://bushman.sk/content/images/product/list/89287.jpg"
    ],
    "url": "https://bushman.sk/nohavice-birsay-stone/",
-   "checkedAt": "2026-12-25T19:30:36.135Z"
+   "checkedAt": "2026-12-25T19:32:24.192Z"
   },
   {
    "id": "skatedeluxe:reell-organic-baggy-jeans-snow-wash_p182774",
@@ -2869,7 +2869,7 @@
     "https://cdn.skatedeluxe.com/thumb/Wx86MP_fmrzqPY0v_6WAjpboHRw=/fit-in/300x350/filters:fill(white):brightness(-4)/product/182774-6-REELL-OrganicBaggy.jpg?v=1"
    ],
    "url": "https://www.skatedeluxe.com/en/p/reell-organic-baggy-jeans-snow-wash_p182774",
-   "checkedAt": "2026-12-25T19:30:23.943Z",
+   "checkedAt": "2026-12-25T19:32:10.988Z",
    "stockUnknown": true
   },
   {
@@ -2898,7 +2898,7 @@
     "https://www.meatfly.sk/data/tmp/2/4/165164_2.jpg?1763128835_1"
    ],
    "url": "https://www.meatfly.sk/snb-ski-okuliare-meatfly-zoomer-blue-mountains_z133174/",
-   "checkedAt": "2026-12-25T19:30:41.245Z",
+   "checkedAt": "2026-12-25T19:32:26.216Z",
    "stockUnknown": true
   },
   {
@@ -2927,7 +2927,7 @@
     "https://www.meatfly.sk/data/tmp/2/1/165171_2.jpg?1763128858_1"
    ],
    "url": "https://www.meatfly.sk/snb-ski-okuliare-meatfly-zoomer-pink_z133173/",
-   "checkedAt": "2026-12-25T19:30:41.245Z",
+   "checkedAt": "2026-12-25T19:32:26.216Z",
    "stockUnknown": true
   },
   {
@@ -2959,7 +2959,7 @@
     "https://cdn.skatedeluxe.com/thumb/jy0k01yC5cuN5PzYWDaGIVPBiu0=/fit-in/300x350/filters:fill(white):brightness(-4)/product/140169-7-Antix-CaldoPuffer.jpg"
    ],
    "url": "https://www.skatedeluxe.com/en/p/antix-caldo-puffer-jacket-black_p140169",
-   "checkedAt": "2026-12-25T19:30:23.943Z",
+   "checkedAt": "2026-12-25T19:32:10.988Z",
    "stockUnknown": true
   },
   {
@@ -2994,7 +2994,7 @@
     "https://static.ftshp.digital/img/p/1/7/1/2/7/1/0/1712710-full_product.jpg"
    ],
    "url": "https://www.footshop.sk/sk/kosele/450532-calvin-klein-jeans-ss-solid-causal-line-shirt-black.html",
-   "checkedAt": "2026-12-25T19:30:24.626Z"
+   "checkedAt": "2026-12-25T19:32:12.068Z"
   },
   {
    "id": "meatfly:snb-ski-okuliare-meatfly-ekko-s-jones-white_z131688",
@@ -3022,7 +3022,7 @@
     "https://www.meatfly.sk/data/tmp/2/7/155537_2.jpg?1734098668_1"
    ],
    "url": "https://www.meatfly.sk/snb-ski-okuliare-meatfly-ekko-s-jones-white_z131688/",
-   "checkedAt": "2026-12-25T19:30:41.245Z",
+   "checkedAt": "2026-12-25T19:32:26.216Z",
    "stockUnknown": true
   },
   {
@@ -3053,7 +3053,7 @@
     "https://horsefeathers.b-cdn.net/data/tmp/2/0/117890_2.jpg?1741097439_1"
    ],
    "url": "https://www.horsefeathers.sk/siltovka-vinny-olive-night_z40527/",
-   "checkedAt": "2026-12-25T19:30:24.061Z"
+   "checkedAt": "2026-12-25T19:32:10.124Z"
   },
   {
    "id": "footshop:464416",
@@ -3083,7 +3083,7 @@
     "https://static.ftshp.digital/img/p/1/6/9/9/3/8/1/1699381-full_product.jpg"
    ],
    "url": "https://www.footshop.sk/sk/panske-ponozky/464416-carhartt-wip-w-link-socks-black-white.html",
-   "checkedAt": "2026-12-25T19:30:24.626Z"
+   "checkedAt": "2026-12-25T19:32:12.068Z"
   },
   {
    "id": "careofcarl:gant-regular-fit-classic-cargo-shorts-black",
@@ -3115,7 +3115,7 @@
     "https://www.careofcarl.com/bilder/artiklar/31090111r.jpg?m=1775650032"
    ],
    "url": "https://www.careofcarl.com/en/gant-regular-fit-classic-cargo-shorts-black",
-   "checkedAt": "2026-12-25T19:30:29.793Z"
+   "checkedAt": "2026-12-25T19:32:16.735Z"
   },
   {
    "id": "meatfly:snb-ski-okuliare-meatfly-ekko-xl-ferrari-red_z129007",
@@ -3143,7 +3143,7 @@
     "https://www.meatfly.sk/data/tmp/2/8/142518_2.jpg?1697548691_1"
    ],
    "url": "https://www.meatfly.sk/snb-ski-okuliare-meatfly-ekko-xl-ferrari-red_z129007/",
-   "checkedAt": "2026-12-25T19:30:41.245Z",
+   "checkedAt": "2026-12-25T19:32:26.216Z",
    "stockUnknown": true
   },
   {
@@ -3172,7 +3172,7 @@
     "https://www.meatfly.sk/data/tmp/2/4/142524_2.jpg?1697548767_1"
    ],
    "url": "https://www.meatfly.sk/snb-ski-okuliare-meatfly-ekko-xl-rampage-camo_z129008/",
-   "checkedAt": "2026-12-25T19:30:41.245Z",
+   "checkedAt": "2026-12-25T19:32:26.216Z",
    "stockUnknown": true
   },
   {
@@ -3206,7 +3206,7 @@
     "https://cdn.shopify.com/s/files/1/0962/3833/8388/files/I034797_3IT_4O-ST-02.jpg?v=1782214856&width=700"
    ],
    "url": "https://cultizm.com/products/carhartt-wip-single-knee-short-dearborn-canvas-stone-canvas-cozy-blue",
-   "checkedAt": "2026-12-25T19:30:13.378Z"
+   "checkedAt": "2026-12-25T19:31:59.541Z"
   },
   {
    "id": "skatedeluxe:reell-lowfly-2-jeans-dune_p176540",
@@ -3236,7 +3236,7 @@
     "https://cdn.skatedeluxe.com/thumb/N--hqQZrogvCgHsyurFQkqP5dKM=/fit-in/300x350/filters:fill(white):brightness(-4)/product/176540-0-REELL-Lowfly2.jpg"
    ],
    "url": "https://www.skatedeluxe.com/en/p/reell-lowfly-2-jeans-dune_p176540",
-   "checkedAt": "2026-12-25T19:30:23.943Z",
+   "checkedAt": "2026-12-25T19:32:10.988Z",
    "stockUnknown": true
   },
   {
@@ -3271,7 +3271,7 @@
     "https://www.careofcarl.com/bilder/artiklar/29346011r.jpg?m=1759148608"
    ],
    "url": "https://www.careofcarl.com/en/gant-cord-5-pocket-jeans-greige",
-   "checkedAt": "2026-12-25T19:30:29.793Z"
+   "checkedAt": "2026-12-25T19:32:16.735Z"
   },
   {
    "id": "careofcarl:morris-fenix-linen-shorts-dark-blue",
@@ -3303,7 +3303,7 @@
     "https://www.careofcarl.com/bilder/artiklar/30595611r.jpg?m=1774954925"
    ],
    "url": "https://www.careofcarl.com/en/morris-fenix-linen-shorts-dark-blue",
-   "checkedAt": "2026-12-25T19:30:29.793Z"
+   "checkedAt": "2026-12-25T19:32:16.735Z"
   },
   {
    "id": "careofcarl:morris-fenix-linen-shorts-off-white",
@@ -3335,7 +3335,7 @@
     "https://www.careofcarl.com/bilder/artiklar/30595311r.jpg?m=1774954946"
    ],
    "url": "https://www.careofcarl.com/en/morris-fenix-linen-shorts-off-white",
-   "checkedAt": "2026-12-25T19:30:29.793Z"
+   "checkedAt": "2026-12-25T19:32:16.735Z"
   },
   {
    "id": "careofcarl:samsoe-samsoe-avan-linen-striped-short-sleeve-shirt-black-olive",
@@ -3367,7 +3367,7 @@
     "https://www.careofcarl.com/bilder/artiklar/30666411r.jpg?m=1773321183"
    ],
    "url": "https://www.careofcarl.com/en/samsoe-samsoe-avan-linen-striped-short-sleeve-shirt-black-olive",
-   "checkedAt": "2026-12-25T19:30:29.793Z"
+   "checkedAt": "2026-12-25T19:32:16.735Z"
   },
   {
    "id": "careofcarl:nn07-deon-linen-short-sleeve-shirt-oat",
@@ -3398,7 +3398,7 @@
     "https://www.careofcarl.com/bilder/artiklar/31555511r.jpg?m=1778070200"
    ],
    "url": "https://www.careofcarl.com/en/nn07-deon-linen-short-sleeve-shirt-oat",
-   "checkedAt": "2026-12-25T19:30:29.793Z"
+   "checkedAt": "2026-12-25T19:32:16.735Z"
   },
   {
    "id": "careofcarl:nn07-julio-linen-resort-shirt-black",
@@ -3429,7 +3429,7 @@
     "https://www.careofcarl.com/bilder/artiklar/31555011r.jpg?m=1778070226"
    ],
    "url": "https://www.careofcarl.com/en/nn07-julio-linen-resort-shirt-black",
-   "checkedAt": "2026-12-25T19:30:29.793Z"
+   "checkedAt": "2026-12-25T19:32:16.735Z"
   },
   {
    "id": "careofcarl:nn07-julio-linen-resort-shirt-navy-blue-3",
@@ -3460,7 +3460,7 @@
     "https://www.careofcarl.com/bilder/artiklar/31554711r.jpg?m=1778070245"
    ],
    "url": "https://www.careofcarl.com/en/nn07-julio-linen-resort-shirt-navy-blue-3",
-   "checkedAt": "2026-12-25T19:30:29.793Z"
+   "checkedAt": "2026-12-25T19:32:16.735Z"
   },
   {
    "id": "careofcarl:nn07-julio-linen-resort-shirt-oat-3",
@@ -3491,7 +3491,7 @@
     "https://www.careofcarl.com/bilder/artiklar/31554911r.jpg?m=1778070232"
    ],
    "url": "https://www.careofcarl.com/en/nn07-julio-linen-resort-shirt-oat-3",
-   "checkedAt": "2026-12-25T19:30:29.793Z"
+   "checkedAt": "2026-12-25T19:32:16.735Z"
   },
   {
    "id": "careofcarl:a-days-march-redwood-linen-trousers-black",
@@ -3522,7 +3522,7 @@
     "https://www.careofcarl.com/bilder/artiklar/31525111r.jpg?m=1780575923"
    ],
    "url": "https://www.careofcarl.com/en/a-days-march-redwood-linen-trousers-black",
-   "checkedAt": "2026-12-25T19:30:29.793Z"
+   "checkedAt": "2026-12-25T19:32:16.735Z"
   },
   {
    "id": "careofcarl:morris-original-chino-shorts-purple",
@@ -3553,7 +3553,7 @@
     "https://www.careofcarl.com/bilder/artiklar/30565311r.jpg?m=1776772338"
    ],
    "url": "https://www.careofcarl.com/en/morris-original-chino-shorts-purple",
-   "checkedAt": "2026-12-25T19:30:29.793Z"
+   "checkedAt": "2026-12-25T19:32:16.735Z"
   },
   {
    "id": "skatedeluxe:reell-baggy-jeans-dirty-sand_p173051",
@@ -3585,7 +3585,7 @@
     "https://cdn.skatedeluxe.com/thumb/uc_5CEuFFEQb9Mfx8Af3qhyik58=/fit-in/300x350/filters:fill(white):brightness(-4)/product/173051-6-REELL-Baggy.jpg"
    ],
    "url": "https://www.skatedeluxe.com/en/p/reell-baggy-jeans-dirty-sand_p173051",
-   "checkedAt": "2026-12-25T19:30:23.943Z",
+   "checkedAt": "2026-12-25T19:32:10.988Z",
    "stockUnknown": true
   },
   {
@@ -3617,7 +3617,7 @@
     "https://www.careofcarl.com/bilder/artiklar/31330911r.jpg?m=1772108032"
    ],
    "url": "https://www.careofcarl.com/en/knowledgecotton-apparel-relaxed-printed-linen-short-sleeve-shirt-blue",
-   "checkedAt": "2026-12-25T19:30:29.793Z"
+   "checkedAt": "2026-12-25T19:32:16.735Z"
   },
   {
    "id": "meatfly:panska-snb-ski-bunda-meatfly-manifold-black-orange_z131772",
@@ -3648,7 +3648,7 @@
     "https://www.meatfly.sk/data/tmp/2/2/154622_2.jpg?1732174380_1"
    ],
    "url": "https://www.meatfly.sk/panska-snb-ski-bunda-meatfly-manifold-black-orange_z131772/",
-   "checkedAt": "2026-12-25T19:30:41.245Z",
+   "checkedAt": "2026-12-25T19:32:26.216Z",
    "stockUnknown": true
   },
   {
@@ -3680,7 +3680,7 @@
     "https://www.meatfly.sk/data/tmp/2/9/154629_2.jpg?1732174471_1"
    ],
    "url": "https://www.meatfly.sk/panska-snb-ski-bunda-meatfly-manifold-blue-black_z131775/",
-   "checkedAt": "2026-12-25T19:30:41.245Z",
+   "checkedAt": "2026-12-25T19:32:26.216Z",
    "stockUnknown": true
   },
   {
@@ -3711,7 +3711,7 @@
     "https://www.meatfly.sk/data/tmp/2/7/154657_2.jpg?1732174690_1"
    ],
    "url": "https://www.meatfly.sk/panska-snb-ski-bunda-meatfly-manifold-wood-blue_z131773/",
-   "checkedAt": "2026-12-25T19:30:41.245Z",
+   "checkedAt": "2026-12-25T19:32:26.216Z",
    "stockUnknown": true
   },
   {
@@ -3742,7 +3742,7 @@
     "https://www.meatfly.sk/data/tmp/2/2/154722_2.jpg?1732175302_1"
    ],
    "url": "https://www.meatfly.sk/panska-snb-ski-bunda-meatfly-vertigo-merlot-black_z131768/",
-   "checkedAt": "2026-12-25T19:30:41.245Z",
+   "checkedAt": "2026-12-25T19:32:26.216Z",
    "stockUnknown": true
   },
   {
@@ -3777,7 +3777,7 @@
     "https://cdn.shopify.com/s/files/1/0962/3833/8388/files/Merz_B__Schwanen_BH03_331_Peach_0272.jpg?v=1763391846&width=700"
    ],
    "url": "https://cultizm.com/products/merz-b-schwanen-bh03-cotton-poplin-bucket-hat-peach",
-   "checkedAt": "2026-12-25T19:30:13.378Z"
+   "checkedAt": "2026-12-25T19:31:59.541Z"
   },
   {
    "id": "careofcarl:morris-fenix-summer-cord-shorts-khaki",
@@ -3809,7 +3809,7 @@
     "https://www.careofcarl.com/bilder/artiklar/30595911r.jpg?m=1776772315"
    ],
    "url": "https://www.careofcarl.com/en/morris-fenix-summer-cord-shorts-khaki",
-   "checkedAt": "2026-12-25T19:30:29.793Z"
+   "checkedAt": "2026-12-25T19:32:16.735Z"
   },
   {
    "id": "careofcarl:nn07-marco-slim-fit-stretch-chinos-black",
@@ -3840,7 +3840,7 @@
     "https://www.careofcarl.com/bilder/artiklar/16252311r.jpg?m=1743690479"
    ],
    "url": "https://www.careofcarl.com/en/nn07-marco-slim-fit-stretch-chinos-black",
-   "checkedAt": "2026-12-25T19:30:29.793Z"
+   "checkedAt": "2026-12-25T19:32:16.735Z"
   },
   {
    "id": "careofcarl:nn07-theo-linen-trousers-navy-blue",
@@ -3871,7 +3871,7 @@
     "https://www.careofcarl.com/bilder/artiklar/29047011r.jpg?m=1747221676"
    ],
    "url": "https://www.careofcarl.com/en/nn07-theo-linen-trousers-navy-blue",
-   "checkedAt": "2026-12-25T19:30:29.793Z"
+   "checkedAt": "2026-12-25T19:32:16.735Z"
   },
   {
    "id": "careofcarl:nn07-tony-5-pocket-pants-navy-blue",
@@ -3902,7 +3902,7 @@
     "https://www.careofcarl.com/bilder/artiklar/28055211r.jpg?m=1743694322"
    ],
    "url": "https://www.careofcarl.com/en/nn07-tony-5-pocket-pants-navy-blue",
-   "checkedAt": "2026-12-25T19:30:29.793Z"
+   "checkedAt": "2026-12-25T19:32:16.735Z"
   },
   {
    "id": "careofcarl:tiger-of-sweden-evolve-jeans-medium-blue-9",
@@ -3934,7 +3934,7 @@
     "https://www.careofcarl.com/bilder/artiklar/30867411r.jpg?m=1774615275"
    ],
    "url": "https://www.careofcarl.com/en/tiger-of-sweden-evolve-jeans-medium-blue-9",
-   "checkedAt": "2026-12-25T19:30:29.793Z"
+   "checkedAt": "2026-12-25T19:32:16.735Z"
   },
   {
    "id": "meatfly:damska-snb-ski-bunda-meatfly-gaia-black_z128797",
@@ -3964,7 +3964,7 @@
     "https://www.meatfly.sk/data/tmp/2/5/143535_2.jpg?1699031355_1"
    ],
    "url": "https://www.meatfly.sk/damska-snb-ski-bunda-meatfly-gaia-black_z128797/",
-   "checkedAt": "2026-12-25T19:30:41.245Z",
+   "checkedAt": "2026-12-25T19:32:26.216Z",
    "stockUnknown": true
   },
   {
@@ -3995,7 +3995,7 @@
     "https://www.meatfly.sk/data/tmp/2/4/143564_2.jpg?1699032761_1"
    ],
    "url": "https://www.meatfly.sk/damska-snb-ski-bunda-meatfly-gaia-sea-spray_z128814/",
-   "checkedAt": "2026-12-25T19:30:41.245Z",
+   "checkedAt": "2026-12-25T19:32:26.216Z",
    "stockUnknown": true
   },
   {
@@ -4029,7 +4029,7 @@
     "https://www.careofcarl.com/bilder/artiklar/30909111r.jpg?m=1771504623"
    ],
    "url": "https://www.careofcarl.com/en/jlindeberg-logan-stretch-linen-pants-moonbeam",
-   "checkedAt": "2026-12-25T19:30:29.793Z"
+   "checkedAt": "2026-12-25T19:32:16.735Z"
   },
   {
    "id": "careofcarl:les-deux-liam-aoe-flower-short-sleeve-shirt-black",
@@ -4061,7 +4061,7 @@
     "https://www.careofcarl.com/bilder/artiklar/30526911r.jpg?m=1771504936"
    ],
    "url": "https://www.careofcarl.com/en/les-deux-liam-aoe-flower-short-sleeve-shirt-black",
-   "checkedAt": "2026-12-25T19:30:29.793Z"
+   "checkedAt": "2026-12-25T19:32:16.735Z"
   },
   {
    "id": "meatfly:panska-snb-ski-bunda-meatfly-zenith-dark-grey-petunia_z131764",
@@ -4091,7 +4091,7 @@
     "https://www.meatfly.sk/data/tmp/2/2/155212_2.jpg?1733763798_1"
    ],
    "url": "https://www.meatfly.sk/panska-snb-ski-bunda-meatfly-zenith-dark-grey-petunia_z131764/",
-   "checkedAt": "2026-12-25T19:30:41.245Z",
+   "checkedAt": "2026-12-25T19:32:26.216Z",
    "stockUnknown": true
   },
   {
@@ -4123,7 +4123,7 @@
     "https://www.meatfly.sk/data/tmp/2/1/155221_2.jpg?1733763862_1"
    ],
    "url": "https://www.meatfly.sk/panska-snb-ski-bunda-meatfly-zenith-orange-black_z131763/",
-   "checkedAt": "2026-12-25T19:30:41.245Z",
+   "checkedAt": "2026-12-25T19:32:26.216Z",
    "stockUnknown": true
   },
   {
@@ -4157,7 +4157,7 @@
     "https://www.careofcarl.com/bilder/artiklar/30592211r.jpg?m=1776084962"
    ],
    "url": "https://www.careofcarl.com/en/morris-jack-linen-trousers-navy",
-   "checkedAt": "2026-12-25T19:30:29.793Z"
+   "checkedAt": "2026-12-25T19:32:16.735Z"
   },
   {
    "id": "careofcarl:boss-black-cai-linen-overshirt-white",
@@ -4189,7 +4189,7 @@
     "https://www.careofcarl.com/bilder/artiklar/31289011r.jpg?m=1776166503"
    ],
    "url": "https://www.careofcarl.com/en/boss-black-cai-linen-overshirt-white",
-   "checkedAt": "2026-12-25T19:30:29.793Z"
+   "checkedAt": "2026-12-25T19:32:16.735Z"
   },
   {
    "id": "careofcarl:morris-fenix-linen-trousers-khaki",
@@ -4221,7 +4221,7 @@
     "https://www.careofcarl.com/bilder/artiklar/30594311r.jpg?m=1772626751"
    ],
    "url": "https://www.careofcarl.com/en/morris-fenix-linen-trousers-khaki",
-   "checkedAt": "2026-12-25T19:30:29.793Z"
+   "checkedAt": "2026-12-25T19:32:16.735Z"
   },
   {
    "id": "footshop:360580",
@@ -4254,7 +4254,7 @@
     "https://static.ftshp.digital/img/p/1/2/8/1/2/6/5/1281265-full_product.jpg"
    ],
    "url": "https://www.footshop.sk/sk/panske-bundy/360580-the-north-face-hydrenalite-down-jacket-tnf-black.html",
-   "checkedAt": "2026-12-25T19:30:24.626Z"
+   "checkedAt": "2026-12-25T19:32:12.068Z"
   },
   {
    "id": "footshop:463930",
@@ -4285,7 +4285,7 @@
     "https://static.ftshp.digital/img/p/1/7/6/9/5/8/4/1769584-full_product.jpg"
    ],
    "url": "https://www.footshop.sk/sk/panske-tricka/463930-carhartt-wip-s-s-longhand-pocket-t-shirt-unisex-black-white.html",
-   "checkedAt": "2026-12-25T19:30:24.626Z"
+   "checkedAt": "2026-12-25T19:32:12.068Z"
   },
   {
    "id": "footshop:553753",
@@ -4318,7 +4318,7 @@
     "https://static.ftshp.digital/img/p/1/9/5/8/5/1/8/1958518-full_product.webp"
    ],
    "url": "https://www.footshop.sk/sk/bundy/553753-the-north-face-retro-denali-jacket-tnf-black.html",
-   "checkedAt": "2026-12-25T19:30:24.626Z"
+   "checkedAt": "2026-12-25T19:32:12.068Z"
   },
   {
    "id": "skatedeluxe:anuell-perex-travel-pants-black_p166110",
@@ -4349,7 +4349,7 @@
     "https://cdn.skatedeluxe.com/thumb/EWmbWcWoQ2RMId2im6cqMJ_WkVY=/fit-in/300x350/filters:fill(white):brightness(-4)/product/166110-6-Anuell-PerexTravel.jpg?v=1"
    ],
    "url": "https://www.skatedeluxe.com/en/p/anuell-perex-travel-pants-black_p166110",
-   "checkedAt": "2026-12-25T19:30:23.943Z",
+   "checkedAt": "2026-12-25T19:32:10.988Z",
    "stockUnknown": true
   },
   {
@@ -4383,7 +4383,7 @@
     "https://cdn.skatedeluxe.com/thumb/6foMovd-LCMPElI1qSdp1EJut9U=/fit-in/300x350/filters:fill(white):brightness(-4)/product/181133-2-SOURSOLUTION-CollarQuarterZip.jpg"
    ],
    "url": "https://www.skatedeluxe.com/en/p/sour-solution-collar-quarter-zip-sweatshirt-black-grey_p181133",
-   "checkedAt": "2026-12-25T19:30:23.943Z",
+   "checkedAt": "2026-12-25T19:32:10.988Z",
    "stockUnknown": true
   },
   {
@@ -4418,7 +4418,7 @@
     "https://cdn.shopify.com/s/files/1/0962/3833/8388/files/Houston_22354_Powder_Frost_Military_Print_T-Shirt_White_5514_800x800_2x_96d86d29-0380-4d52-b30a-94f52d7ff3fb.jpg?v=1759185700&width=700"
    ],
    "url": "https://cultizm.com/products/houston-powder-frost-military-u-s-air-force-print-t-shirt-white",
-   "checkedAt": "2026-12-25T19:30:13.378Z"
+   "checkedAt": "2026-12-25T19:31:59.541Z"
   },
   {
    "id": "careofcarl:stenstroms-short-sleeve-linen-shirt-black-2",
@@ -4449,7 +4449,7 @@
     "https://www.careofcarl.com/bilder/artiklar/30673211r.jpg?m=1771504802"
    ],
    "url": "https://www.careofcarl.com/en/stenstroms-short-sleeve-linen-shirt-black-2",
-   "checkedAt": "2026-12-25T19:30:29.793Z"
+   "checkedAt": "2026-12-25T19:32:16.735Z"
   },
   {
    "id": "careofcarl:stenstroms-short-sleeve-linen-shirt-dark-green",
@@ -4480,7 +4480,7 @@
     "https://www.careofcarl.com/bilder/artiklar/30673111r.jpg?m=1772542673"
    ],
    "url": "https://www.careofcarl.com/en/stenstroms-short-sleeve-linen-shirt-dark-green",
-   "checkedAt": "2026-12-25T19:30:29.793Z"
+   "checkedAt": "2026-12-25T19:32:16.735Z"
   },
   {
    "id": "cultizm:merz-b-schwanen-bh03-cotton-poplin-bucket-hat-dark-navy",
@@ -4513,7 +4513,7 @@
     "https://cdn.shopify.com/s/files/1/0962/3833/8388/files/Merz_B__Schwanen_TRMWBN04_51_Dark_Navy_0291.jpg?v=1763392542&width=700"
    ],
    "url": "https://cultizm.com/products/merz-b-schwanen-bh03-cotton-poplin-bucket-hat-dark-navy",
-   "checkedAt": "2026-12-25T19:30:13.378Z"
+   "checkedAt": "2026-12-25T19:31:59.541Z"
   },
   {
    "id": "cultizm:merz-b-schwanen-bh03-cotton-poplin-bucket-hat-khaki",
@@ -4546,7 +4546,7 @@
     "https://cdn.shopify.com/s/files/1/0962/3833/8388/files/Merz_B__Schwanen_BH03_16__Khaki_0277.jpg?v=1763391830&width=700"
    ],
    "url": "https://cultizm.com/products/merz-b-schwanen-bh03-cotton-poplin-bucket-hat-khaki",
-   "checkedAt": "2026-12-25T19:30:13.378Z"
+   "checkedAt": "2026-12-25T19:31:59.541Z"
   },
   {
    "id": "cultizm:merz-b-schwanen-cap01t-swan-logo-cap-nature-kopie",
@@ -4579,7 +4579,7 @@
     "https://cdn.shopify.com/s/files/1/0962/3833/8388/files/Merz_B__Schwanen_BH03_661_Vintage_Blue_6821.jpg?v=1760432348&width=700"
    ],
    "url": "https://cultizm.com/products/merz-b-schwanen-cap01t-swan-logo-cap-nature-kopie",
-   "checkedAt": "2026-12-25T19:30:13.378Z"
+   "checkedAt": "2026-12-25T19:31:59.541Z"
   },
   {
    "id": "meatfly:panska-snb-ski-bunda-meatfly-cronos-morph-black_z131757",
@@ -4609,7 +4609,7 @@
     "https://www.meatfly.sk/data/tmp/2/6/155176_2.jpg?1733763510_1"
    ],
    "url": "https://www.meatfly.sk/panska-snb-ski-bunda-meatfly-cronos-morph-black_z131757/",
-   "checkedAt": "2026-12-25T19:30:41.245Z",
+   "checkedAt": "2026-12-25T19:32:26.216Z",
    "stockUnknown": true
   },
   {
@@ -4644,7 +4644,7 @@
     "https://cdn.shopify.com/s/files/1/0962/3833/8388/files/Houston_22294-NV_Navy_4051_1280x1280_d9963067-802f-4b09-99b7-9306a8058ee9.jpg?v=1753743130&width=700"
    ],
    "url": "https://cultizm.com/products/houston-mesh-cotton-us-army-air-force-print-t-shirt-navy",
-   "checkedAt": "2026-12-25T19:30:13.378Z"
+   "checkedAt": "2026-12-25T19:31:59.541Z"
   },
   {
    "id": "cultizm:houston-mesh-cotton-us-army-air-force-print-t-shirt-off-white",
@@ -4678,7 +4678,7 @@
     "https://cdn.shopify.com/s/files/1/0962/3833/8388/files/Houston_22294-OF_Off_White_4038_1280x1280_ebf0738d-bccc-4e70-86b7-cd2e02a01cd9.jpg?v=1753743123&width=700"
    ],
    "url": "https://cultizm.com/products/houston-mesh-cotton-us-army-air-force-print-t-shirt-off-white",
-   "checkedAt": "2026-12-25T19:30:13.378Z"
+   "checkedAt": "2026-12-25T19:31:59.541Z"
   },
   {
    "id": "meatfly:snb-ski-okuliare-meatfly-norton-clouds-pink_z131695",
@@ -4706,7 +4706,7 @@
     "https://www.meatfly.sk/data/tmp/2/6/155556_2.jpg?1734098803_1"
    ],
    "url": "https://www.meatfly.sk/snb-ski-okuliare-meatfly-norton-clouds-pink_z131695/",
-   "checkedAt": "2026-12-25T19:30:41.245Z",
+   "checkedAt": "2026-12-25T19:32:26.216Z",
    "stockUnknown": true
   },
   {
@@ -4735,7 +4735,7 @@
     "https://www.meatfly.sk/data/tmp/2/6/153526_2.jpg?1729517145_1"
    ],
    "url": "https://www.meatfly.sk/snb-ski-okuliare-meatfly-norton-lime-moosy_z131694/",
-   "checkedAt": "2026-12-25T19:30:41.245Z",
+   "checkedAt": "2026-12-25T19:32:26.216Z",
    "stockUnknown": true
   },
   {
@@ -4768,7 +4768,7 @@
     "https://www.careofcarl.com/bilder/artiklar/28369011r.jpg?m=1743694438"
    ],
    "url": "https://www.careofcarl.com/en/jlindeberg-barry-wr-tech-blazer-moonbeam",
-   "checkedAt": "2026-12-25T19:30:29.793Z"
+   "checkedAt": "2026-12-25T19:32:16.735Z"
   },
   {
    "id": "careofcarl:jlindeberg-remus-knitted-resort-shirt-skywriting",
@@ -4799,7 +4799,7 @@
     "https://www.careofcarl.com/bilder/artiklar/31552511r.jpg?m=1778240536"
    ],
    "url": "https://www.careofcarl.com/en/jlindeberg-remus-knitted-resort-shirt-skywriting",
-   "checkedAt": "2026-12-25T19:30:29.793Z"
+   "checkedAt": "2026-12-25T19:32:16.735Z"
   },
   {
    "id": "footshop:463954",
@@ -4831,7 +4831,7 @@
     "https://static.ftshp.digital/img/p/1/7/9/7/9/6/7/1797967-full_product.jpg"
    ],
    "url": "https://www.footshop.sk/sk/tricka/463954-carhartt-wip-s-s-cloud-heart-t-shirt-unisex-white.html",
-   "checkedAt": "2026-12-25T19:30:24.626Z"
+   "checkedAt": "2026-12-25T19:32:12.068Z"
   },
   {
    "id": "footshop:463981",
@@ -4863,7 +4863,7 @@
     "https://static.ftshp.digital/img/p/1/7/2/5/1/6/0/1725160-full_product.jpg"
    ],
    "url": "https://www.footshop.sk/sk/panske-tricka/463981-carhartt-wip-s-s-blocks-t-shirt-unisex-black.html",
-   "checkedAt": "2026-12-25T19:30:24.626Z"
+   "checkedAt": "2026-12-25T19:32:12.068Z"
   },
   {
    "id": "skatedeluxe:antix-academia-organic-jacket-black_p171652",
@@ -4894,7 +4894,7 @@
     "https://cdn.skatedeluxe.com/thumb/TtxlwmgTfWCF_TBySXIt9CkAnTc=/fit-in/300x350/filters:fill(white):brightness(-4)/product/171652-2-Antix-AcademiaOrganic.jpg"
    ],
    "url": "https://www.skatedeluxe.com/en/p/antix-academia-organic-jacket-black_p171652",
-   "checkedAt": "2026-12-25T19:30:23.943Z",
+   "checkedAt": "2026-12-25T19:32:10.988Z",
    "stockUnknown": true
   },
   {
@@ -4926,7 +4926,7 @@
     "https://cdn.skatedeluxe.com/thumb/Hw4WnzibJY0wq1T0dXXmGzBaW1s=/fit-in/300x350/filters:fill(white):brightness(-4)/product/151450-2-Antix-Armor.jpg"
    ],
    "url": "https://www.skatedeluxe.com/en/p/antix-armor-vest-black_p151450",
-   "checkedAt": "2026-12-25T19:30:23.943Z",
+   "checkedAt": "2026-12-25T19:32:10.988Z",
    "stockUnknown": true
   },
   {
@@ -4958,7 +4958,7 @@
     "https://cdn.skatedeluxe.com/thumb/nMf5Ei8grwgMNfNjZbm5TYbVuNc=/fit-in/300x350/filters:fill(white):brightness(-4)/product/171641-2-Antix-HermesOrganic.jpg"
    ],
    "url": "https://www.skatedeluxe.com/en/p/antix-hermes-organic-hoodie-cream_p171641",
-   "checkedAt": "2026-12-25T19:30:23.943Z",
+   "checkedAt": "2026-12-25T19:32:10.988Z",
    "stockUnknown": true
   },
   {
@@ -4993,7 +4993,7 @@
     "https://static.ftshp.digital/img/p/1/9/2/8/6/6/8/1928668-full_product.jpg"
    ],
    "url": "https://www.footshop.sk/sk/bombery/542272-adidas-satin-sst-bomber-jacket-black-white-grey-three.html",
-   "checkedAt": "2026-12-25T19:30:24.626Z"
+   "checkedAt": "2026-12-25T19:32:12.068Z"
   },
   {
    "id": "cultizm:barbour-arnham-oversized-oxford-jungle-shirt-white",
@@ -5028,7 +5028,7 @@
     "https://cdn.shopify.com/s/files/1/0962/3833/8388/files/MSH5734WH11_05detaila.jpg?v=1770989260&width=700"
    ],
    "url": "https://cultizm.com/products/barbour-arnham-oversized-oxford-jungle-shirt-white",
-   "checkedAt": "2026-12-25T19:30:13.378Z"
+   "checkedAt": "2026-12-25T19:31:59.541Z"
   },
   {
    "id": "horsefeathers:bunda-larra-ii-silver-birch_z38870",
@@ -5062,7 +5062,7 @@
     "https://horsefeathers.b-cdn.net/data/tmp/2/0/104440_2.jpg?1696890707_1"
    ],
    "url": "https://www.horsefeathers.sk/bunda-larra-ii-silver-birch_z38870/",
-   "checkedAt": "2026-12-25T19:30:24.061Z"
+   "checkedAt": "2026-12-25T19:32:10.124Z"
   },
   {
    "id": "horsefeathers:nakrcnik-lota-mojave-black_z40112",
@@ -5090,7 +5090,7 @@
     "https://horsefeathers.b-cdn.net/data/tmp/2/7/115417_2.jpg?1729174492_1"
    ],
    "url": "https://www.horsefeathers.sk/nakrcnik-lota-mojave-black_z40112/",
-   "checkedAt": "2026-12-25T19:30:24.061Z"
+   "checkedAt": "2026-12-25T19:32:10.124Z"
   },
   {
    "id": "meatfly:snb-ski-okuliare-meatfly-zoomer-clouds-pink_z131692",
@@ -5118,7 +5118,7 @@
     "https://www.meatfly.sk/data/tmp/2/2/155562_2.jpg?1734098825_1"
    ],
    "url": "https://www.meatfly.sk/snb-ski-okuliare-meatfly-zoomer-clouds-pink_z131692/",
-   "checkedAt": "2026-12-25T19:30:41.245Z",
+   "checkedAt": "2026-12-25T19:32:26.216Z",
    "stockUnknown": true
   },
   {
@@ -5147,7 +5147,7 @@
     "https://www.meatfly.sk/data/tmp/2/8/155568_2.jpg?1734098850_1"
    ],
    "url": "https://www.meatfly.sk/snb-ski-okuliare-meatfly-zoomer-morph-black_z131691/",
-   "checkedAt": "2026-12-25T19:30:41.245Z",
+   "checkedAt": "2026-12-25T19:32:26.216Z",
    "stockUnknown": true
   },
   {
@@ -5176,7 +5176,7 @@
     "https://www.meatfly.sk/data/tmp/2/4/155574_2.jpg?1734098883_1"
    ],
    "url": "https://www.meatfly.sk/snb-ski-okuliare-meatfly-zoomer-mosaic_z131693/",
-   "checkedAt": "2026-12-25T19:30:41.245Z",
+   "checkedAt": "2026-12-25T19:32:26.216Z",
    "stockUnknown": true
   },
   {
@@ -5213,7 +5213,7 @@
     "https://static.ftshp.digital/img/p/1/7/7/2/9/6/2/1772962-full_product.jpg"
    ],
    "url": "https://www.footshop.sk/sk/kratasy/487129-nike-tech-men-s-oversized-fleece-shorts-anthracite-black.html",
-   "checkedAt": "2026-12-25T19:30:24.626Z"
+   "checkedAt": "2026-12-25T19:32:12.068Z"
   },
   {
    "id": "cultizm:houston-half-zip-sweatshirt-us-air-force-grey",
@@ -5247,7 +5247,7 @@
     "https://cdn.shopify.com/s/files/1/0962/3833/8388/files/116A4202.jpg?v=1767771978&width=700"
    ],
    "url": "https://cultizm.com/products/houston-half-zip-sweatshirt-us-air-force-grey",
-   "checkedAt": "2026-12-25T19:30:13.378Z"
+   "checkedAt": "2026-12-25T19:31:59.541Z"
   },
   {
    "id": "meatfly:snb-ski-okuliare-meatfly-ekko-xl-green_z122690",
@@ -5275,7 +5275,7 @@
     "https://www.meatfly.sk/data/tmp/2/8/118958_2.jpg?1636019717_1"
    ],
    "url": "https://www.meatfly.sk/snb-ski-okuliare-meatfly-ekko-xl-green_z122690/",
-   "checkedAt": "2026-12-25T19:30:41.245Z",
+   "checkedAt": "2026-12-25T19:32:26.216Z",
    "stockUnknown": true
   },
   {
@@ -5313,7 +5313,7 @@
     "https://cdn.shopify.com/s/files/1/0962/3833/8388/files/Flea-T_FLSN1_White_2749_1280x1280_e0d821ec-ce21-466e-9cbd-72ca5b8426f7.jpg?v=1753742624&width=700"
    ],
    "url": "https://cultizm.com/products/flea-t-sweatshirt-plain-pigment-dyed-off-white",
-   "checkedAt": "2026-12-25T19:30:13.378Z"
+   "checkedAt": "2026-12-25T19:31:59.541Z"
   },
   {
    "id": "careofcarl:les-deux-bouquet-knitted-short-sleeve-shirt-eggnog-white",
@@ -5344,7 +5344,7 @@
     "https://www.careofcarl.com/bilder/artiklar/31619011r.jpg?m=1777985431"
    ],
    "url": "https://www.careofcarl.com/en/les-deux-bouquet-knitted-short-sleeve-shirt-eggnog-white",
-   "checkedAt": "2026-12-25T19:30:29.793Z"
+   "checkedAt": "2026-12-25T19:32:16.735Z"
   },
   {
    "id": "footshop:410044",
@@ -5375,7 +5375,7 @@
     "https://static.ftshp.digital/img/p/1/5/3/0/6/1/0/1530610-full_product.jpg"
    ],
    "url": "https://www.footshop.sk/sk/dzinsy/410044-carhartt-wip-w-brandon-pant-blue-stone-bleached.html",
-   "checkedAt": "2026-12-25T19:30:24.626Z"
+   "checkedAt": "2026-12-25T19:32:12.068Z"
   },
   {
    "id": "horsefeathers:kratasy-macks-black_z14211",
@@ -5408,7 +5408,7 @@
     "https://horsefeathers.b-cdn.net/data/tmp/2/5/65105_2.jpg?1635949169_1"
    ],
    "url": "https://www.horsefeathers.sk/kratasy-macks-black_z14211/",
-   "checkedAt": "2026-12-25T19:30:24.061Z"
+   "checkedAt": "2026-12-25T19:32:10.124Z"
   },
   {
    "id": "footshop:410227",
@@ -5438,7 +5438,7 @@
     "https://static.ftshp.digital/img/p/1/5/1/9/0/2/1/1519021-full_product.jpg"
    ],
    "url": "https://www.footshop.sk/sk/tricka/410227-carhartt-wip-ss-university-script-t-shirt-unisex-black-white.html",
-   "checkedAt": "2026-12-25T19:30:24.626Z"
+   "checkedAt": "2026-12-25T19:32:12.068Z"
   },
   {
    "id": "footshop:464338",
@@ -5468,7 +5468,7 @@
     "https://static.ftshp.digital/img/p/1/7/7/3/6/0/4/1773604-full_product.jpg"
    ],
    "url": "https://www.footshop.sk/sk/siltovky/464338-carhartt-wip-postal-cap-black.html",
-   "checkedAt": "2026-12-25T19:30:24.626Z"
+   "checkedAt": "2026-12-25T19:32:12.068Z"
   },
   {
    "id": "careofcarl:knowledgecotton-apparel-loose-linen-shorts-total-eclipse",
@@ -5499,7 +5499,7 @@
     "https://www.careofcarl.com/bilder/artiklar/26023011r.jpg?m=1743693541"
    ],
    "url": "https://www.careofcarl.com/en/knowledgecotton-apparel-loose-linen-shorts-total-eclipse",
-   "checkedAt": "2026-12-25T19:30:29.793Z"
+   "checkedAt": "2026-12-25T19:32:16.735Z"
   },
   {
    "id": "skatedeluxe:antix-sherpa-fleece-vest-black_p159299",
@@ -5531,7 +5531,7 @@
     "https://cdn.skatedeluxe.com/thumb/Y7IkoPiuRepg2c1uL4mBD7AK9aA=/fit-in/300x350/filters:fill(white):brightness(-4)/product/159299-0-Antix-SherpaFleece.jpg"
    ],
    "url": "https://www.skatedeluxe.com/en/p/antix-sherpa-fleece-vest-black_p159299",
-   "checkedAt": "2026-12-25T19:30:23.943Z",
+   "checkedAt": "2026-12-25T19:32:10.988Z",
    "stockUnknown": true
   },
   {
@@ -5567,7 +5567,7 @@
     "https://cdn.shopify.com/s/files/1/0962/3833/8388/files/Houston_22452_Print_Ringer_Tee_FFA_Grey_Black_1600.jpg?v=1779201771&width=700"
    ],
    "url": "https://cultizm.com/products/houston-ffa-printed-ringer-t-shirt-grey-black",
-   "checkedAt": "2026-12-25T19:30:13.378Z"
+   "checkedAt": "2026-12-25T19:31:59.541Z"
   },
   {
    "id": "cultizm:houston-ffa-printed-ringer-t-shirt-white-navy",
@@ -5602,7 +5602,7 @@
     "https://cdn.shopify.com/s/files/1/0962/3833/8388/files/Houston_22452_Print_Ringer_Tee_FFA_White_Navy_1603.jpg?v=1779201791&width=700"
    ],
    "url": "https://cultizm.com/products/houston-ffa-printed-ringer-t-shirt-white-navy",
-   "checkedAt": "2026-12-25T19:30:13.378Z"
+   "checkedAt": "2026-12-25T19:31:59.541Z"
   },
   {
    "id": "footshop:499735",
@@ -5634,7 +5634,7 @@
     "https://static.ftshp.digital/img/p/1/8/3/4/0/3/6/1834036-full_product.jpg"
    ],
    "url": "https://www.footshop.sk/sk/panske-tricka/499735-carhartt-wip-s-s-gracious-t-shirt-unisex-black.html",
-   "checkedAt": "2026-12-25T19:30:24.626Z"
+   "checkedAt": "2026-12-25T19:32:12.068Z"
   },
   {
    "id": "cultizm:merz-b-schwanen-vfbh02-bucket-hat-green-stone",
@@ -5668,7 +5668,7 @@
     "https://cdn.shopify.com/s/files/1/0962/3833/8388/files/Merz_B__Schwanen_VFBH02_402_Green_Stone_0289.jpg?v=1763392704&width=700"
    ],
    "url": "https://cultizm.com/products/merz-b-schwanen-vfbh02-bucket-hat-green-stone",
-   "checkedAt": "2026-12-25T19:30:13.378Z"
+   "checkedAt": "2026-12-25T19:31:59.541Z"
   },
   {
    "id": "footshop:548257",
@@ -5700,7 +5700,7 @@
     "https://static.ftshp.digital/img/p/1/9/6/2/6/5/5/1962655-full_product.webp"
    ],
    "url": "https://www.footshop.sk/sk/vesty/548257-napapijri-yupik-v-2-multi.html",
-   "checkedAt": "2026-12-25T19:30:24.626Z"
+   "checkedAt": "2026-12-25T19:32:12.068Z"
   },
   {
    "id": "skatedeluxe:anuell-ventum-polar-fleece-jacket-black_p166170",
@@ -5732,7 +5732,7 @@
     "https://cdn.skatedeluxe.com/thumb/iElMRKFEGfdQ2ah0u4eQ7GQF4l8=/fit-in/300x350/filters:fill(white):brightness(-4)/product/166170-7-Anuell-VentumPolarFleece.jpg?v=1"
    ],
    "url": "https://www.skatedeluxe.com/en/p/anuell-ventum-polar-fleece-jacket-black_p166170",
-   "checkedAt": "2026-12-25T19:30:23.943Z",
+   "checkedAt": "2026-12-25T19:32:10.988Z",
    "stockUnknown": true
   },
   {
@@ -5765,7 +5765,7 @@
     "https://cdn.skatedeluxe.com/thumb/9zrAXuY-NmKruC63vpg5Qm0sCvg=/fit-in/300x350/filters:fill(white):brightness(-4)/product/166171-7-Anuell-VentumPolarFleece.jpg?v=1"
    ],
    "url": "https://www.skatedeluxe.com/en/p/anuell-ventum-polar-fleece-jacket-forest_p166171",
-   "checkedAt": "2026-12-25T19:30:23.943Z",
+   "checkedAt": "2026-12-25T19:32:10.988Z",
    "stockUnknown": true
   },
   {
@@ -5798,7 +5798,7 @@
     "https://cdn.skatedeluxe.com/thumb/oAKXBfqlZpJN9onHsxEGvCcsEj8=/fit-in/300x350/filters:fill(white):brightness(-4)/product/171661-2-Anuell-CratorMonsOrganic.jpg"
    ],
    "url": "https://www.skatedeluxe.com/en/p/anuell-crator-mons-organic-hoodie-heather-grey_p171661",
-   "checkedAt": "2026-12-25T19:30:23.943Z",
+   "checkedAt": "2026-12-25T19:32:10.988Z",
    "stockUnknown": true
   },
   {
@@ -5829,7 +5829,7 @@
     "https://static.ftshp.digital/img/p/1/7/7/3/5/9/2/1773592-full_product.jpg"
    ],
    "url": "https://www.footshop.sk/sk/siltovky/464311-carhartt-wip-cloud-heart-trucker-cap-black.html",
-   "checkedAt": "2026-12-25T19:30:24.626Z"
+   "checkedAt": "2026-12-25T19:32:12.068Z"
   },
   {
    "id": "cultizm:houston-u-s-cotton-r-v-hoodie-navy-print-heather-grey",
@@ -5865,7 +5865,7 @@
     "https://cdn.shopify.com/s/files/1/0962/3833/8388/files/Houston_22312_U-S-_Cotton_R-V_Hoodie_U-S-NAVY_Grey_5555_800x800_2x_b3e9acb5-27a4-415d-9270-8212c38401c1.jpg?v=1759185706&width=700"
    ],
    "url": "https://cultizm.com/products/houston-u-s-cotton-r-v-hoodie-navy-print-heather-grey",
-   "checkedAt": "2026-12-25T19:30:13.378Z"
+   "checkedAt": "2026-12-25T19:31:59.541Z"
   },
   {
    "id": "footshop:557416",
@@ -5899,7 +5899,7 @@
     "https://static.ftshp.digital/img/p/1/9/6/8/1/9/6/1968196-full_product.webp"
    ],
    "url": "https://www.footshop.sk/sk/kosele/557416-dickies-gulfport-flannel-shirt-black.html",
-   "checkedAt": "2026-12-25T19:30:24.626Z"
+   "checkedAt": "2026-12-25T19:32:12.068Z"
   },
   {
    "id": "cultizm:carhartt-wip-l-s-keene-shirt-keene-stripe-curacao",
@@ -5931,7 +5931,7 @@
     "https://cdn.shopify.com/s/files/1/0962/3833/8388/files/I036805_3T5_XX-ST-02.jpg?v=1779884592&width=700"
    ],
    "url": "https://cultizm.com/products/carhartt-wip-l-s-keene-shirt-keene-stripe-curacao",
-   "checkedAt": "2026-12-25T19:30:13.378Z"
+   "checkedAt": "2026-12-25T19:31:59.541Z"
   },
   {
    "id": "footshop:464062",
@@ -5965,7 +5965,7 @@
     "https://static.ftshp.digital/img/p/1/7/4/1/1/5/6/1741156-full_product.jpg"
    ],
    "url": "https://www.footshop.sk/sk/panske-mikiny/464062-carhartt-wip-hooded-nelson-sweat-unisex-gentle-green.html",
-   "checkedAt": "2026-12-25T19:30:24.626Z"
+   "checkedAt": "2026-12-25T19:32:12.068Z"
   },
   {
    "id": "cultizm:flea-t-sweatshirt-plain-pigment-dyed-mint-1",
@@ -5999,7 +5999,7 @@
     "https://cdn.shopify.com/s/files/1/0962/3833/8388/files/FleaT_FLS995_Sweatshirt_Pigment_Dyed_mint5074.jpg?v=1780323256&width=700"
    ],
    "url": "https://cultizm.com/products/flea-t-sweatshirt-plain-pigment-dyed-mint-1",
-   "checkedAt": "2026-12-25T19:30:13.378Z"
+   "checkedAt": "2026-12-25T19:31:59.541Z"
   },
   {
    "id": "skatedeluxe:antix-danza-organic-sweatshirt-royal-blue_p171634",
@@ -6030,7 +6030,7 @@
     "https://cdn.skatedeluxe.com/thumb/Uizaj9w0YcVYr7q03-UGXlkBfSE=/fit-in/300x350/filters:fill(white):brightness(-4)/product/171634-2-Antix-DanzaOrganic.jpg?v=2"
    ],
    "url": "https://www.skatedeluxe.com/en/p/antix-danza-organic-sweatshirt-royal-blue_p171634",
-   "checkedAt": "2026-12-25T19:30:23.943Z",
+   "checkedAt": "2026-12-25T19:32:10.988Z",
    "stockUnknown": true
   },
   {
@@ -6063,7 +6063,7 @@
     "https://cdn.skatedeluxe.com/thumb/bMF2XClYVEO7X5OvC86Hvfs-7kM=/fit-in/300x350/filters:fill(white):brightness(-4)/product/171633-2-Antix-MacedonOrganic.jpg?v=1"
    ],
    "url": "https://www.skatedeluxe.com/en/p/antix-macedon-sweatshirt-heather-grey_p171633",
-   "checkedAt": "2026-12-25T19:30:23.943Z",
+   "checkedAt": "2026-12-25T19:32:10.988Z",
    "stockUnknown": true
   },
   {
@@ -6095,7 +6095,7 @@
     "https://static.ftshp.digital/img/p/1/7/9/8/0/1/8/1798018-full_product.jpg"
    ],
    "url": "https://www.footshop.sk/sk/tricka/463966-carhartt-wip-s-s-spoiled-t-shirt-unisex-black.html",
-   "checkedAt": "2026-12-25T19:30:24.626Z"
+   "checkedAt": "2026-12-25T19:32:12.068Z"
   },
   {
    "id": "skatedeluxe:reell-solid-jeans-anthracite-wash_p173012",
@@ -6127,7 +6127,7 @@
     "https://cdn.skatedeluxe.com/thumb/pNw17PX0lHNufrGHNEX8pwtFAXU=/fit-in/300x350/filters:fill(white):brightness(-4)/product/173012-6-REELL-Solid.jpg"
    ],
    "url": "https://www.skatedeluxe.com/en/p/reell-solid-jeans-anthracite-wash_p173012",
-   "checkedAt": "2026-12-25T19:30:23.943Z",
+   "checkedAt": "2026-12-25T19:32:10.988Z",
    "stockUnknown": true
   },
   {
@@ -6158,7 +6158,7 @@
     "https://cdn.skatedeluxe.com/thumb/X2EINCM-NTVB07MoNTBXrjXv3WQ=/fit-in/300x350/filters:fill(white):brightness(-4)/product/176538-0-REELL-Solid.jpg"
    ],
    "url": "https://www.skatedeluxe.com/en/p/reell-solid-jeans-dune_p176538",
-   "checkedAt": "2026-12-25T19:30:23.943Z",
+   "checkedAt": "2026-12-25T19:32:10.988Z",
    "stockUnknown": true
   },
   {
@@ -6189,7 +6189,7 @@
     "https://www.meatfly.sk/data/tmp/2/0/155110_2.jpg?1733762664_1"
    ],
    "url": "https://www.meatfly.sk/damska-snb-ski-bunda-meatfly-kirsten-dusty-color-dots_z131807/",
-   "checkedAt": "2026-12-25T19:30:41.245Z",
+   "checkedAt": "2026-12-25T19:32:26.216Z",
    "stockUnknown": true
   },
   {
@@ -6220,7 +6220,7 @@
     "https://www.meatfly.sk/data/tmp/2/6/155116_2.jpg?1733762699_1"
    ],
    "url": "https://www.meatfly.sk/damska-snb-ski-bunda-meatfly-kirsten-latte-dusty-rose_z131800/",
-   "checkedAt": "2026-12-25T19:30:41.245Z",
+   "checkedAt": "2026-12-25T19:32:26.216Z",
    "stockUnknown": true
   },
   {
@@ -6252,7 +6252,7 @@
     "https://www.meatfly.sk/data/tmp/2/2/155122_2.jpg?1733762724_1"
    ],
    "url": "https://www.meatfly.sk/damska-snb-ski-bunda-meatfly-kirsten-magnolia-black_z131804/",
-   "checkedAt": "2026-12-25T19:30:41.245Z",
+   "checkedAt": "2026-12-25T19:32:26.216Z",
    "stockUnknown": true
   },
   {
@@ -6283,7 +6283,7 @@
     "https://www.meatfly.sk/data/tmp/2/4/155134_2.jpg?1733762850_1"
    ],
    "url": "https://www.meatfly.sk/damska-snb-ski-bunda-meatfly-kirsten-white-sunflower_z131802/",
-   "checkedAt": "2026-12-25T19:30:41.245Z",
+   "checkedAt": "2026-12-25T19:32:26.216Z",
    "stockUnknown": true
   },
   {
@@ -6316,7 +6316,7 @@
     "https://horsefeathers.b-cdn.net/data/tmp/2/5/114165_2.jpg?1727890664_1"
    ],
    "url": "https://www.horsefeathers.sk/bunda-mija-ii-malaga_z40082/",
-   "checkedAt": "2026-12-25T19:30:24.061Z"
+   "checkedAt": "2026-12-25T19:32:10.124Z"
   },
   {
    "id": "cultizm:houston-u-s-cotton-r-v-sweatshirt-navy-print-heather-grey",
@@ -6351,7 +6351,7 @@
     "https://cdn.shopify.com/s/files/1/0962/3833/8388/files/116A4198.jpg?v=1767772019&width=700"
    ],
    "url": "https://cultizm.com/products/houston-u-s-cotton-r-v-sweatshirt-navy-print-heather-grey",
-   "checkedAt": "2026-12-25T19:30:13.378Z"
+   "checkedAt": "2026-12-25T19:31:59.541Z"
   },
   {
    "id": "footshop:384157",
@@ -6383,7 +6383,7 @@
     "https://static.ftshp.digital/img/p/1/4/2/9/7/4/4/1429744-full_product.jpg"
    ],
    "url": "https://www.footshop.sk/sk/vesty/384157-ftshp-silver-lining-quilted-vest-unisex-black.html",
-   "checkedAt": "2026-12-25T19:30:24.626Z"
+   "checkedAt": "2026-12-25T19:32:12.068Z"
   },
   {
    "id": "cultizm:flea-t-t-shirt-pigment-dyed-off-white",
@@ -6419,7 +6419,7 @@
     "https://cdn.shopify.com/s/files/1/0962/3833/8388/files/Flea-T_FLTN1_White_2745_1280x1280_35f6f030-4abb-4c9f-8c68-a70664edec67.jpg?v=1753742615&width=700"
    ],
    "url": "https://cultizm.com/products/flea-t-t-shirt-pigment-dyed-off-white",
-   "checkedAt": "2026-12-25T19:30:13.378Z"
+   "checkedAt": "2026-12-25T19:31:59.541Z"
   },
   {
    "id": "horsefeathers:tricko-instinct-indigo_z41714",
@@ -6451,7 +6451,7 @@
     "https://horsefeathers.b-cdn.net/data/tmp/2/0/126520_2.jpg?1772025992_1"
    ],
    "url": "https://www.horsefeathers.sk/tricko-instinct-indigo_z41714/",
-   "checkedAt": "2026-12-25T19:30:24.061Z"
+   "checkedAt": "2026-12-25T19:32:10.124Z"
   },
   {
    "id": "footshop:499756",
@@ -6482,7 +6482,7 @@
     "https://static.ftshp.digital/img/p/1/8/3/4/0/5/7/1834057-full_product.jpg"
    ],
    "url": "https://www.footshop.sk/sk/tricka/499756-carhartt-wip-s-s-bumper-car-t-shirt-unisex-black.html",
-   "checkedAt": "2026-12-25T19:30:24.626Z"
+   "checkedAt": "2026-12-25T19:32:12.068Z"
   },
   {
    "id": "horsefeathers:bunda-derin-ii-tea-rose_z38883",
@@ -6515,7 +6515,7 @@
     "https://horsefeathers.b-cdn.net/data/tmp/2/5/104355_2.jpg?1696871990_1"
    ],
    "url": "https://www.horsefeathers.sk/bunda-derin-ii-tea-rose_z38883/",
-   "checkedAt": "2026-12-25T19:30:24.061Z"
+   "checkedAt": "2026-12-25T19:32:10.124Z"
   },
   {
    "id": "uskees:4012-lambswool-snowflake-coriander",
@@ -6547,7 +6547,7 @@
     "https://cdn.shopify.com/s/files/1/0047/6921/8632/files/4012-coriander-snowflake-hat-model-side.jpg?v=1735663734&width=700"
    ],
    "url": "https://uskees.com/products/4012-lambswool-snowflake-coriander",
-   "checkedAt": "2026-12-25T19:30:12.807Z"
+   "checkedAt": "2026-12-25T19:31:59.376Z"
   },
   {
    "id": "uskees:4012-lambswool-snowflake-hat-dusty-pink",
@@ -6579,7 +6579,7 @@
     "https://cdn.shopify.com/s/files/1/0047/6921/8632/files/4012-dusty-pink-snowflake-hat-model-side.jpg?v=1735662792&width=700"
    ],
    "url": "https://uskees.com/products/4012-lambswool-snowflake-hat-dusty-pink",
-   "checkedAt": "2026-12-25T19:30:12.807Z"
+   "checkedAt": "2026-12-25T19:31:59.376Z"
   },
   {
    "id": "uskees:4012-lambswool-snowflake-hat-khaki",
@@ -6611,7 +6611,7 @@
     "https://cdn.shopify.com/s/files/1/0047/6921/8632/files/4012-khaki-snowflake-hat-model-side.jpg?v=1735663053&width=700"
    ],
    "url": "https://uskees.com/products/4012-lambswool-snowflake-hat-khaki",
-   "checkedAt": "2026-12-25T19:30:12.807Z"
+   "checkedAt": "2026-12-25T19:31:59.376Z"
   },
   {
    "id": "skatedeluxe:anuell-kozor-fleece-half-zip-sweatshirt-navy-light-blue_p171675",
@@ -6643,7 +6643,7 @@
     "https://cdn.skatedeluxe.com/thumb/I3yztWvaLhgvxHTaIM4gVh5OHFY=/fit-in/300x350/filters:fill(white):brightness(-4)/product/171675-2-Anuell-KozorFleeceHalfZip.jpg"
    ],
    "url": "https://www.skatedeluxe.com/en/p/anuell-kozor-fleece-half-zip-sweatshirt-navy-light-blue_p171675",
-   "checkedAt": "2026-12-25T19:30:23.943Z",
+   "checkedAt": "2026-12-25T19:32:10.988Z",
    "stockUnknown": true
   },
   {
@@ -6677,7 +6677,7 @@
     "https://horsefeathers.b-cdn.net/data/tmp/2/5/114145_2.jpg?1727890525_1"
    ],
    "url": "https://www.horsefeathers.sk/bunda-derin-ii-malaga_z40072/",
-   "checkedAt": "2026-12-25T19:30:24.061Z"
+   "checkedAt": "2026-12-25T19:32:10.124Z"
   },
   {
    "id": "skatedeluxe:anuell-basator-organic-hoodie-vintage-charcoal_p168468",
@@ -6708,7 +6708,7 @@
     "https://cdn.skatedeluxe.com/thumb/B3PKs_u-QXBY16etRrA-Ap46NaQ=/fit-in/300x350/filters:fill(white):brightness(-4)/product/168468-2-Anuell-BasatorOrganic.jpg"
    ],
    "url": "https://www.skatedeluxe.com/en/p/anuell-basator-organic-hoodie-vintage-charcoal_p168468",
-   "checkedAt": "2026-12-25T19:30:23.943Z",
+   "checkedAt": "2026-12-25T19:32:10.988Z",
    "stockUnknown": true
   },
   {
@@ -6743,7 +6743,7 @@
     "https://www.careofcarl.com/bilder/artiklar/32034711r.jpg?m=1786451564"
    ],
    "url": "https://www.careofcarl.com/en/jlindeberg-art-signature-ii-sneaker-brindle",
-   "checkedAt": "2026-12-25T19:30:29.793Z"
+   "checkedAt": "2026-12-25T19:32:16.735Z"
   },
   {
    "id": "skatedeluxe:carhartt-wip-american-script-sweatshirt-black_p115815",
@@ -6774,7 +6774,7 @@
     "https://cdn.skatedeluxe.com/thumb/SjBinH2dF-Qx-0ZXlpatl_udvEM=/fit-in/300x350/filters:fill(white):brightness(-4)/product/115815-2-CarharttWIP-AmericanScript.jpg"
    ],
    "url": "https://www.skatedeluxe.com/en/p/carhartt-wip-american-script-sweatshirt-black_p115815",
-   "checkedAt": "2026-12-25T19:30:23.943Z",
+   "checkedAt": "2026-12-25T19:32:10.988Z",
    "stockUnknown": true
   },
   {
@@ -6806,7 +6806,7 @@
     "https://static.ftshp.digital/img/p/1/7/4/6/8/0/8/1746808-full_product.jpg"
    ],
    "url": "https://www.footshop.sk/sk/tricka/463918-carhartt-wip-s-s-coat-of-arms-t-shirt-unisex-white.html",
-   "checkedAt": "2026-12-25T19:30:24.626Z"
+   "checkedAt": "2026-12-25T19:32:12.068Z"
   },
   {
    "id": "footshop:561220",
@@ -6841,7 +6841,7 @@
     "https://static.ftshp.digital/img/p/2/0/0/4/1/9/0/2004190-full_product.webp"
    ],
    "url": "https://www.footshop.sk/sk/panske-kosele/561220-dickies-jerome-cropped-flannel-shirt-deep-claret.html",
-   "checkedAt": "2026-12-25T19:30:24.626Z"
+   "checkedAt": "2026-12-25T19:32:12.068Z"
   },
   {
    "id": "skatedeluxe:antix-academia-sweatshirt-heather-grey_p171654",
@@ -6873,7 +6873,7 @@
     "https://cdn.skatedeluxe.com/thumb/S5icQ-q78tbMksTHd1-6jPJxjYg=/fit-in/300x350/filters:fill(white):brightness(-4)/product/171654-2-Antix-AcademiaOrganic.jpg?v=1"
    ],
    "url": "https://www.skatedeluxe.com/en/p/antix-academia-sweatshirt-heather-grey_p171654",
-   "checkedAt": "2026-12-25T19:30:23.943Z",
+   "checkedAt": "2026-12-25T19:32:10.988Z",
    "stockUnknown": true
   },
   {
@@ -6903,7 +6903,7 @@
     "https://edwin-europe.com/media/catalog/product/cache/55780bc57e7e1f026cfce806bc69fb36/i/0/i004443_6000-st-02.jpg"
    ],
    "url": "https://edwin-europe.com/sk-en/bandana-100-cotton-red-i004443-60-00",
-   "checkedAt": "2026-12-25T19:30:14.759Z",
+   "checkedAt": "2026-12-25T19:32:01.218Z",
    "stockUnknown": true
   },
   {
@@ -6938,7 +6938,7 @@
     "https://cdn.shopify.com/s/files/1/0962/3833/8388/files/Houston_41354_Cotton_Aloha_Shirt_Palm_Tree_Terracotta_1593.jpg?v=1779201991&width=700"
    ],
    "url": "https://cultizm.com/products/houston-palm-tree-cotton-aloha-shirt-terracotta",
-   "checkedAt": "2026-12-25T19:30:13.378Z"
+   "checkedAt": "2026-12-25T19:31:59.541Z"
   },
   {
    "id": "skatedeluxe:anuell-ventest-polar-fleece-vest-forest_p166169",
@@ -6970,7 +6970,7 @@
     "https://cdn.skatedeluxe.com/thumb/xPyDrdsu3Bqq47A-mbZ28BzktnE=/fit-in/300x350/filters:fill(white):brightness(-4)/product/166169-6-Anuell-VentestPolarFleece.jpg"
    ],
    "url": "https://www.skatedeluxe.com/en/p/anuell-ventest-polar-fleece-vest-forest_p166169",
-   "checkedAt": "2026-12-25T19:30:23.943Z",
+   "checkedAt": "2026-12-25T19:32:10.988Z",
    "stockUnknown": true
   },
   {
@@ -7003,7 +7003,7 @@
     "https://cdn.skatedeluxe.com/thumb/DYg-tJsYLKjg2Mel1NB2WCUlMFY=/fit-in/300x350/filters:fill(white):brightness(-4)/product/176885-2-SOURSOLUTION-NinjaMicroFleece.jpg"
    ],
    "url": "https://www.skatedeluxe.com/en/p/sour-solution-ninja-micro-fleece-hoodie-black_p176885",
-   "checkedAt": "2026-12-25T19:30:23.943Z",
+   "checkedAt": "2026-12-25T19:32:10.988Z",
    "stockUnknown": true
   },
   {
@@ -7039,7 +7039,7 @@
     "https://cdn.shopify.com/s/files/1/0962/3833/8388/files/Flea-T_FLS20_Bandida_Sweat_Sage_sage_0834.jpg?v=1771595263&width=700"
    ],
    "url": "https://cultizm.com/products/flea-t-sweatshirt-bandida-pigment-dyed-sage",
-   "checkedAt": "2026-12-25T19:30:13.378Z"
+   "checkedAt": "2026-12-25T19:31:59.541Z"
   },
   {
    "id": "cultizm:flea-t-sweatshirt-plain-pigment-dyed-pink",
@@ -7072,7 +7072,7 @@
     "https://cdn.shopify.com/s/files/1/0962/3833/8388/files/Flea-T_FLS988_Plain_Sweat_Pink_pink3936.jpg?v=1771505690&width=700"
    ],
    "url": "https://cultizm.com/products/flea-t-sweatshirt-plain-pigment-dyed-pink",
-   "checkedAt": "2026-12-25T19:30:13.378Z"
+   "checkedAt": "2026-12-25T19:31:59.541Z"
   },
   {
    "id": "cultizm:flea-t-sweatshirt-plain-pigment-dyed-yellow",
@@ -7107,7 +7107,7 @@
     "https://cdn.shopify.com/s/files/1/0962/3833/8388/files/Flea-T_FLS980_Plain_Sweat_Yellow_yellow_0809.jpg?v=1771595448&width=700"
    ],
    "url": "https://cultizm.com/products/flea-t-sweatshirt-plain-pigment-dyed-yellow",
-   "checkedAt": "2026-12-25T19:30:13.378Z"
+   "checkedAt": "2026-12-25T19:31:59.541Z"
   },
   {
    "id": "cultizm:flea-t-sweatshirt-wabasso-indians-red",
@@ -7140,7 +7140,7 @@
     "https://cdn.shopify.com/s/files/1/0962/3833/8388/files/FleaT_FLS18_Sweatshirt_Wabasso_Indians_Pigment_Dyed_red5091.jpg?v=1780322761&width=700"
    ],
    "url": "https://cultizm.com/products/flea-t-sweatshirt-wabasso-indians-red",
-   "checkedAt": "2026-12-25T19:30:13.378Z"
+   "checkedAt": "2026-12-25T19:31:59.541Z"
   },
   {
    "id": "cultizm:flea-t-t-shirt-native-pink",
@@ -7173,7 +7173,7 @@
     "https://cdn.shopify.com/s/files/1/0962/3833/8388/files/FleaT_FLT999_TShirt_Native_pink5102.jpg?v=1780322598&width=700"
    ],
    "url": "https://cultizm.com/products/flea-t-t-shirt-native-pink",
-   "checkedAt": "2026-12-25T19:30:13.378Z"
+   "checkedAt": "2026-12-25T19:31:59.541Z"
   },
   {
    "id": "cultizm:flea-t-t-shirt-plain-royal",
@@ -7206,7 +7206,7 @@
     "https://cdn.shopify.com/s/files/1/0962/3833/8388/files/FleaT_FLT994_TShirt_Plain_royal5134.jpg?v=1780322412&width=700"
    ],
    "url": "https://cultizm.com/products/flea-t-t-shirt-plain-royal",
-   "checkedAt": "2026-12-25T19:30:13.378Z"
+   "checkedAt": "2026-12-25T19:31:59.541Z"
   },
   {
    "id": "cultizm:flea-t-t-shirt-tractor-king-red",
@@ -7239,7 +7239,7 @@
     "https://cdn.shopify.com/s/files/1/0962/3833/8388/files/FleaT_FLT997_TShirt_Tractor_King_red5108.jpg?v=1780322326&width=700"
    ],
    "url": "https://cultizm.com/products/flea-t-t-shirt-tractor-king-red",
-   "checkedAt": "2026-12-25T19:30:13.378Z"
+   "checkedAt": "2026-12-25T19:31:59.541Z"
   },
   {
    "id": "edwin:dun-textured-sweater-knit-24-wool-56-acrylic-20-recycled-polyester-black-i034134-89-67",
@@ -7268,7 +7268,7 @@
     "https://edwin-europe.com/media/catalog/product/cache/55780bc57e7e1f026cfce806bc69fb36/i/0/i034134_89_67-st-01_1.jpg"
    ],
    "url": "https://edwin-europe.com/sk-en/dun-textured-sweater-knit-24-wool-56-acrylic-20-recycled-polyester-black-i034134-89-67",
-   "checkedAt": "2026-12-25T19:30:14.759Z",
+   "checkedAt": "2026-12-25T19:32:01.218Z",
    "stockUnknown": true
   },
   {
@@ -7298,7 +7298,7 @@
     "https://edwin-europe.com/media/catalog/product/cache/55780bc57e7e1f026cfce806bc69fb36/i/0/i034134_31k_67-st-01.jpg"
    ],
    "url": "https://edwin-europe.com/sk-en/dun-textured-sweater-knit-24-wool-56-acrylic-20-recycled-polyester-rum-raisin-i034134-31k-67",
-   "checkedAt": "2026-12-25T19:30:14.759Z",
+   "checkedAt": "2026-12-25T19:32:01.218Z",
    "stockUnknown": true
   },
   {
@@ -7330,7 +7330,7 @@
     "https://cdn.skatedeluxe.com/thumb/Z0lILC8urF_2pcPGbcIIB6uP3m8=/fit-in/300x350/filters:fill(white):brightness(-4)/product/174129-2-Anuell-CircuitOrganic.jpg"
    ],
    "url": "https://www.skatedeluxe.com/en/p/anuell-circuit-organic-hoodie-cream-beige_p174129",
-   "checkedAt": "2026-12-25T19:30:23.943Z",
+   "checkedAt": "2026-12-25T19:32:10.988Z",
    "stockUnknown": true
   },
   {
@@ -7362,7 +7362,7 @@
     "https://cdn.skatedeluxe.com/thumb/NzELgyOUsr-ntBEVJM0FhTsdWXE=/fit-in/300x350/filters:fill(white):brightness(-4)/product/171674-2-Anuell-CircuitOrganic.jpg"
    ],
    "url": "https://www.skatedeluxe.com/en/p/anuell-circuit-organic-hoodie-navy-light-blue_p171674",
-   "checkedAt": "2026-12-25T19:30:23.943Z",
+   "checkedAt": "2026-12-25T19:32:10.988Z",
    "stockUnknown": true
   },
   {
@@ -7394,7 +7394,7 @@
     "https://cdn.skatedeluxe.com/thumb/_6bFoAwyhR9kTmdvd2v-YEAlQ5A=/fit-in/300x350/filters:fill(white):brightness(-4)/product/171668-2-Anuell-HaplorOrganic.jpg"
    ],
    "url": "https://www.skatedeluxe.com/en/p/anuell-haplor-organic-hoodie-cream_p171668",
-   "checkedAt": "2026-12-25T19:30:23.943Z",
+   "checkedAt": "2026-12-25T19:32:10.988Z",
    "stockUnknown": true
   },
   {
@@ -7428,7 +7428,7 @@
     "https://horsefeathers.b-cdn.net/data/tmp/2/2/120752_2.jpg?1757073587_1"
    ],
    "url": "https://www.horsefeathers.sk/nohavice-orca-yellow_z41072/",
-   "checkedAt": "2026-12-25T19:30:24.061Z"
+   "checkedAt": "2026-12-25T19:32:10.124Z"
   },
   {
    "id": "skatedeluxe:carhartt-wip-w-brandon-pant-smith-jeans-women-blue-heavy-worn-bleached_p178725",
@@ -7460,7 +7460,7 @@
     "https://cdn.skatedeluxe.com/thumb/Njv2jOzsCgMWwCqi64Acm_TDupk=/fit-in/300x350/filters:fill(white):brightness(-4)/product/178725-4-CarharttWIP-WBrandonPantSmith.jpg"
    ],
    "url": "https://www.skatedeluxe.com/en/p/carhartt-wip-w-brandon-pant-smith-jeans-women-blue-heavy-worn-bleached_p178725",
-   "checkedAt": "2026-12-25T19:30:23.943Z",
+   "checkedAt": "2026-12-25T19:32:10.988Z",
    "stockUnknown": true
   },
   {
@@ -7491,7 +7491,7 @@
     "https://edwin-europe.com/media/catalog/product/cache/55780bc57e7e1f026cfce806bc69fb36/i/0/i034927_01_i9-st-01_3.jpg"
    ],
    "url": "https://edwin-europe.com/sk-en/matrix-pant-arctic-blue-denim-100-cotton-14-6oz-blue-dark-marble-wash-i034927-01-i9",
-   "checkedAt": "2026-12-25T19:30:14.759Z",
+   "checkedAt": "2026-12-25T19:32:01.218Z",
    "stockUnknown": true
   },
   {
@@ -7522,7 +7522,7 @@
     "https://edwin-europe.com/media/catalog/product/cache/55780bc57e7e1f026cfce806bc69fb36/i/0/i034927_01_j9-st-01.jpg"
    ],
    "url": "https://edwin-europe.com/sk-en/matrix-pant-arctic-blue-denim-100-cotton-14-6oz-blue-mid-marble-wash-i034927-01-j9",
-   "checkedAt": "2026-12-25T19:30:14.759Z",
+   "checkedAt": "2026-12-25T19:32:01.218Z",
    "stockUnknown": true
   },
   {
@@ -7553,7 +7553,7 @@
     "https://edwin-europe.com/media/catalog/product/cache/55780bc57e7e1f026cfce806bc69fb36/i/0/i034927_01_oj-st-01.jpg"
    ],
    "url": "https://edwin-europe.com/sk-en/matrix-pant-arctic-blue-denim-100-cotton-14-6oz-blue-oggi-wash-i034927-01-oj",
-   "checkedAt": "2026-12-25T19:30:14.759Z",
+   "checkedAt": "2026-12-25T19:32:01.218Z",
    "stockUnknown": true
   },
   {
@@ -7584,7 +7584,7 @@
     "https://edwin-europe.com/media/catalog/product/cache/55780bc57e7e1f026cfce806bc69fb36/i/0/i034923_01_i9-st-01.jpg"
    ],
    "url": "https://edwin-europe.com/sk-en/tyrell-pant-arctic-blue-denim-100-cotton-14-6oz-blue-dark-marble-wash-i034923-01-i9",
-   "checkedAt": "2026-12-25T19:30:14.759Z",
+   "checkedAt": "2026-12-25T19:32:01.218Z",
    "stockUnknown": true
   },
   {
@@ -7615,7 +7615,7 @@
     "https://edwin-europe.com/media/catalog/product/cache/55780bc57e7e1f026cfce806bc69fb36/i/0/i034923_01_nx-st-01.jpg"
    ],
    "url": "https://edwin-europe.com/sk-en/tyrell-pant-arctic-blue-denim-100-cotton-14-6oz-blue-nix-wash-i034923-01-nx",
-   "checkedAt": "2026-12-25T19:30:14.759Z",
+   "checkedAt": "2026-12-25T19:32:01.218Z",
    "stockUnknown": true
   },
   {
@@ -7646,7 +7646,7 @@
     "https://edwin-europe.com/media/catalog/product/cache/55780bc57e7e1f026cfce806bc69fb36/u/n/unnamed_140_.jpeg"
    ],
    "url": "https://edwin-europe.com/sk-en/tyrell-pant-pembroke-black-denim-100-cotton-13-56oz-black-rinsed-i034931-89-02",
-   "checkedAt": "2026-12-25T19:30:14.759Z",
+   "checkedAt": "2026-12-25T19:32:01.218Z",
    "stockUnknown": true
   },
   {
@@ -7679,7 +7679,7 @@
     "https://horsefeathers.b-cdn.net/data/tmp/2/5/113805_2.jpg?1727803790_1"
    ],
    "url": "https://www.horsefeathers.sk/bunda-rheie-snowstorm_z40065/",
-   "checkedAt": "2026-12-25T19:30:24.061Z"
+   "checkedAt": "2026-12-25T19:32:10.124Z"
   },
   {
    "id": "edwin:mac-wool-coat-double-layer-wool-55-wool-30-polyester-10-polyamide-5-other-fibers-465-g-m-black-i032592-89-00",
@@ -7709,7 +7709,7 @@
     "https://edwin-europe.com/media/catalog/product/cache/55780bc57e7e1f026cfce806bc69fb36/i/0/i032592_89_00-st-01.jpg"
    ],
    "url": "https://edwin-europe.com/sk-en/mac-wool-coat-double-layer-wool-55-wool-30-polyester-10-polyamide-5-other-fibers-465-g-m-black-i032592-89-00",
-   "checkedAt": "2026-12-25T19:30:14.759Z",
+   "checkedAt": "2026-12-25T19:32:01.218Z",
    "stockUnknown": true
   },
   {
@@ -7742,7 +7742,7 @@
     "https://static.ftshp.digital/img/p/1/5/2/8/4/6/2/1528462-full_product.jpg"
    ],
    "url": "https://www.footshop.sk/sk/panske-mikiny/432277-the-north-face-m-redbox-hoodie-obsidian.html",
-   "checkedAt": "2026-12-25T19:30:24.626Z"
+   "checkedAt": "2026-12-25T19:32:12.068Z"
   },
   {
    "id": "cultizm:barbour-modified-westmorland-vest-natural",
@@ -7776,7 +7776,7 @@
     "https://cdn.shopify.com/s/files/1/0962/3833/8388/files/MGI0280CR11_5_1280x1280_376847f9-f85f-4df1-93c8-a7e168a9e8c7.jpg?v=1753742124&width=700"
    ],
    "url": "https://cultizm.com/products/barbour-modified-westmorland-vest-natural",
-   "checkedAt": "2026-12-25T19:30:13.378Z"
+   "checkedAt": "2026-12-25T19:31:59.541Z"
   },
   {
    "id": "skatedeluxe:carhartt-wip-landon-robertson-jeans-blue-stone-washed_p151412",
@@ -7808,7 +7808,7 @@
     "https://cdn.skatedeluxe.com/thumb/CYR3wU3gh6vs0_cvN-7QtIezrWY=/fit-in/300x350/filters:fill(white):brightness(-4)/product/151412-4-CarharttWIP-LandonRobertson.jpg"
    ],
    "url": "https://www.skatedeluxe.com/en/p/carhartt-wip-landon-robertson-jeans-blue-stone-washed_p151412",
-   "checkedAt": "2026-12-25T19:30:23.943Z",
+   "checkedAt": "2026-12-25T19:32:10.988Z",
    "stockUnknown": true
   },
   {
@@ -7841,7 +7841,7 @@
     "https://cdn.shopify.com/s/files/1/0962/3833/8388/files/FleaT_FLSN17_Sweatshirt_Plain_offwhite5117.jpg?v=1780323018&width=700"
    ],
    "url": "https://cultizm.com/products/flea-t-sweatshirt-plain-offwhite",
-   "checkedAt": "2026-12-25T19:30:13.378Z"
+   "checkedAt": "2026-12-25T19:31:59.541Z"
   },
   {
    "id": "cultizm:flea-t-sweatshirt-plain-pigment-dyed-coral",
@@ -7873,7 +7873,7 @@
     "https://cdn.shopify.com/s/files/1/0962/3833/8388/files/FleaT_FLS996_Sweatshirt_Pigment_Dyed_red5115_2080f8db-81cb-42eb-994d-b9498dcc8d04.jpg?v=1780323753&width=700"
    ],
    "url": "https://cultizm.com/products/flea-t-sweatshirt-plain-pigment-dyed-coral",
-   "checkedAt": "2026-12-25T19:30:13.378Z"
+   "checkedAt": "2026-12-25T19:31:59.541Z"
   },
   {
    "id": "skatedeluxe:dickies-874-work-recycled-pants-khaki_p156686",
@@ -7905,7 +7905,7 @@
     "https://cdn.skatedeluxe.com/thumb/Z2Y__taVXRd_M-b32uLP3ROhe1o=/fit-in/300x350/filters:fill(white):brightness(-4)/product/156686-2-Dickies-874WorkRecycled.jpg"
    ],
    "url": "https://www.skatedeluxe.com/en/p/dickies-874-work-recycled-pants-khaki_p156686",
-   "checkedAt": "2026-12-25T19:30:23.943Z",
+   "checkedAt": "2026-12-25T19:32:10.988Z",
    "stockUnknown": true
   },
   {
@@ -7935,7 +7935,7 @@
     "https://edwin-europe.com/media/catalog/product/cache/55780bc57e7e1f026cfce806bc69fb36/i/0/i037333_89_00-st-02.jpg"
    ],
    "url": "https://edwin-europe.com/sk-en/salton-hooded-jacket-compact-cloth-100-polyamide-150g-m-wr-black-i037333-89-00",
-   "checkedAt": "2026-12-25T19:30:14.759Z",
+   "checkedAt": "2026-12-25T19:32:01.218Z",
    "stockUnknown": true
   },
   {
@@ -7968,7 +7968,7 @@
     "https://cdn.skatedeluxe.com/thumb/ivIij-1MnCga4Qtm2IltUl4L5Ps=/fit-in/300x350/filters:fill(white):brightness(-4)/product/172844-6-Volcom-Chillow.jpg?v=4"
    ],
    "url": "https://www.skatedeluxe.com/en/p/volcom-chillow-jeans-desert-dirt-indigo_p172844",
-   "checkedAt": "2026-12-25T19:30:23.943Z",
+   "checkedAt": "2026-12-25T19:32:10.988Z",
    "stockUnknown": true
   },
   {
@@ -8003,7 +8003,7 @@
     "https://cdn.shopify.com/s/files/1/0962/3833/8388/files/346-Greymelange_02_1280x1280_31046a56-9296-4322-8826-738601c9c3fa.jpg?v=1753717637&width=700"
    ],
    "url": "https://cultizm.com/products/merz-b-schwanen-346-sweatshirt-greymelange",
-   "checkedAt": "2026-12-25T19:30:13.378Z"
+   "checkedAt": "2026-12-25T19:31:59.541Z"
   },
   {
    "id": "careofcarl:nn07-dino-brushed-flannel-shirt-dark-grey",
@@ -8036,7 +8036,7 @@
     "https://www.careofcarl.com/bilder/artiklar/32475511r.jpg?m=1791982383"
    ],
    "url": "https://www.careofcarl.com/en/nn07-dino-brushed-flannel-shirt-dark-grey",
-   "checkedAt": "2026-12-25T19:30:29.793Z"
+   "checkedAt": "2026-12-25T19:32:16.735Z"
   },
   {
    "id": "footshop:490432",
@@ -8069,7 +8069,7 @@
     "https://static.ftshp.digital/img/p/1/8/0/3/9/8/2/1803982-full_product.jpg"
    ],
    "url": "https://www.footshop.sk/sk/vesty/490432-pleasures-neural-zip-vest-faded-black.html",
-   "checkedAt": "2026-12-25T19:30:24.626Z"
+   "checkedAt": "2026-12-25T19:32:12.068Z"
   },
   {
    "id": "skatedeluxe:antix-cithara-organic-hoodie-navy_p168425",
@@ -8100,7 +8100,7 @@
     "https://cdn.skatedeluxe.com/thumb/v6IeigOvg3JecwPT1SWkSvQ4WoQ=/fit-in/300x350/filters:fill(white):brightness(-4)/product/168425-2-Antix-Cithara.jpg"
    ],
    "url": "https://www.skatedeluxe.com/en/p/antix-cithara-organic-hoodie-navy_p168425",
-   "checkedAt": "2026-12-25T19:30:23.943Z",
+   "checkedAt": "2026-12-25T19:32:10.988Z",
    "stockUnknown": true
   },
   {
@@ -8132,7 +8132,7 @@
     "https://cdn.skatedeluxe.com/thumb/tpXhaK45G0JxISviTiq4qkq2dW0=/fit-in/300x350/filters:fill(white):brightness(-4)/product/171650-2-Antix-ContraOrganic.jpg"
    ],
    "url": "https://www.skatedeluxe.com/en/p/antix-contra-organic-hoodie-black_p171650",
-   "checkedAt": "2026-12-25T19:30:23.943Z",
+   "checkedAt": "2026-12-25T19:32:10.988Z",
    "stockUnknown": true
   },
   {
@@ -8164,7 +8164,7 @@
     "https://cdn.skatedeluxe.com/thumb/rKh26b62vCaTtkjGO1gSLtkF6fU=/fit-in/300x350/filters:fill(white):brightness(-4)/product/171645-2-Antix-SimplexOrganic.jpg"
    ],
    "url": "https://www.skatedeluxe.com/en/p/antix-simplex-organic-hoodie-cream_p171645",
-   "checkedAt": "2026-12-25T19:30:23.943Z",
+   "checkedAt": "2026-12-25T19:32:10.988Z",
    "stockUnknown": true
   },
   {
@@ -8195,7 +8195,7 @@
     "https://edwin-europe.com/media/catalog/product/cache/55780bc57e7e1f026cfce806bc69fb36/i/0/i034931_89_xr-st-01.jpg"
    ],
    "url": "https://edwin-europe.com/sk-en/tyrell-pant-pembroke-black-denim-100-cotton-13-56oz-black-radium-wash-i034931-89-xr",
-   "checkedAt": "2026-12-25T19:30:14.759Z",
+   "checkedAt": "2026-12-25T19:32:01.218Z",
    "stockUnknown": true
   },
   {
@@ -8227,7 +8227,7 @@
     "https://cdn.skatedeluxe.com/thumb/h5kI9YUuMBbntiEWlcUfspzoBhU=/fit-in/300x350/filters:fill(white):brightness(-4)/product/178901-4-adidas-Gonz.jpg"
    ],
    "url": "https://www.skatedeluxe.com/en/p/adidas-gonz-jacket-core-white_p178901",
-   "checkedAt": "2026-12-25T19:30:23.943Z",
+   "checkedAt": "2026-12-25T19:32:10.988Z",
    "stockUnknown": true
   },
   {
@@ -8259,7 +8259,7 @@
     "https://edwin-europe.com/media/catalog/product/cache/55780bc57e7e1f026cfce806bc69fb36/i/0/i035720_0gl67-st-01.jpg"
    ],
    "url": "https://edwin-europe.com/sk-en/bolton-t-shirt-ls-jersey-50-ecotec-cotton-50-recycled-polyester-240g-m-black-grey-i035720-0gl-67",
-   "checkedAt": "2026-12-25T19:30:14.759Z",
+   "checkedAt": "2026-12-25T19:32:01.218Z",
    "stockUnknown": true
   },
   {
@@ -8294,7 +8294,7 @@
     "https://www.careofcarl.com/bilder/artiklar/31905111r.jpg?m=1781783126"
    ],
    "url": "https://www.careofcarl.com/en/gant-classic-quilted-vest-evening-blue",
-   "checkedAt": "2026-12-25T19:30:29.793Z"
+   "checkedAt": "2026-12-25T19:32:16.735Z"
   },
   {
    "id": "cultizm:merz-b-schwanen-plp04-polo-shirt-purple-blue",
@@ -8329,7 +8329,7 @@
     "https://cdn.shopify.com/s/files/1/0962/3833/8388/files/Merz_B__Schwanen_PLP04_504_Purple_Blue_0239.jpg?v=1763392313&width=700"
    ],
    "url": "https://cultizm.com/products/merz-b-schwanen-plp04-polo-shirt-purple-blue",
-   "checkedAt": "2026-12-25T19:30:13.378Z"
+   "checkedAt": "2026-12-25T19:31:59.541Z"
   },
   {
    "id": "skatedeluxe:thrasher-x-anti-hero-eaglegram-hoodie-black_p171312",
@@ -8361,7 +8361,7 @@
     "https://cdn.skatedeluxe.com/thumb/7WVKxGoKIpFup1Kb7YiLQdlwRL0=/fit-in/300x350/filters:fill(white):brightness(-4)/product/171312-2-Thrasher-Eaglegram.jpg"
    ],
    "url": "https://www.skatedeluxe.com/en/p/thrasher-x-anti-hero-eaglegram-hoodie-black_p171312",
-   "checkedAt": "2026-12-25T19:30:23.943Z",
+   "checkedAt": "2026-12-25T19:32:10.988Z",
    "stockUnknown": true
   },
   {
@@ -8393,7 +8393,7 @@
     "https://cdn.skatedeluxe.com/thumb/CxGFsOAS6fP9P370vOzgmXINNkA=/fit-in/300x350/filters:fill(white):brightness(-4)/product/179290-2-Volcom-Hammered.jpg"
    ],
    "url": "https://www.skatedeluxe.com/en/p/volcom-hammered-hoodie-black_p179290",
-   "checkedAt": "2026-12-25T19:30:23.943Z",
+   "checkedAt": "2026-12-25T19:32:10.988Z",
    "stockUnknown": true
   },
   {
@@ -8424,7 +8424,7 @@
     "https://edwin-europe.com/media/catalog/product/cache/55780bc57e7e1f026cfce806bc69fb36/i/0/i037514_29c_67-st-01.jpg"
    ],
    "url": "https://edwin-europe.com/sk-en/ellis-hibiki-sweater-knit-80-fine-wool-20-polyamid-navy-pink-i037514-29c-67",
-   "checkedAt": "2026-12-25T19:30:14.759Z",
+   "checkedAt": "2026-12-25T19:32:01.218Z",
    "stockUnknown": true
   },
   {
@@ -8463,7 +8463,7 @@
     "https://horsefeathers.b-cdn.net/data/tmp/2/9/128559_2.jpg?1784881367_1"
    ],
    "url": "https://www.horsefeathers.sk/mikina-dows-sage_z42092/",
-   "checkedAt": "2026-12-25T19:30:24.061Z"
+   "checkedAt": "2026-12-25T19:32:10.124Z"
   },
   {
    "id": "footshop:558754",
@@ -8494,7 +8494,7 @@
     "https://static.ftshp.digital/img/p/1/9/9/7/5/8/1/1997581-full_product.webp"
    ],
    "url": "https://www.footshop.sk/sk/kosele/558754-fred-perry-relaxed-striped-oxford-shirt-light-smoke.html",
-   "checkedAt": "2026-12-25T19:30:24.626Z"
+   "checkedAt": "2026-12-25T19:32:12.068Z"
   },
   {
    "id": "horsefeathers:bunda-seeker-black_z35579",
@@ -8527,7 +8527,7 @@
     "https://horsefeathers.b-cdn.net/data/tmp/2/1/88601_2.jpg?1646225520_1"
    ],
    "url": "https://www.horsefeathers.sk/bunda-seeker-black_z35579/",
-   "checkedAt": "2026-12-25T19:30:24.061Z"
+   "checkedAt": "2026-12-25T19:32:10.124Z"
   },
   {
    "id": "skatedeluxe:reell-chloe-baggy-jeans-women-classic-mid-blue_p170868",
@@ -8559,7 +8559,7 @@
     "https://cdn.skatedeluxe.com/thumb/dUgcjQUbQUHk0nSXhp7h2HLxReo=/fit-in/300x350/filters:fill(white):brightness(-4)/product/170868-6-REELL-ChloBaggy.jpg"
    ],
    "url": "https://www.skatedeluxe.com/en/p/reell-chloe-baggy-jeans-women-classic-mid-blue_p170868",
-   "checkedAt": "2026-12-25T19:30:23.943Z",
+   "checkedAt": "2026-12-25T19:32:10.988Z",
    "stockUnknown": true
   },
   {
@@ -8592,7 +8592,7 @@
     "https://cdn.skatedeluxe.com/thumb/h1iVandsNZ9Vh9p5Wa3KZIHWFzk=/fit-in/300x350/filters:fill(white):brightness(-4)/product/159998-4-CarharttWIP-SimplePantNorco.jpg"
    ],
    "url": "https://www.skatedeluxe.com/en/p/carhartt-wip-simple-pant-norco-jeans-black-stone-washed_p159998",
-   "checkedAt": "2026-12-25T19:30:23.943Z",
+   "checkedAt": "2026-12-25T19:32:10.988Z",
    "stockUnknown": true
   },
   {
@@ -8624,7 +8624,7 @@
     "https://cdn.skatedeluxe.com/thumb/mIiETm-obuM_K-J7eYuG15rtPbs=/fit-in/300x350/filters:fill(white):brightness(-4)/product/126788-0-Patagonia-BetterSweater14.jpg?v=1"
    ],
    "url": "https://www.skatedeluxe.com/en/p/patagonia-better-sweater-1-4-jacket-black_p126788",
-   "checkedAt": "2026-12-25T19:30:23.943Z",
+   "checkedAt": "2026-12-25T19:32:10.988Z",
    "stockUnknown": true
   },
   {
@@ -8655,7 +8655,7 @@
     "https://cdn.skatedeluxe.com/thumb/wfOhQEP5IQXlwxemUuG05jzg6Pw=/fit-in/300x350/filters:fill(white):brightness(-4)/product/179697-7-Vans-TorreyPigmentCanvasCoaches.jpg"
    ],
    "url": "https://www.skatedeluxe.com/en/p/vans-torrey-pigment-canvas-coaches-jacket-asphalt_p179697",
-   "checkedAt": "2026-12-25T19:30:23.943Z",
+   "checkedAt": "2026-12-25T19:32:10.988Z",
    "stockUnknown": true
   },
   {
@@ -8685,7 +8685,7 @@
     "https://www.careofcarl.com/bilder/artiklar/25330710.jpg?m=1743693261"
    ],
    "url": "https://www.careofcarl.com/en/colorful-standard-merino-wool-beanie-faded-pink",
-   "checkedAt": "2026-12-25T19:30:29.793Z",
+   "checkedAt": "2026-12-25T19:32:16.735Z",
    "stockUnknown": true
   },
   {
@@ -8715,7 +8715,7 @@
     "https://www.careofcarl.com/bilder/artiklar/19687110.jpg?m=1743691206"
    ],
    "url": "https://www.careofcarl.com/en/colorful-standard-merino-wool-beanie-optical-white",
-   "checkedAt": "2026-12-25T19:30:29.793Z",
+   "checkedAt": "2026-12-25T19:32:16.735Z",
    "stockUnknown": true
   },
   {
@@ -8746,7 +8746,7 @@
     "https://edwin-europe.com/media/catalog/product/cache/55780bc57e7e1f026cfce806bc69fb36/i/0/i035086_01_5t-st-01.jpg"
    ],
    "url": "https://edwin-europe.com/sk-en/regular-straight-jeans-kaihara-pure-indigo-openend-denim-12-5oz-100-cotton-blue-light-used-i035086-01-5t",
-   "checkedAt": "2026-12-25T19:30:14.759Z",
+   "checkedAt": "2026-12-25T19:32:01.218Z",
    "stockUnknown": true
   },
   {
@@ -8783,7 +8783,7 @@
     "https://static.ftshp.digital/img/p/1/5/5/7/1/2/1/1557121-full_product.jpg"
    ],
    "url": "https://www.footshop.sk/sk/teplaky/435127-nike-solo-swoosh-men-s-cuffed-fleece-pants-dk-grey-heather-lt-smoke-grey-white.html",
-   "checkedAt": "2026-12-25T19:30:24.626Z"
+   "checkedAt": "2026-12-25T19:32:12.068Z"
   },
   {
    "id": "sportrysy:northfinder-erma-w-black",
@@ -8815,7 +8815,7 @@
     "https://www.sportrysy.sk/_next/image?url=https%3A%2F%2Fwww.sportrysy.sk%2Fapi-eshop%2Fv1%2Fimage%3Fquery%3Dproduct%252F47%252F08%252F66%252F261105093658-northfinder-erma-w-black.jpg%26width%3D266%26height%3D248%26webp%3D1&w=640&q=75"
    ],
    "url": "https://www.sportrysy.sk/northfinder-erma-w-black",
-   "checkedAt": "2026-12-25T19:30:38.681Z"
+   "checkedAt": "2026-12-25T19:32:26.293Z"
   },
   {
    "id": "footshop:353866",
@@ -8847,7 +8847,7 @@
     "https://static.ftshp.digital/img/p/1/2/3/4/2/7/6/1234276-full_product.jpg"
    ],
    "url": "https://www.footshop.sk/sk/panske-bundy/353866-the-north-face-m-retro-denali-jacket-tnf-black.html",
-   "checkedAt": "2026-12-25T19:30:24.626Z"
+   "checkedAt": "2026-12-25T19:32:12.068Z"
   },
   {
    "id": "footshop:477244",
@@ -8879,7 +8879,7 @@
     "https://static.ftshp.digital/img/p/1/7/0/9/9/5/3/1709953-full_product.jpg"
    ],
    "url": "https://www.footshop.sk/sk/tricka/477244-fred-perry-twin-tipped-fred-perry-shirt-snwht-bred-nvy.html",
-   "checkedAt": "2026-12-25T19:30:24.626Z"
+   "checkedAt": "2026-12-25T19:32:12.068Z"
   },
   {
    "id": "edwin:slim-tapered-jeans-kaihara-right-hand-black-denim-13oz-100-cotton-black-dark-used-i035080-89-oc",
@@ -8909,7 +8909,7 @@
     "https://edwin-europe.com/media/catalog/product/cache/55780bc57e7e1f026cfce806bc69fb36/i/0/i035080_89_oc-st-01.jpg"
    ],
    "url": "https://edwin-europe.com/sk-en/slim-tapered-jeans-kaihara-right-hand-black-denim-13oz-100-cotton-black-dark-used-i035080-89-oc",
-   "checkedAt": "2026-12-25T19:30:14.759Z",
+   "checkedAt": "2026-12-25T19:32:01.218Z",
    "stockUnknown": true
   },
   {
@@ -8946,7 +8946,7 @@
     "https://www.careofcarl.com/bilder/artiklar/31995211r.jpg?m=1785846303"
    ],
    "url": "https://www.careofcarl.com/en/boss-black-kieran-grained-leather-sneaker-dark-blue",
-   "checkedAt": "2026-12-25T19:30:29.793Z"
+   "checkedAt": "2026-12-25T19:32:16.735Z"
   },
   {
    "id": "edwin:soft-washed-6-panel-cap-twill-100-cotton-black-stone-washed-i036545-89-06",
@@ -8975,7 +8975,7 @@
     "https://edwin-europe.com/media/catalog/product/cache/55780bc57e7e1f026cfce806bc69fb36/i/0/i036545_8906-st-01.jpg"
    ],
    "url": "https://edwin-europe.com/sk-en/soft-washed-6-panel-cap-twill-100-cotton-black-stone-washed-i036545-89-06",
-   "checkedAt": "2026-12-25T19:30:14.759Z",
+   "checkedAt": "2026-12-25T19:32:01.218Z",
    "stockUnknown": true
   },
   {
@@ -9012,7 +9012,7 @@
     "https://static.ftshp.digital/img/p/1/9/0/6/8/9/1/1906891-full_product.webp"
    ],
    "url": "https://www.footshop.sk/sk/panske-mikiny/519490-nike-tech-men-s-fleece-full-zip-hoodie-black-black.html",
-   "checkedAt": "2026-12-25T19:30:24.626Z"
+   "checkedAt": "2026-12-25T19:32:12.068Z"
   },
   {
    "id": "edwin:japanese-sun-t-shirt-single-jersey-100-cotton-165g-m-black-i025020-89-67",
@@ -9041,7 +9041,7 @@
     "https://edwin-europe.com/media/catalog/product/cache/55780bc57e7e1f026cfce806bc69fb36/I/0/I025020_89_67-ST-01.jpg"
    ],
    "url": "https://edwin-europe.com/sk-en/japanese-sun-t-shirt-single-jersey-100-cotton-165g-m-black-i025020-89-67",
-   "checkedAt": "2026-12-25T19:30:14.759Z",
+   "checkedAt": "2026-12-25T19:32:01.218Z",
    "stockUnknown": true
   },
   {
@@ -9071,7 +9071,7 @@
     "https://edwin-europe.com/media/catalog/product/cache/55780bc57e7e1f026cfce806bc69fb36/u/n/unnamed_24__2.jpeg"
    ],
    "url": "https://edwin-europe.com/sk-en/torii-t-shirt-jersey-100-cotton-180g-m-black-i035003-89-00",
-   "checkedAt": "2026-12-25T19:30:14.759Z",
+   "checkedAt": "2026-12-25T19:32:01.218Z",
    "stockUnknown": true
   },
   {
@@ -9101,7 +9101,7 @@
     "https://edwin-europe.com/media/catalog/product/cache/55780bc57e7e1f026cfce806bc69fb36/u/n/unnamed_30__2.jpeg"
    ],
    "url": "https://edwin-europe.com/sk-en/torii-t-shirt-jersey-100-cotton-180g-m-maritime-blue-i035003-0dm-00",
-   "checkedAt": "2026-12-25T19:30:14.759Z",
+   "checkedAt": "2026-12-25T19:32:01.218Z",
    "stockUnknown": true
   },
   {
@@ -9137,7 +9137,7 @@
     "https://cdn.shopify.com/s/files/1/0962/3833/8388/files/Chesapeakes_CHSPKPE26_716_Sweatshirt_SS_US_Navy_Grey_Melange_0863.jpg?v=1772522611&width=700"
    ],
    "url": "https://cultizm.com/products/chesapeakes-s-s-sweatshirt-us-navy-grey-melange",
-   "checkedAt": "2026-12-25T19:30:13.378Z"
+   "checkedAt": "2026-12-25T19:31:59.541Z"
   },
   {
    "id": "skatedeluxe:patagonia-lw-synch-snap-t-sweatshirt-deep-freeze-forge-grey_p183933",
@@ -9168,7 +9168,7 @@
     "https://cdn.skatedeluxe.com/thumb/Tt-7uU4H6bfyNlcrGY8fCJfPO3E=/fit-in/300x350/filters:fill(white):brightness(-4)/product/183933-2-Patagonia-LWSynchSnapT.jpg"
    ],
    "url": "https://www.skatedeluxe.com/en/p/patagonia-lw-synch-snap-t-sweatshirt-deep-freeze-forge-grey_p183933",
-   "checkedAt": "2026-12-25T19:30:23.943Z",
+   "checkedAt": "2026-12-25T19:32:10.988Z",
    "stockUnknown": true
   },
   {
@@ -9203,7 +9203,7 @@
     "https://www.careofcarl.com/bilder/artiklar/31904811r.jpg?m=1781783111"
    ],
    "url": "https://www.careofcarl.com/en/gant-classic-quilted-jacket-evening-blue",
-   "checkedAt": "2026-12-25T19:30:29.793Z"
+   "checkedAt": "2026-12-25T19:32:16.735Z"
   },
   {
    "id": "careofcarl:gant-cotton-cable-half-zip-faded-taupe",
@@ -9236,7 +9236,7 @@
     "https://www.careofcarl.com/bilder/artiklar/31908211r.jpg?m=1782471493"
    ],
    "url": "https://www.careofcarl.com/en/gant-cotton-cable-half-zip-faded-taupe",
-   "checkedAt": "2026-12-25T19:30:29.793Z"
+   "checkedAt": "2026-12-25T19:32:16.735Z"
   },
   {
    "id": "edwin:axiom-hoodie-sweat-heavy-brushed-inside-felpa-100-cotton-350g-m-grey-marble-fade-out-i036579-91-5z",
@@ -9265,7 +9265,7 @@
     "https://edwin-europe.com/media/catalog/product/cache/55780bc57e7e1f026cfce806bc69fb36/i/0/i036579_915z-st-01.jpg"
    ],
    "url": "https://edwin-europe.com/sk-en/axiom-hoodie-sweat-heavy-brushed-inside-felpa-100-cotton-350g-m-grey-marble-fade-out-i036579-91-5z",
-   "checkedAt": "2026-12-25T19:30:14.759Z",
+   "checkedAt": "2026-12-25T19:32:01.218Z",
    "stockUnknown": true
   },
   {
@@ -9298,7 +9298,7 @@
     "https://cdn.skatedeluxe.com/thumb/CWRGXswYdjZFBE2CCKVWfsJA-nM=/fit-in/300x350/filters:fill(white):brightness(-4)/product/176497-6-CarharttWIP-AaronPantCamano.jpg"
    ],
    "url": "https://www.skatedeluxe.com/en/p/carhartt-wip-aaron-pant-camano-jeans-blue-rinsed_p176497",
-   "checkedAt": "2026-12-25T19:30:23.943Z",
+   "checkedAt": "2026-12-25T19:32:10.988Z",
    "stockUnknown": true
   },
   {
@@ -9334,7 +9334,7 @@
     "https://cdn.shopify.com/s/files/1/0962/3833/8388/files/Tellason_Worker_Short_Ripstop_Caramel__1625.jpg?v=1774009667&width=700"
    ],
    "url": "https://cultizm.com/products/tellason-worker-short-ripstop-caramel",
-   "checkedAt": "2026-12-25T19:30:13.378Z"
+   "checkedAt": "2026-12-25T19:31:59.541Z"
   },
   {
    "id": "sportrysy:mammut-aenergy-fl-t-shirt-men-arumita",
@@ -9365,7 +9365,7 @@
     "https://www.sportrysy.sk/_next/image?url=https%3A%2F%2Fwww.sportrysy.sk%2Fapi-eshop%2Fv1%2Fimage%3Fquery%3Dproduct%252F46%252F56%252F43%252F250423144203-mammut-aenergy-fl-t-shirt-men-arumita.jpg%26width%3D266%26height%3D248%26webp%3D1&w=640&q=75"
    ],
    "url": "https://www.sportrysy.sk/mammut-aenergy-fl-t-shirt-men-arumita",
-   "checkedAt": "2026-12-25T19:30:38.681Z"
+   "checkedAt": "2026-12-25T19:32:26.293Z"
   },
   {
    "id": "footshop:419320",
@@ -9401,7 +9401,7 @@
     "https://static.ftshp.digital/img/p/1/5/1/4/1/8/2/1514182-full_product.jpg"
    ],
    "url": "https://www.footshop.sk/sk/teplaky/419320-nike-solo-swoosh-men-s-fleece-open-hem-pants-dk-grey-heather-lt-smoke-grey-white.html",
-   "checkedAt": "2026-12-25T19:30:24.626Z"
+   "checkedAt": "2026-12-25T19:32:12.068Z"
   },
   {
    "id": "footshop:496960",
@@ -9431,7 +9431,7 @@
     "https://static.ftshp.digital/img/p/1/8/1/2/1/1/2/1812112-full_product.jpg"
    ],
    "url": "https://www.footshop.sk/sk/panske-kosele/496960-cp-company-overshirt-black.html",
-   "checkedAt": "2026-12-25T19:30:24.626Z"
+   "checkedAt": "2026-12-25T19:32:12.068Z"
   },
   {
    "id": "horsefeathers:mikina-altitude-fossil_z42127",
@@ -9469,7 +9469,7 @@
     "https://horsefeathers.b-cdn.net/data/tmp/2/4/128554_2.jpg?1784881014_1"
    ],
    "url": "https://www.horsefeathers.sk/mikina-altitude-fossil_z42127/",
-   "checkedAt": "2026-12-25T19:30:24.061Z"
+   "checkedAt": "2026-12-25T19:32:10.124Z"
   },
   {
    "id": "footshop:434314",
@@ -9499,7 +9499,7 @@
     "https://static.ftshp.digital/img/p/1/6/2/8/7/5/8/1628758-full_product.jpg"
    ],
    "url": "https://www.footshop.sk/sk/bundy/434314-columbia-amaze-puff-long-hooded-jacket-dark-stone.html",
-   "checkedAt": "2026-12-25T19:30:24.626Z"
+   "checkedAt": "2026-12-25T19:32:12.068Z"
   },
   {
    "id": "skatedeluxe:carhartt-wip-w-chester-organic-t-shirt-women-white_p157394",
@@ -9530,7 +9530,7 @@
     "https://cdn.skatedeluxe.com/thumb/R4aHmKXXHczIpfM6ufKVi6byk4I=/fit-in/300x350/filters:fill(white):brightness(-4)/product/157394-2-CarharttWIP-WChester.jpg"
    ],
    "url": "https://www.skatedeluxe.com/en/p/carhartt-wip-w-chester-organic-t-shirt-women-white_p157394",
-   "checkedAt": "2026-12-25T19:30:23.943Z",
+   "checkedAt": "2026-12-25T19:32:10.988Z",
    "stockUnknown": true
   },
   {
@@ -9563,7 +9563,7 @@
     "https://cdn.skatedeluxe.com/thumb/eMsQA9MXzMpsSNGlwbtghNwmVaE=/fit-in/300x350/filters:fill(white):brightness(-4)/product/183065-2-CarharttWIP-Edmore12Zip.jpg?v=2"
    ],
    "url": "https://www.skatedeluxe.com/en/p/carhartt-wip-edmore-1-2-zip-sweatshirt-black-white_p183065",
-   "checkedAt": "2026-12-25T19:30:23.943Z",
+   "checkedAt": "2026-12-25T19:32:10.988Z",
    "stockUnknown": true
   },
   {
@@ -9602,7 +9602,7 @@
     "https://horsefeathers.b-cdn.net/data/tmp/2/1/121021_2.jpg?1757252117_1"
    ],
    "url": "https://www.horsefeathers.sk/bunda-gordie-black-olive-night_z41064/",
-   "checkedAt": "2026-12-25T19:30:24.061Z"
+   "checkedAt": "2026-12-25T19:32:10.124Z"
   },
   {
    "id": "footshop:434062",
@@ -9635,7 +9635,7 @@
     "https://static.ftshp.digital/img/p/1/5/6/1/6/1/5/1561615-full_product.jpg"
    ],
    "url": "https://www.footshop.sk/sk/bundy/434062-columbia-amaze-puff-hooded-jacket-black.html",
-   "checkedAt": "2026-12-25T19:30:24.626Z"
+   "checkedAt": "2026-12-25T19:32:12.068Z"
   },
   {
    "id": "footshop:499870",
@@ -9665,7 +9665,7 @@
     "https://static.ftshp.digital/img/p/1/8/3/1/4/2/3/1831423-full_product.jpg"
    ],
    "url": "https://www.footshop.sk/sk/dzinsy/499870-carhartt-wip-og-single-knee-pant-black-destroy-wash-splatter.html",
-   "checkedAt": "2026-12-25T19:30:24.626Z"
+   "checkedAt": "2026-12-25T19:32:12.068Z"
   },
   {
    "id": "skatedeluxe:polar-ringer-t-shirt-dirty-black-egyptian-blue_p184135",
@@ -9697,7 +9697,7 @@
     "https://cdn.skatedeluxe.com/thumb/CAEP1INv7h0yydnL1Dvw4lhK3HY=/fit-in/300x350/filters:fill(white):brightness(-4)/product/184135-2-Polar-Ringer.jpg"
    ],
    "url": "https://www.skatedeluxe.com/en/p/polar-ringer-t-shirt-dirty-black-egyptian-blue_p184135",
-   "checkedAt": "2026-12-25T19:30:23.943Z",
+   "checkedAt": "2026-12-25T19:32:10.988Z",
    "stockUnknown": true
   },
   {
@@ -9727,7 +9727,7 @@
     "https://edwin-europe.com/media/catalog/product/cache/55780bc57e7e1f026cfce806bc69fb36/u/n/unnamed_20__3.jpeg"
    ],
    "url": "https://edwin-europe.com/sk-en/high-life-low-levels-t-shirt-single-jersey-100-cotton-160g-m-black-i036610-89-67",
-   "checkedAt": "2026-12-25T19:30:14.759Z",
+   "checkedAt": "2026-12-25T19:32:01.218Z",
    "stockUnknown": true
   },
   {
@@ -9762,7 +9762,7 @@
     "https://www.careofcarl.com/bilder/artiklar/32034911r.jpg?m=1786451571"
    ],
    "url": "https://www.careofcarl.com/en/jlindeberg-vent-500-sport-running-sneaker-black",
-   "checkedAt": "2026-12-25T19:30:29.793Z"
+   "checkedAt": "2026-12-25T19:32:16.735Z"
   },
   {
    "id": "skatedeluxe:dc-lynx-zipper-sweatshirt-anthracite_p182507",
@@ -9793,7 +9793,7 @@
     "https://cdn.skatedeluxe.com/thumb/JkAKTTBeMotIviyQkvpbtPIxTTM=/fit-in/300x350/filters:fill(white):brightness(-4)/product/182507-2-DC-Lynx.jpg"
    ],
    "url": "https://www.skatedeluxe.com/en/p/dc-lynx-zipper-sweatshirt-anthracite_p182507",
-   "checkedAt": "2026-12-25T19:30:23.943Z",
+   "checkedAt": "2026-12-25T19:32:10.988Z",
    "stockUnknown": true
   },
   {
@@ -9824,7 +9824,7 @@
     "https://static.ftshp.digital/img/p/1/9/4/4/0/3/7/1944037-full_product.webp"
    ],
    "url": "https://www.footshop.sk/sk/mikiny/547903-the-north-face-yumiori-full-zip-smoked-pearl-tnf-black.html",
-   "checkedAt": "2026-12-25T19:30:24.626Z"
+   "checkedAt": "2026-12-25T19:32:12.068Z"
   },
   {
    "id": "footshop:550768",
@@ -9857,7 +9857,7 @@
     "https://static.ftshp.digital/img/p/1/9/4/6/9/9/2/1946992-full_product.webp"
    ],
    "url": "https://www.footshop.sk/sk/vesty/550768-gramicci-reversible-sherpa-vest-olive-navy.html",
-   "checkedAt": "2026-12-25T19:30:24.626Z"
+   "checkedAt": "2026-12-25T19:32:12.068Z"
   },
   {
    "id": "cultizm:eat-dust-nevada-sweater-twill-jersey-coffee-brown",
@@ -9891,7 +9891,7 @@
     "https://cdn.shopify.com/s/files/1/0962/3833/8388/files/Eat_Dust_M_J_008_TWJ_735_SS26_Nevada_Sweater_Coffee_Brown_1294.jpg?v=1775119978&width=700"
    ],
    "url": "https://cultizm.com/products/eat-dust-nevada-sweater-twill-jersey-coffee-brown",
-   "checkedAt": "2026-12-25T19:30:13.378Z"
+   "checkedAt": "2026-12-25T19:31:59.541Z"
   },
   {
    "id": "skatedeluxe:carhartt-wip-windbreaker-pullover-supplex-jacket-black-white_p157273",
@@ -9923,7 +9923,7 @@
     "https://cdn.skatedeluxe.com/thumb/are2SMOU-iGFSAjboA88Xg0ywIs=/fit-in/300x350/filters:fill(white):brightness(-4)/product/157273-4-CarharttWIP-WindbreakerPulloverSupplex.jpg"
    ],
    "url": "https://www.skatedeluxe.com/en/p/carhartt-wip-windbreaker-pullover-supplex-jacket-black-white_p157273",
-   "checkedAt": "2026-12-25T19:30:23.943Z",
+   "checkedAt": "2026-12-25T19:32:10.988Z",
    "stockUnknown": true
   },
   {
@@ -9956,7 +9956,7 @@
     "https://www.careofcarl.com/bilder/artiklar/31551011r.jpg?m=1778240594"
    ],
    "url": "https://www.careofcarl.com/en/jlindeberg-julius-drape-linen-overshirt-navy",
-   "checkedAt": "2026-12-25T19:30:29.793Z"
+   "checkedAt": "2026-12-25T19:32:16.735Z"
   },
   {
    "id": "cultizm:eat-dust-pit-crew-shirt-rimini-stripes-wheat-blue",
@@ -9992,7 +9992,7 @@
     "https://cdn.shopify.com/s/files/1/0962/3833/8388/files/Eat_Dust_Pit_Crew_Shirt_1954.jpg?v=1775120011&width=700"
    ],
    "url": "https://cultizm.com/products/eat-dust-pit-crew-shirt-rimini-stripes-wheat-blue",
-   "checkedAt": "2026-12-25T19:30:13.378Z"
+   "checkedAt": "2026-12-25T19:31:59.541Z"
   },
   {
    "id": "horsefeathers:presivana-bunda-elias-black_z42183",
@@ -10028,7 +10028,7 @@
     "https://horsefeathers.b-cdn.net/data/tmp/2/7/128297_2.jpg?1784619488_1"
    ],
    "url": "https://www.horsefeathers.sk/presivana-bunda-elias-black_z42183/",
-   "checkedAt": "2026-12-25T19:30:24.061Z"
+   "checkedAt": "2026-12-25T19:32:10.124Z"
   },
   {
    "id": "horsefeathers:bunda-gordie-black-iceberg-green_z41060",
@@ -10065,7 +10065,7 @@
     "https://horsefeathers.b-cdn.net/data/tmp/2/8/123878_2.jpg?1760455366_1"
    ],
    "url": "https://www.horsefeathers.sk/bunda-gordie-black-iceberg-green_z41060/",
-   "checkedAt": "2026-12-25T19:30:24.061Z"
+   "checkedAt": "2026-12-25T19:32:10.124Z"
   },
   {
    "id": "skatedeluxe:volcom-featured-artist-mickey-mason-1-t-shirt-dirty-white_p179286",
@@ -10096,7 +10096,7 @@
     "https://cdn.skatedeluxe.com/thumb/AptxbDfcJmKZ3HEmGjTK5wFas7Y=/fit-in/300x350/filters:fill(white):brightness(-4)/product/179286-2-Volcom-FeaturedArtistMickeyMason1.jpg"
    ],
    "url": "https://www.skatedeluxe.com/en/p/volcom-featured-artist-mickey-mason-1-t-shirt-dirty-white_p179286",
-   "checkedAt": "2026-12-25T19:30:23.943Z",
+   "checkedAt": "2026-12-25T19:32:10.988Z",
    "stockUnknown": true
   },
   {
@@ -10129,7 +10129,7 @@
     "https://static.ftshp.digital/img/p/1/6/3/5/8/8/9/1635889-full_product.jpg"
    ],
    "url": "https://www.footshop.sk/sk/vesty/410374-carhartt-wip-brent-vest-unisex-black.html",
-   "checkedAt": "2026-12-25T19:30:24.626Z"
+   "checkedAt": "2026-12-25T19:32:12.068Z"
   },
   {
    "id": "footshop:349474",
@@ -10159,7 +10159,7 @@
     "https://static.ftshp.digital/img/p/1/2/0/9/3/6/7/1209367-full_product.jpg"
    ],
    "url": "https://www.footshop.sk/sk/panske-bundy/349474-columbia-pike-lake-ii-hooded-jacket-black.html",
-   "checkedAt": "2026-12-25T19:30:24.626Z"
+   "checkedAt": "2026-12-25T19:32:12.068Z"
   },
   {
    "id": "footshop:546688",
@@ -10190,7 +10190,7 @@
     "https://static.ftshp.digital/img/p/1/9/1/7/3/8/2/1917382-full_product.webp"
    ],
    "url": "https://www.footshop.sk/sk/kosele/546688-oakley-fgl-fuel-ls-shirt-67-acrid-green.html",
-   "checkedAt": "2026-12-25T19:30:24.626Z"
+   "checkedAt": "2026-12-25T19:32:12.068Z"
   },
   {
    "id": "edwin:ekoda-bath-house-t-shirt-jersey-100-cotton-180g-m-white-i037318-02-67",
@@ -10219,7 +10219,7 @@
     "https://edwin-europe.com/media/catalog/product/cache/55780bc57e7e1f026cfce806bc69fb36/i/0/i037318_02_67-st-01.jpg"
    ],
    "url": "https://edwin-europe.com/sk-en/ekoda-bath-house-t-shirt-jersey-100-cotton-180g-m-white-i037318-02-67",
-   "checkedAt": "2026-12-25T19:30:14.759Z",
+   "checkedAt": "2026-12-25T19:32:01.218Z",
    "stockUnknown": true
   },
   {
@@ -10252,7 +10252,7 @@
     "https://static.ftshp.digital/img/p/1/6/1/5/2/9/1/1615291-full_product.jpg"
    ],
    "url": "https://www.footshop.sk/sk/damske-vesty/445639-on-all-day-puffer-vest-black.html",
-   "checkedAt": "2026-12-25T19:30:24.626Z"
+   "checkedAt": "2026-12-25T19:32:12.068Z"
   },
   {
    "id": "careofcarl:morris-happy-oxford-shirt-blue",
@@ -10286,7 +10286,7 @@
     "https://www.careofcarl.com/bilder/artiklar/32416511r.jpg?m=1788525616"
    ],
    "url": "https://www.careofcarl.com/en/morris-happy-oxford-shirt-blue",
-   "checkedAt": "2026-12-25T19:30:29.793Z"
+   "checkedAt": "2026-12-25T19:32:16.735Z"
   },
   {
    "id": "careofcarl:tiger-of-sweden-hent-wool-cashmere-cap-light-ink",
@@ -10313,7 +10313,7 @@
     "https://www.careofcarl.com/bilder/artiklar/32266110.jpg?m=1793631869"
    ],
    "url": "https://www.careofcarl.com/en/tiger-of-sweden-hent-wool-cashmere-cap-light-ink",
-   "checkedAt": "2026-12-25T19:30:29.793Z",
+   "checkedAt": "2026-12-25T19:32:16.735Z",
    "stockUnknown": true
   },
   {
@@ -10347,7 +10347,7 @@
     "https://static.ftshp.digital/img/p/1/9/5/9/9/7/6/1959976-full_product.webp"
    ],
    "url": "https://www.footshop.sk/sk/kosele/554104-dickies-mechanic-oversized-denim-shirt-rinsed.html",
-   "checkedAt": "2026-12-25T19:30:24.626Z"
+   "checkedAt": "2026-12-25T19:32:12.068Z"
   },
   {
    "id": "careofcarl:auralee-silk-linen-chore-jacket-beige-check",
@@ -10378,7 +10378,7 @@
     "https://www.careofcarl.com/bilder/artiklar/30990711r.jpg?m=1774529380"
    ],
    "url": "https://www.careofcarl.com/en/auralee-silk-linen-chore-jacket-beige-check",
-   "checkedAt": "2026-12-25T19:30:29.793Z"
+   "checkedAt": "2026-12-25T19:32:16.735Z"
   },
   {
    "id": "skatedeluxe:carhartt-wip-landon-robertson-jeans-black-stone-washed_p158859",
@@ -10410,7 +10410,7 @@
     "https://cdn.skatedeluxe.com/thumb/HbObGS2xLeH1udG4qHl_h0xDMC8=/fit-in/300x350/filters:fill(white):brightness(-4)/product/158859-4-CarharttWIP-LandonRobertson.jpg"
    ],
    "url": "https://www.skatedeluxe.com/en/p/carhartt-wip-landon-robertson-jeans-black-stone-washed_p158859",
-   "checkedAt": "2026-12-25T19:30:23.943Z",
+   "checkedAt": "2026-12-25T19:32:10.988Z",
    "stockUnknown": true
   },
   {
@@ -10443,7 +10443,7 @@
     "https://cdn.skatedeluxe.com/thumb/vlho4MEbeLPupL2QpT0tPA8RLDg=/fit-in/300x350/filters:fill(white):brightness(-4)/product/151400-6-CarharttWIP-SimplePantNorco.jpg?v=1"
    ],
    "url": "https://www.skatedeluxe.com/en/p/carhartt-wip-simple-pant-norco-jeans-blue-one-wash_p151400",
-   "checkedAt": "2026-12-25T19:30:23.943Z",
+   "checkedAt": "2026-12-25T19:32:10.988Z",
    "stockUnknown": true
   },
   {
@@ -10474,7 +10474,7 @@
     "https://static.ftshp.digital/img/p/1/7/1/3/2/5/6/1713256-full_product.jpg"
    ],
    "url": "https://www.footshop.sk/sk/panske-ksiltovky/464353-carhartt-wip-canvas-cap-cozy-blue.html",
-   "checkedAt": "2026-12-25T19:30:24.626Z"
+   "checkedAt": "2026-12-25T19:32:12.068Z"
   },
   {
    "id": "skatedeluxe:iriedaily-vintage-dye-sweatshirt-off-black_p182071",
@@ -10505,7 +10505,7 @@
     "https://cdn.skatedeluxe.com/thumb/_daL1jMaEFbrDdFfrMBo4-6VNic=/fit-in/300x350/filters:fill(white):brightness(-4)/product/182071-2-Iriedaily-VintageDye.jpg"
    ],
    "url": "https://www.skatedeluxe.com/en/p/iriedaily-vintage-dye-sweatshirt-off-black_p182071",
-   "checkedAt": "2026-12-25T19:30:23.943Z",
+   "checkedAt": "2026-12-25T19:32:10.988Z",
    "stockUnknown": true
   },
   {
@@ -10537,7 +10537,7 @@
     "https://cdn.skatedeluxe.com/thumb/CNBP_UW0guC9Y4kow1_F7a89hSY=/fit-in/300x350/filters:fill(white):brightness(-4)/product/183935-2-Patagonia-RecycledWool.jpg"
    ],
    "url": "https://www.skatedeluxe.com/en/p/patagonia-recycled-wool-sweatshirt-snow-squail-natural_p183935",
-   "checkedAt": "2026-12-25T19:30:23.943Z",
+   "checkedAt": "2026-12-25T19:32:10.988Z",
    "stockUnknown": true
   },
   {
@@ -10570,7 +10570,7 @@
     "https://cdn.skatedeluxe.com/thumb/nqMBUwGIiXNefxuJE6HG_4TOyZA=/fit-in/300x350/filters:fill(white):brightness(-4)/product/173022-0-REELL-LooseChinoPC.jpg?v=1"
    ],
    "url": "https://www.skatedeluxe.com/en/p/reell-loose-chino-pc-pants-black_p173022",
-   "checkedAt": "2026-12-25T19:30:23.943Z",
+   "checkedAt": "2026-12-25T19:32:10.988Z",
    "stockUnknown": true
   },
   {
@@ -10608,7 +10608,7 @@
     "https://horsefeathers.b-cdn.net/data/tmp/2/3/123753_2.jpg?1760359554_1"
    ],
    "url": "https://www.horsefeathers.sk/bunda-donnie-black-phantom_z41051/",
-   "checkedAt": "2026-12-25T19:30:24.061Z"
+   "checkedAt": "2026-12-25T19:32:10.124Z"
   },
   {
    "id": "horsefeathers:bunda-donnie-moonlight-blue_z41055",
@@ -10644,7 +10644,7 @@
     "https://horsefeathers.b-cdn.net/data/tmp/2/1/123751_2.jpg?1760359331_1"
    ],
    "url": "https://www.horsefeathers.sk/bunda-donnie-moonlight-blue_z41055/",
-   "checkedAt": "2026-12-25T19:30:24.061Z"
+   "checkedAt": "2026-12-25T19:32:10.124Z"
   },
   {
    "id": "horsefeathers:bunda-donnie-taupe_z41054",
@@ -10680,7 +10680,7 @@
     "https://horsefeathers.b-cdn.net/data/tmp/2/7/120707_2.jpg?1757063300_1"
    ],
    "url": "https://www.horsefeathers.sk/bunda-donnie-taupe_z41054/",
-   "checkedAt": "2026-12-25T19:30:24.061Z"
+   "checkedAt": "2026-12-25T19:32:10.124Z"
   },
   {
    "id": "footshop:422803",
@@ -10712,7 +10712,7 @@
     "https://static.ftshp.digital/img/p/1/4/9/6/7/5/2/1496752-full_product.jpg"
    ],
    "url": "https://www.footshop.sk/sk/kabaty/422803-mm6-maison-margiela-coat-black.html",
-   "checkedAt": "2026-12-25T19:30:24.626Z"
+   "checkedAt": "2026-12-25T19:32:12.068Z"
   },
   {
    "id": "careofcarl:levis-501-original-jeans-blue-black",
@@ -10751,7 +10751,7 @@
     "https://www.careofcarl.com/bilder/artiklar/28078711r.jpg?m=1743694329"
    ],
    "url": "https://www.careofcarl.com/en/levis-501-original-jeans-blue-black",
-   "checkedAt": "2026-12-25T19:30:29.793Z"
+   "checkedAt": "2026-12-25T19:32:16.735Z"
   },
   {
    "id": "horsefeathers:bunda-gordie-taupe_z41061",
@@ -10786,7 +10786,7 @@
     "https://horsefeathers.b-cdn.net/data/tmp/2/0/121000_2.jpg?1757248725_1"
    ],
    "url": "https://www.horsefeathers.sk/bunda-gordie-taupe_z41061/",
-   "checkedAt": "2026-12-25T19:30:24.061Z"
+   "checkedAt": "2026-12-25T19:32:10.124Z"
   },
   {
    "id": "footshop:464020",
@@ -10818,7 +10818,7 @@
     "https://static.ftshp.digital/img/p/1/7/6/9/5/4/8/1769548-full_product.jpg"
    ],
    "url": "https://www.footshop.sk/sk/tricka/464020-carhartt-wip-l-s-eightynine-waffle-t-shirt-unisex-black-white.html",
-   "checkedAt": "2026-12-25T19:30:24.626Z"
+   "checkedAt": "2026-12-25T19:32:12.068Z"
   },
   {
    "id": "footshop:349771",
@@ -10850,7 +10850,7 @@
     "https://static.ftshp.digital/img/p/1/2/3/6/3/9/1/1236391-full_product.jpg"
    ],
    "url": "https://www.footshop.sk/sk/parky/349771-columbia-landroamer-ii-parka-black.html",
-   "checkedAt": "2026-12-25T19:30:24.626Z"
+   "checkedAt": "2026-12-25T19:32:12.068Z"
   },
   {
    "id": "sportrysy:salomon-s-pro-delta-100-gw-black-black-titanium",
@@ -10884,7 +10884,7 @@
     "https://www.sportrysy.sk/_next/image?url=https%3A%2F%2Fwww.sportrysy.sk%2Fapi-eshop%2Fv1%2Fimage%3Fquery%3Dproduct%252F46%252F73%252F68%252F251022152217-salomon-s-pro-delta-100-gw-black-black-titanium.jpg%26width%3D266%26height%3D248%26webp%3D1&w=640&q=75"
    ],
    "url": "https://www.sportrysy.sk/salomon-s-pro-delta-100-gw-black-black-titanium",
-   "checkedAt": "2026-12-25T19:30:38.681Z"
+   "checkedAt": "2026-12-25T19:32:26.293Z"
   },
   {
    "id": "footshop:464017",
@@ -10914,7 +10914,7 @@
     "https://static.ftshp.digital/img/p/1/7/6/9/5/6/0/1769560-full_product.jpg"
    ],
    "url": "https://www.footshop.sk/sk/tricka/464017-carhartt-wip-l-s-eightynine-waffle-t-shirt-unisex-natural-black.html",
-   "checkedAt": "2026-12-25T19:30:24.626Z"
+   "checkedAt": "2026-12-25T19:32:12.068Z"
   },
   {
    "id": "careofcarl:nn07-corduroy-dad-cap-ivory",
@@ -10944,7 +10944,7 @@
     "https://www.careofcarl.com/bilder/artiklar/32470910.jpg?m=1787574839"
    ],
    "url": "https://www.careofcarl.com/en/nn07-corduroy-dad-cap-ivory",
-   "checkedAt": "2026-12-25T19:30:29.793Z",
+   "checkedAt": "2026-12-25T19:32:16.735Z",
    "stockUnknown": true
   },
   {
@@ -10978,7 +10978,7 @@
     "https://static.ftshp.digital/img/p/1/9/3/0/0/4/2/1930042-full_product.webp"
    ],
    "url": "https://www.footshop.sk/sk/bundy/540964-columbia-street-heights-insulated-jacket-black.html",
-   "checkedAt": "2026-12-25T19:30:24.626Z"
+   "checkedAt": "2026-12-25T19:32:12.068Z"
   },
   {
    "id": "footshop:483097",
@@ -11009,7 +11009,7 @@
     "https://static.ftshp.digital/img/p/1/7/5/6/8/2/5/1756825-full_product.jpg"
    ],
    "url": "https://www.footshop.sk/sk/kabaty/483097-human-made-packable-rain-coat-unisex-beige.html",
-   "checkedAt": "2026-12-25T19:30:24.626Z"
+   "checkedAt": "2026-12-25T19:32:12.068Z"
   },
   {
    "id": "cultizm:nudie-jeans-grim-tim-dry-true-navy",
@@ -11045,7 +11045,7 @@
     "https://cdn.shopify.com/s/files/1/0962/3833/8388/files/113111-Grim-Tim-Dry-True-Navy_04_1280x1280_ce7e1e25-1488-44d6-88a6-476d1717bf3a.jpg?v=1753720197&width=700"
    ],
    "url": "https://cultizm.com/products/nudie-jeans-grim-tim-dry-true-navy",
-   "checkedAt": "2026-12-25T19:30:13.378Z"
+   "checkedAt": "2026-12-25T19:31:59.541Z"
   },
   {
    "id": "footshop:296341",
@@ -11078,7 +11078,7 @@
     "https://static.ftshp.digital/img/p/9/9/6/2/4/1/996241-full_product.jpg"
    ],
    "url": "https://www.footshop.sk/sk/bundy/296341-the-north-face-saikuru-jacket-tnf-black.html",
-   "checkedAt": "2026-12-25T19:30:24.626Z"
+   "checkedAt": "2026-12-25T19:32:12.068Z"
   },
   {
    "id": "skatedeluxe:carhartt-wip-brandon-pant-coventry-jeans-dark-navy-rinsed_p182793",
@@ -11110,7 +11110,7 @@
     "https://cdn.skatedeluxe.com/thumb/bSmutflcTSoeI-mW3iFw19YZcTA=/fit-in/300x350/filters:fill(white):brightness(-4)/product/182793-0-CarharttWIP-BrandonPantCoventry.jpg?v=1"
    ],
    "url": "https://www.skatedeluxe.com/en/p/carhartt-wip-brandon-pant-coventry-jeans-dark-navy-rinsed_p182793",
-   "checkedAt": "2026-12-25T19:30:23.943Z",
+   "checkedAt": "2026-12-25T19:32:10.988Z",
    "stockUnknown": true
   },
   {
@@ -11146,7 +11146,7 @@
     "https://horsefeathers.b-cdn.net/data/tmp/2/8/130808_2.jpg?1794254044_1"
    ],
    "url": "https://www.horsefeathers.sk/mikina-h-lldecade-black_z42399/",
-   "checkedAt": "2026-12-25T19:30:24.061Z"
+   "checkedAt": "2026-12-25T19:32:10.124Z"
   },
   {
    "id": "sportrysy:northfinder-luper-jacket-m-mustard",
@@ -11180,7 +11180,7 @@
     "https://www.sportrysy.sk/_next/image?url=https%3A%2F%2Fwww.sportrysy.sk%2Fapi-eshop%2Fv1%2Fimage%3Fquery%3Dproduct%252F47%252F08%252F86%252Fnorthfinder-luper-jacket-m-mustard-20261105155927.png%26width%3D266%26height%3D248%26webp%3D1&w=640&q=75"
    ],
    "url": "https://www.sportrysy.sk/northfinder-luper-jacket-m-mustard",
-   "checkedAt": "2026-12-25T19:30:38.681Z"
+   "checkedAt": "2026-12-25T19:32:26.293Z"
   },
   {
    "id": "careofcarl:nn07-wool-rib-hat-dark-army",
@@ -11209,7 +11209,7 @@
     "https://www.careofcarl.com/bilder/artiklar/25772210.jpg?m=1743693441"
    ],
    "url": "https://www.careofcarl.com/en/nn07-wool-rib-hat-dark-army",
-   "checkedAt": "2026-12-25T19:30:29.793Z",
+   "checkedAt": "2026-12-25T19:32:16.735Z",
    "stockUnknown": true
   },
   {
@@ -11243,7 +11243,7 @@
     "https://cdn.skatedeluxe.com/thumb/SsZb6AN2JiJ-0TAM-7wh2p6tGYw=/fit-in/300x350/filters:fill(white):brightness(-4)/product/171682-7-Anuell-MajestyFleece.jpg"
    ],
    "url": "https://www.skatedeluxe.com/en/p/anuell-majesty-fleece-vest-black-grey_p171682",
-   "checkedAt": "2026-12-25T19:30:23.943Z",
+   "checkedAt": "2026-12-25T19:32:10.988Z",
    "stockUnknown": true
   },
   {
@@ -11278,7 +11278,7 @@
     "https://www.careofcarl.com/bilder/artiklar/29482311r.jpg?m=1756207018"
    ],
    "url": "https://www.careofcarl.com/en/gant-extrafine-merino-wool-half-zip-marine",
-   "checkedAt": "2026-12-25T19:30:29.793Z"
+   "checkedAt": "2026-12-25T19:32:16.735Z"
   },
   {
    "id": "careofcarl:gant-lambswool-cable-crew-neck-evening-blue",
@@ -11312,7 +11312,7 @@
     "https://www.careofcarl.com/bilder/artiklar/32375111r.jpg?m=1790773822"
    ],
    "url": "https://www.careofcarl.com/en/gant-lambswool-cable-crew-neck-evening-blue",
-   "checkedAt": "2026-12-25T19:30:29.793Z"
+   "checkedAt": "2026-12-25T19:32:16.735Z"
   },
   {
    "id": "skatedeluxe:thrasher-number-1-redux-t-shirt-black_p185598",
@@ -11343,7 +11343,7 @@
     "https://cdn.skatedeluxe.com/thumb/Npeylj012is8pgHNzUW_g9Dh-1I=/fit-in/300x350/filters:fill(white):brightness(-4)/product/185598-2-Thrasher-Number1Redux.jpg"
    ],
    "url": "https://www.skatedeluxe.com/en/p/thrasher-number-1-redux-t-shirt-black_p185598",
-   "checkedAt": "2026-12-25T19:30:23.943Z",
+   "checkedAt": "2026-12-25T19:32:10.988Z",
    "stockUnknown": true
   },
   {
@@ -11376,7 +11376,7 @@
     "https://cdn.skatedeluxe.com/thumb/EBr-_ebeArWkAfmFjr7sia_tSjA=/fit-in/300x350/filters:fill(white):brightness(-4)/product/32724-2-Thrasher-Flame.jpg"
    ],
    "url": "https://www.skatedeluxe.com/en/p/thrasher-flame-hoodie-black_p32724",
-   "checkedAt": "2026-12-25T19:30:23.943Z",
+   "checkedAt": "2026-12-25T19:32:10.988Z",
    "stockUnknown": true
   },
   {
@@ -11408,7 +11408,7 @@
     "https://cdn.skatedeluxe.com/thumb/5-lqBFR9JfOv9PRk9xaB6J-LkD4=/fit-in/300x350/filters:fill(white):brightness(-4)/product/90782-2-Thrasher-Flame.jpg"
    ],
    "url": "https://www.skatedeluxe.com/en/p/thrasher-flame-hoodie-heather-grey_p90782",
-   "checkedAt": "2026-12-25T19:30:23.943Z",
+   "checkedAt": "2026-12-25T19:32:10.988Z",
    "stockUnknown": true
   },
   {
@@ -11443,7 +11443,7 @@
     "https://horsefeathers.b-cdn.net/data/tmp/2/9/124489_2.jpg?1761152824_1"
    ],
    "url": "https://www.horsefeathers.sk/bunda-morris-black_z41085/",
-   "checkedAt": "2026-12-25T19:30:24.061Z"
+   "checkedAt": "2026-12-25T19:32:10.124Z"
   },
   {
    "id": "footshop:429904",
@@ -11474,7 +11474,7 @@
     "https://static.ftshp.digital/img/p/1/6/1/2/9/8/4/1612984-full_product.jpg"
    ],
    "url": "https://www.footshop.sk/sk/panske-kabaty/429904-rick-owens-drkshdw-hooded-liner-black.html",
-   "checkedAt": "2026-12-25T19:30:24.626Z"
+   "checkedAt": "2026-12-25T19:32:12.068Z"
   },
   {
    "id": "careofcarl:boss-black-kieran-grained-leather-sneaker-dark-brown-2",
@@ -11507,7 +11507,7 @@
     "https://www.careofcarl.com/bilder/artiklar/31995111r.jpg?m=1790254323"
    ],
    "url": "https://www.careofcarl.com/en/boss-black-kieran-grained-leather-sneaker-dark-brown-2",
-   "checkedAt": "2026-12-25T19:30:29.793Z"
+   "checkedAt": "2026-12-25T19:32:16.735Z"
   },
   {
    "id": "skatedeluxe:volcom-hernan-10k-jacket-wintermoss_p169186",
@@ -11537,7 +11537,7 @@
     "https://cdn.skatedeluxe.com/thumb/rYlOV_M6_eGsgttYqeMWWey6TRI=/fit-in/300x350/filters:fill(white):brightness(-4)/product/169186-7-Volcom-Hernan10K.jpg?v=1"
    ],
    "url": "https://www.skatedeluxe.com/en/p/volcom-hernan-10k-jacket-wintermoss_p169186",
-   "checkedAt": "2026-12-25T19:30:23.943Z",
+   "checkedAt": "2026-12-25T19:32:10.988Z",
    "stockUnknown": true
   },
   {
@@ -11573,7 +11573,7 @@
     "https://www.careofcarl.com/bilder/artiklar/32360811r.jpg?m=1789731732"
    ],
    "url": "https://www.careofcarl.com/en/gant-cotton-cable-half-zip-black-brown-melange",
-   "checkedAt": "2026-12-25T19:30:29.793Z"
+   "checkedAt": "2026-12-25T19:32:16.735Z"
   },
   {
    "id": "cultizm:nudie-jeans-slim-jim-dry-black-tar",
@@ -11608,7 +11608,7 @@
     "https://cdn.shopify.com/s/files/1/0962/3833/8388/files/8843_2829806f4a-114875_slim-jim-dry-black-tar-11-hover-1600_2a8da483-4def-49b4-a6b3-8e1e3780385b.jpg?v=1797934039&width=700"
    ],
    "url": "https://cultizm.com/products/nudie-jeans-slim-jim-dry-black-tar",
-   "checkedAt": "2026-12-25T19:30:13.378Z"
+   "checkedAt": "2026-12-25T19:31:59.541Z"
   },
   {
    "id": "footshop:463741",
@@ -11639,7 +11639,7 @@
     "https://static.ftshp.digital/img/p/1/6/7/3/1/1/0/1673110-full_product.jpg"
    ],
    "url": "https://www.footshop.sk/sk/panske-jeans/463741-carhartt-wip-og-double-knee-pant-blue.html",
-   "checkedAt": "2026-12-25T19:30:24.626Z"
+   "checkedAt": "2026-12-25T19:32:12.068Z"
   },
   {
    "id": "horsefeathers:bunda-gordie-hydro_z39955",
@@ -11672,7 +11672,7 @@
     "https://horsefeathers.b-cdn.net/data/tmp/2/8/114788_2.jpg?1728066120_1"
    ],
    "url": "https://www.horsefeathers.sk/bunda-gordie-hydro_z39955/",
-   "checkedAt": "2026-12-25T19:30:24.061Z"
+   "checkedAt": "2026-12-25T19:32:10.124Z"
   },
   {
    "id": "horsefeathers:bunda-gordie-mirage-gray_z39952",
@@ -11705,7 +11705,7 @@
     "https://horsefeathers.b-cdn.net/data/tmp/2/6/114566_2.jpg?1727983444_1"
    ],
    "url": "https://www.horsefeathers.sk/bunda-gordie-mirage-gray_z39952/",
-   "checkedAt": "2026-12-25T19:30:24.061Z"
+   "checkedAt": "2026-12-25T19:32:10.124Z"
   },
   {
    "id": "careofcarl:boss-black-hedley-suede-tassle-loafer-dark-beige",
@@ -11740,7 +11740,7 @@
     "https://www.careofcarl.com/bilder/artiklar/31631511r.jpg?m=1783344432"
    ],
    "url": "https://www.careofcarl.com/en/boss-black-hedley-suede-tassle-loafer-dark-beige",
-   "checkedAt": "2026-12-25T19:30:29.793Z"
+   "checkedAt": "2026-12-25T19:32:16.735Z"
   },
   {
    "id": "horsefeathers:bunda-tala-wonderland_z41979",
@@ -11773,7 +11773,7 @@
     "https://horsefeathers.b-cdn.net/data/tmp/2/4/128524_2.jpg?1784879935_1"
    ],
    "url": "https://www.horsefeathers.sk/bunda-tala-wonderland_z41979/",
-   "checkedAt": "2026-12-25T19:30:24.061Z"
+   "checkedAt": "2026-12-25T19:32:10.124Z"
   },
   {
    "id": "careofcarl:gant-cuzmo-leather-suede-sneaker-beige-brown",
@@ -11810,7 +11810,7 @@
     "https://www.careofcarl.com/bilder/artiklar/32377311r.jpg?m=1784200378"
    ],
    "url": "https://www.careofcarl.com/en/gant-cuzmo-leather-suede-sneaker-beige-brown",
-   "checkedAt": "2026-12-25T19:30:29.793Z"
+   "checkedAt": "2026-12-25T19:32:16.735Z"
   },
   {
    "id": "sportrysy:dynafit-tlt-x-pu-boot-skialp.lyziarky",
@@ -11840,7 +11840,7 @@
     "https://www.sportrysy.sk/_next/image?url=https%3A%2F%2Fwww.sportrysy.sk%2Fapi-eshop%2Fv1%2Fimage%3Fquery%3Dproduct%252F44%252F64%252F72%252Fdynafit-tlt-x-pu-boot-skialp.lyziarky-134280.jpg%26width%3D266%26height%3D248%26webp%3D1&w=640&q=75"
    ],
    "url": "https://www.sportrysy.sk/dynafit-tlt-x-pu-boot-skialp.lyziarky",
-   "checkedAt": "2026-12-25T19:30:38.681Z"
+   "checkedAt": "2026-12-25T19:32:26.293Z"
   },
   {
    "id": "skatedeluxe:sour-solution-booze-t-shirt-white_p185427",
@@ -11871,7 +11871,7 @@
     "https://cdn.skatedeluxe.com/thumb/ci2PAxL0EuG_RoSqVXLzxom7AEk=/fit-in/300x350/filters:fill(white):brightness(-4)/product/185427-2-SOURSOLUTION-Booze.jpg"
    ],
    "url": "https://www.skatedeluxe.com/en/p/sour-solution-booze-t-shirt-white_p185427",
-   "checkedAt": "2026-12-25T19:30:23.943Z",
+   "checkedAt": "2026-12-25T19:32:10.988Z",
    "stockUnknown": true
   },
   {
@@ -11903,7 +11903,7 @@
     "https://cdn.skatedeluxe.com/thumb/fbXkW0O14-WMaRSHLjS9DXyWqrc=/fit-in/300x350/filters:fill(white):brightness(-4)/product/177100-2-TheNorthFace-Yumiori.jpg"
    ],
    "url": "https://www.skatedeluxe.com/en/p/the-north-face-yumiori-sweatshirt-tnf-black_p177100",
-   "checkedAt": "2026-12-25T19:30:23.943Z",
+   "checkedAt": "2026-12-25T19:32:10.988Z",
    "stockUnknown": true
   },
   {
@@ -11940,7 +11940,7 @@
     "https://horsefeathers.b-cdn.net/data/tmp/2/6/124556_2.jpg?1761643176_1"
    ],
    "url": "https://www.horsefeathers.sk/vesta-aiden-iceberg-green_z40970/",
-   "checkedAt": "2026-12-25T19:30:24.061Z"
+   "checkedAt": "2026-12-25T19:32:10.124Z"
   },
   {
    "id": "edwin:dogma-jacket-leather-100-cow-leather-0-9-1-0-mm-brown-burgundy-i035716-42i-00",
@@ -11970,7 +11970,7 @@
     "https://edwin-europe.com/media/catalog/product/cache/55780bc57e7e1f026cfce806bc69fb36/i/0/i035716_42i_00-st-01.jpg"
    ],
    "url": "https://edwin-europe.com/sk-en/dogma-jacket-leather-100-cow-leather-0-9-1-0-mm-brown-burgundy-i035716-42i-00",
-   "checkedAt": "2026-12-25T19:30:14.759Z",
+   "checkedAt": "2026-12-25T19:32:01.218Z",
    "stockUnknown": true
   },
   {
@@ -12007,7 +12007,7 @@
     "https://www.careofcarl.com/bilder/artiklar/29480711r.jpg?m=1752150874"
    ],
    "url": "https://www.careofcarl.com/en/gant-wool-club-blazer-evening-blue",
-   "checkedAt": "2026-12-25T19:30:29.793Z"
+   "checkedAt": "2026-12-25T19:32:16.735Z"
   },
   {
    "id": "footshop:430861",
@@ -12044,7 +12044,7 @@
     "https://static.ftshp.digital/img/p/1/6/1/1/8/8/3/1611883-full_product.jpg"
    ],
    "url": "https://www.footshop.sk/sk/kabaty/430861-calvin-klein-jeans-shine-long-puffer-coat-black.html",
-   "checkedAt": "2026-12-25T19:30:24.626Z"
+   "checkedAt": "2026-12-25T19:32:12.068Z"
   },
   {
    "id": "horsefeathers:bunda-gordie-indigo_z41063",
@@ -12077,7 +12077,7 @@
     "https://horsefeathers.b-cdn.net/data/tmp/2/8/121018_2.jpg?1757251913_1"
    ],
    "url": "https://www.horsefeathers.sk/bunda-gordie-indigo_z41063/",
-   "checkedAt": "2026-12-25T19:30:24.061Z"
+   "checkedAt": "2026-12-25T19:32:10.124Z"
   },
   {
    "id": "horsefeathers:ciapka-naos-desert-camo_z40019",
@@ -12106,7 +12106,7 @@
     "https://horsefeathers.b-cdn.net/data/tmp/2/8/111238_2.jpg?1721312284_1"
    ],
    "url": "https://www.horsefeathers.sk/ciapka-naos-desert-camo_z40019/",
-   "checkedAt": "2026-12-25T19:30:24.061Z"
+   "checkedAt": "2026-12-25T19:32:10.124Z"
   },
   {
    "id": "careofcarl:gant-wool-beanie-grey-melange",
@@ -12136,7 +12136,7 @@
     "https://www.careofcarl.com/bilder/artiklar/32370810.jpg?m=1790166035"
    ],
    "url": "https://www.careofcarl.com/en/gant-wool-beanie-grey-melange",
-   "checkedAt": "2026-12-25T19:30:29.793Z",
+   "checkedAt": "2026-12-25T19:32:16.735Z",
    "stockUnknown": true
   },
   {
@@ -12167,7 +12167,7 @@
     "https://www.careofcarl.com/bilder/artiklar/32370610.jpg?m=1787918665"
    ],
    "url": "https://www.careofcarl.com/en/gant-wool-beanie-shadow-brown",
-   "checkedAt": "2026-12-25T19:30:29.793Z",
+   "checkedAt": "2026-12-25T19:32:16.735Z",
    "stockUnknown": true
   },
   {
@@ -12197,7 +12197,7 @@
     "https://cdn.skatedeluxe.com/thumb/J6x3PmnJKdVtA0AZhVq34FN3s3k=/fit-in/300x350/filters:fill(white):brightness(-4)/product/183002-2-CarharttWIP-Detroit12Zip.jpg?v=2"
    ],
    "url": "https://www.skatedeluxe.com/en/p/carhartt-wip-detroit-1-2-zip-sweatshirt-wip-h-brown_p183002",
-   "checkedAt": "2026-12-25T19:30:23.943Z",
+   "checkedAt": "2026-12-25T19:32:10.988Z",
    "stockUnknown": true
   },
   {
@@ -12230,7 +12230,7 @@
     "https://cdn.skatedeluxe.com/thumb/7vKPIRl3DxiztAm65euIaUErTu8=/fit-in/300x350/filters:fill(white):brightness(-4)/product/181132-2-SOURSOLUTION-MicroFleeceHalfZip.jpg"
    ],
    "url": "https://www.skatedeluxe.com/en/p/sour-solution-micro-fleece-half-zip-sweatshirt-black_p181132",
-   "checkedAt": "2026-12-25T19:30:23.943Z",
+   "checkedAt": "2026-12-25T19:32:10.988Z",
    "stockUnknown": true
   },
   {
@@ -12264,7 +12264,7 @@
     "https://horsefeathers.b-cdn.net/data/tmp/2/5/123865_2.jpg?1760453947_1"
    ],
    "url": "https://www.horsefeathers.sk/3-vrstvova-bunda-terra-red_z41050/",
-   "checkedAt": "2026-12-25T19:30:24.061Z"
+   "checkedAt": "2026-12-25T19:32:10.124Z"
   },
   {
    "id": "uskees:4013-tartan-lambswool-scarf-green",
@@ -12295,7 +12295,7 @@
     "https://cdn.shopify.com/s/files/1/0047/6921/8632/files/4013-green-tartan-lambswool-scarf-close-up.jpg?v=1769696127&width=700"
    ],
    "url": "https://uskees.com/products/4013-tartan-lambswool-scarf-green",
-   "checkedAt": "2026-12-25T19:30:12.807Z"
+   "checkedAt": "2026-12-25T19:31:59.376Z"
   },
   {
    "id": "careofcarl:les-deux-wool-melange-reg-suit-pants-caribou",
@@ -12329,7 +12329,7 @@
     "https://www.careofcarl.com/bilder/artiklar/32108311r.jpg?m=1788869790"
    ],
    "url": "https://www.careofcarl.com/en/les-deux-wool-melange-reg-suit-pants-caribou",
-   "checkedAt": "2026-12-25T19:30:29.793Z"
+   "checkedAt": "2026-12-25T19:32:16.735Z"
   },
   {
    "id": "cultizm:momotaro-jeans-mmsp6001-fabric-dye-westpoint-slim-short-green",
@@ -12364,7 +12364,7 @@
     "https://cdn.shopify.com/s/files/1/0962/3833/8388/files/MMSP6001_GRN_21.jpg?v=1779184073&width=700"
    ],
    "url": "https://cultizm.com/products/momotaro-jeans-mmsp6001-fabric-dye-westpoint-slim-short-green",
-   "checkedAt": "2026-12-25T19:30:13.378Z"
+   "checkedAt": "2026-12-25T19:31:59.541Z"
   },
   {
    "id": "careofcarl:gant-cuzmo-leather-suede-sneaker-port-wine",
@@ -12399,7 +12399,7 @@
     "https://www.careofcarl.com/bilder/artiklar/32377411r.jpg?m=1783425247"
    ],
    "url": "https://www.careofcarl.com/en/gant-cuzmo-leather-suede-sneaker-port-wine",
-   "checkedAt": "2026-12-25T19:30:29.793Z"
+   "checkedAt": "2026-12-25T19:32:16.735Z"
   },
   {
    "id": "cultizm:nudie-jeans-grim-tim-muted-ink",
@@ -12432,7 +12432,7 @@
     "https://cdn.shopify.com/s/files/1/0962/3833/8388/files/114958_grim_tim_muted_ink_4-1600.jpg?v=1763990718&width=700"
    ],
    "url": "https://cultizm.com/products/nudie-jeans-grim-tim-muted-ink",
-   "checkedAt": "2026-12-25T19:30:13.378Z"
+   "checkedAt": "2026-12-25T19:31:59.541Z"
   },
   {
    "id": "cultizm:nudie-jeans-grim-tim-worn-thread",
@@ -12462,7 +12462,7 @@
     "https://cdn.shopify.com/s/files/1/0962/3833/8388/files/Comingsooncultizm_ba4f0efa-275f-4ef5-9c8f-e91b630364bc.jpg?v=1797932612&width=700"
    ],
    "url": "https://cultizm.com/products/nudie-jeans-grim-tim-worn-thread",
-   "checkedAt": "2026-12-25T19:30:13.378Z"
+   "checkedAt": "2026-12-25T19:31:59.541Z"
   },
   {
    "id": "sportrysy:rossignol-quarter-zip-polar-fleece-w-savage-black",
@@ -12496,7 +12496,7 @@
     "https://www.sportrysy.sk/_next/image?url=https%3A%2F%2Fwww.sportrysy.sk%2Fapi-eshop%2Fv1%2Fimage%3Fquery%3Dproduct%252F47%252F08%252F81%252F261106170646-rossignol-quarter-zip-polar-fleece-w-savage-black.jpg%26width%3D266%26height%3D248%26webp%3D1&w=640&q=75"
    ],
    "url": "https://www.sportrysy.sk/rossignol-quarter-zip-polar-fleece-w-savage-black",
-   "checkedAt": "2026-12-25T19:30:38.681Z"
+   "checkedAt": "2026-12-25T19:32:26.293Z"
   },
   {
    "id": "careofcarl:jlindeberg-art-signature-ii-sneaker-black",
@@ -12530,7 +12530,7 @@
     "https://www.careofcarl.com/bilder/artiklar/32026411r.jpg?m=1786451540"
    ],
    "url": "https://www.careofcarl.com/en/jlindeberg-art-signature-ii-sneaker-black",
-   "checkedAt": "2026-12-25T19:30:29.793Z"
+   "checkedAt": "2026-12-25T19:32:16.735Z"
   },
   {
    "id": "careofcarl:jlindeberg-art-signature-ii-sneaker-white",
@@ -12564,7 +12564,7 @@
     "https://www.careofcarl.com/bilder/artiklar/32026311r.jpg?m=1786451534"
    ],
    "url": "https://www.careofcarl.com/en/jlindeberg-art-signature-ii-sneaker-white",
-   "checkedAt": "2026-12-25T19:30:29.793Z"
+   "checkedAt": "2026-12-25T19:32:16.735Z"
   },
   {
    "id": "careofcarl:boss-black-hedley-suede-tassle-loafer-dark-brown",
@@ -12600,7 +12600,7 @@
     "https://www.careofcarl.com/bilder/artiklar/31631411r.jpg?m=1782907616"
    ],
    "url": "https://www.careofcarl.com/en/boss-black-hedley-suede-tassle-loafer-dark-brown",
-   "checkedAt": "2026-12-25T19:30:29.793Z"
+   "checkedAt": "2026-12-25T19:32:16.735Z"
   },
   {
    "id": "sportrysy:scarpa-lyz.maestrale-2122-orange-black",
@@ -12635,7 +12635,7 @@
     "https://www.sportrysy.sk/_next/image?url=https%3A%2F%2Fwww.sportrysy.sk%2Fapi-eshop%2Fv1%2Fimage%3Fquery%3Dproduct%252F44%252F06%252F79%252Fscarpa-lyz.maestrale-2122-orange-black-126102.jpg%26width%3D266%26height%3D248%26webp%3D1&w=640&q=75"
    ],
    "url": "https://www.sportrysy.sk/scarpa-lyz.maestrale-2122-orange-black",
-   "checkedAt": "2026-12-25T19:30:38.681Z"
+   "checkedAt": "2026-12-25T19:32:26.293Z"
   },
   {
    "id": "footshop:432475",
@@ -12666,7 +12666,7 @@
     "https://static.ftshp.digital/img/p/1/5/2/6/7/9/1/1526791-full_product.jpg"
    ],
    "url": "https://www.footshop.sk/sk/panske-bundy/432475-the-north-face-m-1996-retro-nuptse-jacket-summit-navy-tnf-black.html",
-   "checkedAt": "2026-12-25T19:30:24.626Z"
+   "checkedAt": "2026-12-25T19:32:12.068Z"
   },
   {
    "id": "footshop:500029",
@@ -12696,7 +12696,7 @@
     "https://static.ftshp.digital/img/p/1/8/4/3/5/7/0/1843570-full_product.jpg"
    ],
    "url": "https://www.footshop.sk/sk/siltovky/500029-carhartt-wip-canvas-cap-black-stone-washed.html",
-   "checkedAt": "2026-12-25T19:30:24.626Z"
+   "checkedAt": "2026-12-25T19:32:12.068Z"
   },
   {
    "id": "careofcarl:les-deux-suede-sneaker-bone-brown",
@@ -12731,7 +12731,7 @@
     "https://www.careofcarl.com/bilder/artiklar/32103211r.jpg?m=1784718590"
    ],
    "url": "https://www.careofcarl.com/en/les-deux-suede-sneaker-bone-brown",
-   "checkedAt": "2026-12-25T19:30:29.793Z"
+   "checkedAt": "2026-12-25T19:32:16.735Z"
   },
   {
    "id": "footshop:542209",
@@ -12764,7 +12764,7 @@
     "https://static.ftshp.digital/img/p/1/9/3/2/1/3/3/1932133-full_product.jpg"
    ],
    "url": "https://www.footshop.sk/sk/vesty/542209-adidas-city-tech-high-pile-fleece-vest-black.html",
-   "checkedAt": "2026-12-25T19:30:24.626Z"
+   "checkedAt": "2026-12-25T19:32:12.068Z"
   },
   {
    "id": "sportrysy:northfinder-anttoni-jacket-m-dark-green",
@@ -12798,7 +12798,7 @@
     "https://www.sportrysy.sk/_next/image?url=https%3A%2F%2Fwww.sportrysy.sk%2Fapi-eshop%2Fv1%2Fimage%3Fquery%3Dproduct%252F47%252F09%252F62%252Fnorthfinder-anttoni-jacket-m-dark-green-20261112120638.png%26width%3D266%26height%3D248%26webp%3D1&w=640&q=75"
    ],
    "url": "https://www.sportrysy.sk/northfinder-anttoni-jacket-m-dark-green",
-   "checkedAt": "2026-12-25T19:30:38.681Z"
+   "checkedAt": "2026-12-25T19:32:26.293Z"
   },
   {
    "id": "sportrysy:rossignol-polar-fleece-jacker-w-savage-black",
@@ -12833,7 +12833,7 @@
     "https://www.sportrysy.sk/_next/image?url=https%3A%2F%2Fwww.sportrysy.sk%2Fapi-eshop%2Fv1%2Fimage%3Fquery%3Dproduct%252F47%252F08%252F80%252F261106164225-rossignol-polar-fleece-jacker-w-savage-black.jpg%26width%3D266%26height%3D248%26webp%3D1&w=640&q=75"
    ],
    "url": "https://www.sportrysy.sk/rossignol-polar-fleece-jacker-w-savage-black",
-   "checkedAt": "2026-12-25T19:30:38.681Z"
+   "checkedAt": "2026-12-25T19:32:26.293Z"
   },
   {
    "id": "footshop:388555",
@@ -12863,7 +12863,7 @@
     "https://static.ftshp.digital/img/p/1/3/9/7/9/2/3/1397923-full_product.jpg"
    ],
    "url": "https://www.footshop.sk/sk/batohy/388555-the-north-face-base-camp-daypack-tnf-black-asphalt-grey-.html",
-   "checkedAt": "2026-12-25T19:30:24.626Z"
+   "checkedAt": "2026-12-25T19:32:12.068Z"
   },
   {
    "id": "footshop:464263",
@@ -12893,7 +12893,7 @@
     "https://static.ftshp.digital/img/p/1/7/4/9/8/3/5/1749835-full_product.jpg"
    ],
    "url": "https://www.footshop.sk/sk/batohy/464263-carhartt-wip-prescott-backpack-oxide-green.html",
-   "checkedAt": "2026-12-25T19:30:24.626Z"
+   "checkedAt": "2026-12-25T19:32:12.068Z"
   },
   {
    "id": "footshop:464266",
@@ -12923,7 +12923,7 @@
     "https://static.ftshp.digital/img/p/1/7/4/9/8/5/0/1749850-full_product.jpg"
    ],
    "url": "https://www.footshop.sk/sk/batohy/464266-carhartt-wip-prescott-backpack-black.html",
-   "checkedAt": "2026-12-25T19:30:24.626Z"
+   "checkedAt": "2026-12-25T19:32:12.068Z"
   },
   {
    "id": "footshop:550852",
@@ -12955,7 +12955,7 @@
     "https://static.ftshp.digital/img/p/1/9/5/4/0/1/2/1954012-full_product.webp"
    ],
    "url": "https://www.footshop.sk/sk/svetre/550852-ripndip-rokkunerm-mohair-sweater-bone.html",
-   "checkedAt": "2026-12-25T19:30:24.626Z"
+   "checkedAt": "2026-12-25T19:32:12.068Z"
   },
   {
    "id": "careofcarl:tiger-of-sweden-hent-wool-cashmere-cap-dark-grey-melange",
@@ -12985,7 +12985,7 @@
     "https://www.careofcarl.com/bilder/artiklar/32266310.jpg?m=1793631871"
    ],
    "url": "https://www.careofcarl.com/en/tiger-of-sweden-hent-wool-cashmere-cap-dark-grey-melange",
-   "checkedAt": "2026-12-25T19:30:29.793Z",
+   "checkedAt": "2026-12-25T19:32:16.735Z",
    "stockUnknown": true
   },
   {
@@ -13016,7 +13016,7 @@
     "https://cdn.skatedeluxe.com/thumb/ExA6OI0aYApFfAk1HzKYC3VO5sU=/fit-in/300x350/filters:fill(white):brightness(-4)/product/174916-2-Anuell-GrunnorFleece.jpg?v=1"
    ],
    "url": "https://www.skatedeluxe.com/en/p/anuell-grunnor-fleece-hooded-jacket-coffee_p174916",
-   "checkedAt": "2026-12-25T19:30:23.943Z",
+   "checkedAt": "2026-12-25T19:32:10.988Z",
    "stockUnknown": true
   },
   {
@@ -13049,7 +13049,7 @@
     "https://cdn.skatedeluxe.com/thumb/w1OyesT3XtrS4rNpjlJjEf5vRTA=/fit-in/300x350/filters:fill(white):brightness(-4)/product/166167-5-skatedeluxe-Mystery.jpg"
    ],
    "url": "https://www.skatedeluxe.com/en/p/skatedeluxe-mystery-baggy-jeans-black_p166167",
-   "checkedAt": "2026-12-25T19:30:23.943Z",
+   "checkedAt": "2026-12-25T19:32:10.988Z",
    "stockUnknown": true
   },
   {
@@ -13084,7 +13084,7 @@
     "https://www.sportrysy.sk/_next/image?url=https%3A%2F%2Fwww.sportrysy.sk%2Fapi-eshop%2Fv1%2Fimage%3Fquery%3Dproduct%252F44%252F07%252F33%252Fscarpa-lyz.f1-gt-men-petrol-orange-2223-129947.jpg%26width%3D266%26height%3D248%26webp%3D1&w=640&q=75"
    ],
    "url": "https://www.sportrysy.sk/scarpa-lyz.f1-gt-men-petrol-orange-2223",
-   "checkedAt": "2026-12-25T19:30:38.681Z"
+   "checkedAt": "2026-12-25T19:32:26.293Z"
   },
   {
    "id": "uskees:4003-speckled-donegal-wool-hat-dusty-pink",
@@ -13113,7 +13113,7 @@
     "https://cdn.shopify.com/s/files/1/0047/6921/8632/files/4003-dusty-pink-donegal-hat-front.jpg?v=1765705341&width=700"
    ],
    "url": "https://uskees.com/products/4003-speckled-donegal-wool-hat-dusty-pink",
-   "checkedAt": "2026-12-25T19:30:12.807Z"
+   "checkedAt": "2026-12-25T19:31:59.376Z"
   },
   {
    "id": "uskees:4003-speckled-donegal-wool-hat-mallard",
@@ -13144,7 +13144,7 @@
     "https://cdn.shopify.com/s/files/1/0047/6921/8632/files/4003-mallard-donegal-hat-close-up.jpg?v=1765702397&width=700"
    ],
    "url": "https://uskees.com/products/4003-speckled-donegal-wool-hat-mallard",
-   "checkedAt": "2026-12-25T19:30:12.807Z"
+   "checkedAt": "2026-12-25T19:31:59.376Z"
   },
   {
    "id": "uskees:4003-speckled-donegal-wool-hat-parma-violet",
@@ -13173,7 +13173,7 @@
     "https://cdn.shopify.com/s/files/1/0047/6921/8632/files/4003-parma-violet-donegal-hat-front.jpg?v=1787065109&width=700"
    ],
    "url": "https://uskees.com/products/4003-speckled-donegal-wool-hat-parma-violet",
-   "checkedAt": "2026-12-25T19:30:12.807Z"
+   "checkedAt": "2026-12-25T19:31:59.376Z"
   },
   {
    "id": "careofcarl:gant-prepdale-leather-chelsea-boot-dark-brown-6",
@@ -13208,7 +13208,7 @@
     "https://www.careofcarl.com/bilder/artiklar/32385911r.jpg?m=1789474145"
    ],
    "url": "https://www.careofcarl.com/en/gant-prepdale-leather-chelsea-boot-dark-brown-6",
-   "checkedAt": "2026-12-25T19:30:29.793Z"
+   "checkedAt": "2026-12-25T19:32:16.735Z"
   },
   {
    "id": "skatedeluxe:nike-acg-uv-five-towers-jacket-anthracite-anthracite-summit-whi_p180972",
@@ -13239,7 +13239,7 @@
     "https://cdn.skatedeluxe.com/thumb/s4nXf7GhDvuuv6rIE4Rd-nwHY0k=/fit-in/300x350/filters:fill(white):brightness(-4)/product/180972-6-NikeACG-UVFiveTowers.jpg?v=1"
    ],
    "url": "https://www.skatedeluxe.com/en/p/nike-acg-uv-five-towers-jacket-anthracite-anthracite-summit-whi_p180972",
-   "checkedAt": "2026-12-25T19:30:23.943Z",
+   "checkedAt": "2026-12-25T19:32:10.988Z",
    "stockUnknown": true
   },
   {
@@ -13275,7 +13275,7 @@
     "https://www.careofcarl.com/bilder/artiklar/32371811r.jpg?m=1789731745"
    ],
    "url": "https://www.careofcarl.com/en/gant-waxed-double-decker-jacket-evening-blue",
-   "checkedAt": "2026-12-25T19:30:29.793Z"
+   "checkedAt": "2026-12-25T19:32:16.735Z"
   },
   {
    "id": "careofcarl:nn07-theo-brushed-cotton-trousers-black-multi",
@@ -13311,7 +13311,7 @@
     "https://www.careofcarl.com/bilder/artiklar/27851611r.jpg?m=1743694254"
    ],
    "url": "https://www.careofcarl.com/en/nn07-theo-brushed-cotton-trousers-black-multi",
-   "checkedAt": "2026-12-25T19:30:29.793Z"
+   "checkedAt": "2026-12-25T19:32:16.735Z"
   },
   {
    "id": "footshop:558796",
@@ -13344,7 +13344,7 @@
     "https://static.ftshp.digital/img/p/1/9/9/7/3/2/0/1997320-full_product.webp"
    ],
    "url": "https://www.footshop.sk/sk/panske-kosele/558796-fred-perry-needle-cord-shirt-rich-brown.html",
-   "checkedAt": "2026-12-25T19:30:24.626Z"
+   "checkedAt": "2026-12-25T19:32:12.068Z"
   },
   {
    "id": "sportrysy:salomon-s-pro-supra-120-gw-steel-grey-black",
@@ -13375,7 +13375,7 @@
     "https://www.sportrysy.sk/_next/image?url=https%3A%2F%2Fwww.sportrysy.sk%2Fapi-eshop%2Fv1%2Fimage%3Fquery%3Dproduct%252F46%252F80%252F90%252F260128165116-salomon-s-pro-supra-120-gw-steel-grey-black.jpg%26width%3D266%26height%3D248%26webp%3D1&w=640&q=75"
    ],
    "url": "https://www.sportrysy.sk/salomon-s-pro-supra-120-gw-steel-grey-black",
-   "checkedAt": "2026-12-25T19:30:38.681Z"
+   "checkedAt": "2026-12-25T19:32:26.293Z"
   },
   {
    "id": "careofcarl:les-deux-suede-sneaker-mole-brown",
@@ -13408,7 +13408,7 @@
     "https://www.careofcarl.com/bilder/artiklar/32103311r.jpg?m=1784633338"
    ],
    "url": "https://www.careofcarl.com/en/les-deux-suede-sneaker-mole-brown",
-   "checkedAt": "2026-12-25T19:30:29.793Z"
+   "checkedAt": "2026-12-25T19:32:16.735Z"
   },
   {
    "id": "sportrysy:patagonia-womens-r1-air-fleece-jacket-berry-fig",
@@ -13441,7 +13441,7 @@
     "https://www.sportrysy.sk/_next/image?url=https%3A%2F%2Fwww.sportrysy.sk%2Fapi-eshop%2Fv1%2Fimage%3Fquery%3Dproduct%252F47%252F07%252F26%252F261026132908-patagonia-womens-r1-air-fleece-jacket-berry-fig.jpg%26width%3D266%26height%3D248%26webp%3D1&w=640&q=75"
    ],
    "url": "https://www.sportrysy.sk/patagonia-womens-r1-air-fleece-jacket-berry-fig",
-   "checkedAt": "2026-12-25T19:30:38.681Z"
+   "checkedAt": "2026-12-25T19:32:26.293Z"
   },
   {
    "id": "skatedeluxe:gramicci-waffle-sweatshirt-fossil-pigment_p183456",
@@ -13471,7 +13471,7 @@
     "https://cdn.skatedeluxe.com/thumb/RrqMj0wkEkB4XFVja_NXocTxPLI=/fit-in/300x350/filters:fill(white):brightness(-4)/product/183456-1-Gramicci-Waffle.jpg"
    ],
    "url": "https://www.skatedeluxe.com/en/p/gramicci-waffle-sweatshirt-fossil-pigment_p183456",
-   "checkedAt": "2026-12-25T19:30:23.943Z",
+   "checkedAt": "2026-12-25T19:32:10.988Z",
    "stockUnknown": true
   },
   {
@@ -13502,7 +13502,7 @@
     "https://static.ftshp.digital/img/p/1/2/3/2/3/9/8/1232398-full_product.jpg"
    ],
    "url": "https://www.footshop.sk/sk/batohy/353755-the-north-face-base-camp-fuse-box-tnf-black-tnf-black-npf.html",
-   "checkedAt": "2026-12-25T19:30:24.626Z"
+   "checkedAt": "2026-12-25T19:32:12.068Z"
   },
   {
    "id": "footshop:481384",
@@ -13535,7 +13535,7 @@
     "https://static.ftshp.digital/img/p/1/9/1/3/7/8/2/1913782-full_product.webp"
    ],
    "url": "https://www.footshop.sk/sk/kabaty/481384-our-legacy-evolved-jacket-night-pine-fishbone-bound-wool.html",
-   "checkedAt": "2026-12-25T19:30:24.626Z"
+   "checkedAt": "2026-12-25T19:32:12.068Z"
   },
   {
    "id": "sportrysy:rossignol-hi-speed-pro-100-mv-black-24-25",
@@ -13566,7 +13566,7 @@
     "https://www.sportrysy.sk/_next/image?url=https%3A%2F%2Fwww.sportrysy.sk%2Fapi-eshop%2Fv1%2Fimage%3Fquery%3Dproduct%252F46%252F39%252F80%252F241004094718-rossignol-hi-speed-pro-100-mv-black.jpg%26width%3D266%26height%3D248%26webp%3D1&w=640&q=75"
    ],
    "url": "https://www.sportrysy.sk/rossignol-hi-speed-pro-100-mv-black-24-25",
-   "checkedAt": "2026-12-25T19:30:38.681Z"
+   "checkedAt": "2026-12-25T19:32:26.293Z"
   },
   {
    "id": "footshop:553912",
@@ -13597,7 +13597,7 @@
     "https://static.ftshp.digital/img/p/1/9/4/9/5/6/3/1949563-full_product.webp"
    ],
    "url": "https://www.footshop.sk/sk/kosele/553912-obey-william-woven-white-multi.html",
-   "checkedAt": "2026-12-25T19:30:24.626Z"
+   "checkedAt": "2026-12-25T19:32:12.068Z"
   },
   {
    "id": "careofcarl:gant-wool-scarf-evening-blue",
@@ -13627,7 +13627,7 @@
     "https://www.careofcarl.com/bilder/artiklar/27268210.jpg?m=1743694033"
    ],
    "url": "https://www.careofcarl.com/en/gant-wool-scarf-evening-blue",
-   "checkedAt": "2026-12-25T19:30:29.793Z",
+   "checkedAt": "2026-12-25T19:32:16.735Z",
    "stockUnknown": true
   },
   {
@@ -13658,7 +13658,7 @@
     "https://static.ftshp.digital/img/p/1/9/1/4/6/2/2/1914622-full_product.webp"
    ],
    "url": "https://www.footshop.sk/sk/tricka/546073-represent-owners-t-shirt-unisex-weathered-black.html",
-   "checkedAt": "2026-12-25T19:30:24.626Z"
+   "checkedAt": "2026-12-25T19:32:12.068Z"
   },
   {
    "id": "careofcarl:boss-black-kieran-leather-suede-sneaker-dark-blue",
@@ -13695,7 +13695,7 @@
     "https://www.careofcarl.com/bilder/artiklar/31630911r.jpg?m=1782823206"
    ],
    "url": "https://www.careofcarl.com/en/boss-black-kieran-leather-suede-sneaker-dark-blue",
-   "checkedAt": "2026-12-25T19:30:29.793Z"
+   "checkedAt": "2026-12-25T19:32:16.735Z"
   },
   {
    "id": "careofcarl:boss-black-kieran-leather-suede-sneaker-open-white",
@@ -13732,7 +13732,7 @@
     "https://www.careofcarl.com/bilder/artiklar/31630811r.jpg?m=1783344427"
    ],
    "url": "https://www.careofcarl.com/en/boss-black-kieran-leather-suede-sneaker-open-white",
-   "checkedAt": "2026-12-25T19:30:29.793Z"
+   "checkedAt": "2026-12-25T19:32:16.735Z"
   },
   {
    "id": "sportrysy:northfinder-candace-jacket-w-red-print",
@@ -13766,7 +13766,7 @@
     "https://www.sportrysy.sk/_next/image?url=https%3A%2F%2Fwww.sportrysy.sk%2Fapi-eshop%2Fv1%2Fimage%3Fquery%3Dproduct%252F47%252F08%252F88%252Fnorthfinder-candace-jacket-w-red-print-20261106112145.png%26width%3D266%26height%3D248%26webp%3D1&w=640&q=75"
    ],
    "url": "https://www.sportrysy.sk/northfinder-candace-jacket-w-red-print",
-   "checkedAt": "2026-12-25T19:30:38.681Z"
+   "checkedAt": "2026-12-25T19:32:26.293Z"
   },
   {
    "id": "careofcarl:gant-g-badge-wool-melton-cap-autumn-yellow",
@@ -13797,14 +13797,14 @@
     "https://www.careofcarl.com/bilder/artiklar/32353110.jpg?m=1788956951"
    ],
    "url": "https://www.careofcarl.com/en/gant-g-badge-wool-melton-cap-autumn-yellow",
-   "checkedAt": "2026-12-25T19:30:29.793Z",
+   "checkedAt": "2026-12-25T19:32:16.735Z",
    "stockUnknown": true
   },
   {
-   "id": "careofcarl:gant-g-badge-wool-melton-cap-dark-emerald",
+   "id": "careofcarl:gant-g-badge-wool-melton-cap-charred-wood-brown",
    "shop": "careofcarl",
    "brand": "Gant",
-   "title": "G Badge Wool Melton Cap Dark Emerald",
+   "title": "G Badge Wool Melton Cap Charred Wood Brown",
    "styles": [
     "casual",
     "mestsky"
@@ -13818,16 +13818,18 @@
    "currency": "EUR",
    "discount": 20,
    "sizes": [],
-   "colors": [],
+   "colors": [
+    "hnedá"
+   ],
    "materials": [
     "vlna",
     "polyester"
    ],
    "images": [
-    "https://www.careofcarl.com/bilder/artiklar/32353010.jpg?m=1788956946"
+    "https://www.careofcarl.com/bilder/artiklar/32352910.jpg?m=1788956940"
    ],
-   "url": "https://www.careofcarl.com/en/gant-g-badge-wool-melton-cap-dark-emerald",
-   "checkedAt": "2026-12-25T19:30:29.793Z",
+   "url": "https://www.careofcarl.com/en/gant-g-badge-wool-melton-cap-charred-wood-brown",
+   "checkedAt": "2026-12-25T19:32:16.735Z",
    "stockUnknown": true
   },
   {
@@ -13861,7 +13863,7 @@
     "https://www.sportrysy.sk/_next/image?url=https%3A%2F%2Fwww.sportrysy.sk%2Fapi-eshop%2Fv1%2Fimage%3Fquery%3Dproduct%252F46%252F91%252F61%252F260902142010-atomic-hawx-prime-85-boa-w-black-25-26.jpg%26width%3D266%26height%3D248%26webp%3D1&w=640&q=75"
    ],
    "url": "https://www.sportrysy.sk/atomic-hawx-prime-85-boa-w-black-25-26",
-   "checkedAt": "2026-12-25T19:30:38.681Z"
+   "checkedAt": "2026-12-25T19:32:26.293Z"
   },
   {
    "id": "sportrysy:dynafit-tlt-x-pu-w-puritan-gray-fluo-coral",
@@ -13891,7 +13893,7 @@
     "https://www.sportrysy.sk/_next/image?url=https%3A%2F%2Fwww.sportrysy.sk%2Fapi-eshop%2Fv1%2Fimage%3Fquery%3Dproduct%252F44%252F64%252F73%252Fdynafit-tlt-x-pu-w-boot-skialp.lyziarky-134281.jpg%26width%3D266%26height%3D248%26webp%3D1&w=640&q=75"
    ],
    "url": "https://www.sportrysy.sk/dynafit-tlt-x-pu-w-puritan-gray-fluo-coral",
-   "checkedAt": "2026-12-25T19:30:38.681Z"
+   "checkedAt": "2026-12-25T19:32:26.293Z"
   },
   {
    "id": "sportrysy:atomic-hawx-prime-pro-110-boa-black-26-27",
@@ -13924,7 +13926,7 @@
     "https://www.sportrysy.sk/_next/image?url=https%3A%2F%2Fwww.sportrysy.sk%2Fapi-eshop%2Fv1%2Fimage%3Fquery%3Dproduct%252F47%252F02%252F05%252F261022134540-atomic-hawx-prime-pro-110-boa-black-26-27.jpg%26width%3D266%26height%3D248%26webp%3D1&w=640&q=75"
    ],
    "url": "https://www.sportrysy.sk/atomic-hawx-prime-pro-110-boa-black-26-27",
-   "checkedAt": "2026-12-25T19:30:38.681Z"
+   "checkedAt": "2026-12-25T19:32:26.293Z"
   },
   {
    "id": "sportrysy:scarpa-f1-anthracite-ottanio",
@@ -13959,7 +13961,7 @@
     "https://www.sportrysy.sk/_next/image?url=https%3A%2F%2Fwww.sportrysy.sk%2Fapi-eshop%2Fv1%2Fimage%3Fquery%3Dproduct%252F44%252F06%252F37%252Fscarpa-lyz.f1-antracite-ottanio-2021-119836.jpg%26width%3D266%26height%3D248%26webp%3D1&w=640&q=75"
    ],
    "url": "https://www.sportrysy.sk/scarpa-f1-anthracite-ottanio",
-   "checkedAt": "2026-12-25T19:30:38.681Z"
+   "checkedAt": "2026-12-25T19:32:26.293Z"
   },
   {
    "id": "footshop:427414",
@@ -13990,7 +13992,7 @@
     "https://static.ftshp.digital/img/p/1/5/1/1/5/2/1/1511521-full_product.jpg"
    ],
    "url": "https://www.footshop.sk/sk/svetre/427414-fred-perry-classic-crew-neck-jumper-black.html",
-   "checkedAt": "2026-12-25T19:30:24.626Z"
+   "checkedAt": "2026-12-25T19:32:12.068Z"
   },
   {
    "id": "cultizm:rogue-territory-fatigue-shorts-canvas-black",
@@ -14026,7 +14028,7 @@
     "https://cdn.shopify.com/s/files/1/0962/3833/8388/files/RGT-4033-Black_3_1280x1280_f85a6f71-2bc7-435e-ab4f-5852573a8c85.jpg?v=1753743495&width=700"
    ],
    "url": "https://cultizm.com/products/rogue-territory-fatigue-shorts-canvas-black",
-   "checkedAt": "2026-12-25T19:30:13.378Z"
+   "checkedAt": "2026-12-25T19:31:59.541Z"
   },
   {
    "id": "footshop:353785",
@@ -14056,7 +14058,7 @@
     "https://static.ftshp.digital/img/p/1/2/3/2/4/8/8/1232488-full_product.jpg"
    ],
    "url": "https://www.footshop.sk/sk/batohy/353785-the-north-face-borealis-tnf-black-tnf-black-npf.html",
-   "checkedAt": "2026-12-25T19:30:24.626Z"
+   "checkedAt": "2026-12-25T19:32:12.068Z"
   },
   {
    "id": "footshop:499654",
@@ -14086,7 +14088,7 @@
     "https://static.ftshp.digital/img/p/1/8/4/8/5/8/0/1848580-full_product.jpg"
    ],
    "url": "https://www.footshop.sk/sk/kosele/499654-carhartt-wip-ls-keene-shirt-unisex-keene-stripe-curacao.html",
-   "checkedAt": "2026-12-25T19:30:24.626Z"
+   "checkedAt": "2026-12-25T19:32:12.068Z"
   },
   {
    "id": "footshop:382192",
@@ -14119,7 +14121,7 @@
     "https://static.ftshp.digital/img/p/1/3/6/1/8/6/6/1361866-full_product.jpg"
    ],
    "url": "https://www.footshop.sk/sk/panske-boxerky/382192-calvin-klein-trunk-5-pack-black.html",
-   "checkedAt": "2026-12-25T19:30:24.626Z"
+   "checkedAt": "2026-12-25T19:32:12.068Z"
   },
   {
    "id": "sportrysy:dynafit-radical-insulation-hooded-jacket-men-golden-lime",
@@ -14152,7 +14154,7 @@
     "https://www.sportrysy.sk/_next/image?url=https%3A%2F%2Fwww.sportrysy.sk%2Fapi-eshop%2Fv1%2Fimage%3Fquery%3Dproduct%252F47%252F09%252F77%252Fdynafit-radical-insulation-hooded-jacket-men-golden-lime-20261112130126.jpg%26width%3D266%26height%3D248%26webp%3D1&w=640&q=75"
    ],
    "url": "https://www.sportrysy.sk/dynafit-radical-insulation-hooded-jacket-men-golden-lime",
-   "checkedAt": "2026-12-25T19:30:38.681Z"
+   "checkedAt": "2026-12-25T19:32:26.293Z"
   },
   {
    "id": "sportrysy:dynafit-radical-insulation-hooded-jacket-men-smoke-blue",
@@ -14184,7 +14186,7 @@
     "https://www.sportrysy.sk/_next/image?url=https%3A%2F%2Fwww.sportrysy.sk%2Fapi-eshop%2Fv1%2Fimage%3Fquery%3Dproduct%252F47%252F09%252F78%252Fdynafit-radical-insulation-hooded-jacket-men-smoke-blue-20261112130543.jpg%26width%3D266%26height%3D248%26webp%3D1&w=640&q=75"
    ],
    "url": "https://www.sportrysy.sk/dynafit-radical-insulation-hooded-jacket-men-smoke-blue",
-   "checkedAt": "2026-12-25T19:30:38.681Z"
+   "checkedAt": "2026-12-25T19:32:26.293Z"
   },
   {
    "id": "sportrysy:scarpa-lyz.maestrale-rs-2324-white-black-orange",
@@ -14225,7 +14227,7 @@
     "https://www.sportrysy.sk/_next/image?url=https%3A%2F%2Fwww.sportrysy.sk%2Fapi-eshop%2Fv1%2Fimage%3Fquery%3Dproduct%252F44%252F07%252F42%252Fscarpa-lyz.maestrale-rs-2324-white-black-orange-131164.jpg%26width%3D266%26height%3D248%26webp%3D1&w=640&q=75"
    ],
    "url": "https://www.sportrysy.sk/scarpa-lyz.maestrale-rs-2324-white-black-orange",
-   "checkedAt": "2026-12-25T19:30:38.681Z"
+   "checkedAt": "2026-12-25T19:32:26.293Z"
   },
   {
    "id": "sportrysy:scarpa-lyz.f1-xt-uni-carbon-azure-2223",
@@ -14259,7 +14261,7 @@
     "https://www.sportrysy.sk/_next/image?url=https%3A%2F%2Fwww.sportrysy.sk%2Fapi-eshop%2Fv1%2Fimage%3Fquery%3Dproduct%252F44%252F07%252F34%252Fscarpa-lyz.f1-xt-uni-carbon-azure-2223-130104.jpg%26width%3D266%26height%3D248%26webp%3D1&w=640&q=75"
    ],
    "url": "https://www.sportrysy.sk/scarpa-lyz.f1-xt-uni-carbon-azure-2223",
-   "checkedAt": "2026-12-25T19:30:38.681Z"
+   "checkedAt": "2026-12-25T19:32:26.293Z"
   },
   {
    "id": "footshop:472486",
@@ -14289,7 +14291,7 @@
     "https://static.ftshp.digital/img/p/1/7/8/9/5/0/4/1789504-full_product.jpg"
    ],
    "url": "https://www.footshop.sk/sk/panske-kosele/472486-filling-pieces-resort-shirt-drapy-black.html",
-   "checkedAt": "2026-12-25T19:30:24.626Z"
+   "checkedAt": "2026-12-25T19:32:12.068Z"
   },
   {
    "id": "sportrysy:atomic-savor-visor-stereo-black-26-27",
@@ -14321,7 +14323,7 @@
     "https://www.sportrysy.sk/_next/image?url=https%3A%2F%2Fwww.sportrysy.sk%2Fapi-eshop%2Fv1%2Fimage%3Fquery%3Dproduct%252F47%252F03%252F97%252F261006162308-atomic-savor-visor-stereo-black-26-27.jpg%26width%3D266%26height%3D248%26webp%3D1&w=640&q=75"
    ],
    "url": "https://www.sportrysy.sk/atomic-savor-visor-stereo-black-26-27",
-   "checkedAt": "2026-12-25T19:30:38.681Z"
+   "checkedAt": "2026-12-25T19:32:26.293Z"
   },
   {
    "id": "sportrysy:scarpa-lyz.maestrale-rs-2122-white-black-azure",
@@ -14352,7 +14354,7 @@
     "https://www.sportrysy.sk/_next/image?url=https%3A%2F%2Fwww.sportrysy.sk%2Fapi-eshop%2Fv1%2Fimage%3Fquery%3Dproduct%252F44%252F06%252F80%252Fscarpa-lyz.maestrale-rs-2122-white-black-azure-126103.jpg%26width%3D266%26height%3D248%26webp%3D1&w=640&q=75"
    ],
    "url": "https://www.sportrysy.sk/scarpa-lyz.maestrale-rs-2122-white-black-azure",
-   "checkedAt": "2026-12-25T19:30:38.681Z"
+   "checkedAt": "2026-12-25T19:32:26.293Z"
   },
   {
    "id": "sportrysy:mammut-taiss-in-hooded-jacket-men-glacier-blue",
@@ -14385,7 +14387,7 @@
     "https://www.sportrysy.sk/_next/image?url=https%3A%2F%2Fwww.sportrysy.sk%2Fapi-eshop%2Fv1%2Fimage%3Fquery%3Dproduct%252F47%252F13%252F14%252Fmammut-taiss-in-hooded-jacket-men-glacier-blue-20261217113258.jpg%26width%3D266%26height%3D248%26webp%3D1&w=640&q=75"
    ],
    "url": "https://www.sportrysy.sk/mammut-taiss-in-hooded-jacket-men-glacier-blue",
-   "checkedAt": "2026-12-25T19:30:38.681Z"
+   "checkedAt": "2026-12-25T19:32:26.293Z"
   },
   {
    "id": "sportrysy:rossignol-hero-insulated-ski-pants-m-black",
@@ -14418,7 +14420,7 @@
     "https://www.sportrysy.sk/_next/image?url=https%3A%2F%2Fwww.sportrysy.sk%2Fapi-eshop%2Fv1%2Fimage%3Fquery%3Dproduct%252F47%252F07%252F98%252F261030170046-rossignol-hero-insulated-ski-pants-m-black.jpg%26width%3D266%26height%3D248%26webp%3D1&w=640&q=75"
    ],
    "url": "https://www.sportrysy.sk/rossignol-hero-insulated-ski-pants-m-black",
-   "checkedAt": "2026-12-25T19:30:38.681Z"
+   "checkedAt": "2026-12-25T19:32:26.293Z"
   },
   {
    "id": "sportrysy:atomic-hawx-magna-75-w-black-gold-23-24",
@@ -14447,7 +14449,7 @@
     "https://www.sportrysy.sk/_next/image?url=https%3A%2F%2Fwww.sportrysy.sk%2Fapi-eshop%2Fv1%2Fimage%3Fquery%3Dproduct%252F42%252F98%252F46%252Fatomic-hawx-magna-75-w-blackgold-2223-129507.jpg%26width%3D266%26height%3D248%26webp%3D1&w=640&q=75"
    ],
    "url": "https://www.sportrysy.sk/atomic-hawx-magna-75-w-black-gold-23-24",
-   "checkedAt": "2026-12-25T19:30:38.681Z"
+   "checkedAt": "2026-12-25T19:32:26.293Z"
   },
   {
    "id": "sportrysy:salomon-s-pro-delta-boa-95w-black-black-pink-gold-metalic-26-27",
@@ -14480,7 +14482,7 @@
     "https://www.sportrysy.sk/_next/image?url=https%3A%2F%2Fwww.sportrysy.sk%2Fapi-eshop%2Fv1%2Fimage%3Fquery%3Dproduct%252F47%252F01%252F19%252F260911175058-salomon-s-pro-delta-boa-95w-black-black-pink-gold-metalic-26-27.jpg%26width%3D266%26height%3D248%26webp%3D1&w=640&q=75"
    ],
    "url": "https://www.sportrysy.sk/salomon-s-pro-delta-boa-95w-black-black-pink-gold-metalic-26-27",
-   "checkedAt": "2026-12-25T19:30:38.681Z"
+   "checkedAt": "2026-12-25T19:32:26.293Z"
   },
   {
    "id": "cultizm:rogue-territory-infantry-shorts-denim-selvedge-indigo-11oz",
@@ -14517,7 +14519,7 @@
     "https://cdn.shopify.com/s/files/1/0962/3833/8388/files/Rogue_Territory_Infantry_Shorts_Denim_Selvedge_Indigo_1677.jpg?v=1782307199&width=700"
    ],
    "url": "https://cultizm.com/products/rogue-territory-infantry-shorts-denim-selvedge-indigo-11oz",
-   "checkedAt": "2026-12-25T19:30:13.378Z"
+   "checkedAt": "2026-12-25T19:31:59.541Z"
   },
   {
    "id": "uskees:4003-speckled-donegal-wool-hat-terra-grey",
@@ -14546,7 +14548,7 @@
     "https://cdn.shopify.com/s/files/1/0047/6921/8632/files/4003-terra-grey-donegal-hat-front.jpg?v=1787064909&width=700"
    ],
    "url": "https://uskees.com/products/4003-speckled-donegal-wool-hat-terra-grey",
-   "checkedAt": "2026-12-25T19:30:12.807Z"
+   "checkedAt": "2026-12-25T19:31:59.376Z"
   },
   {
    "id": "footshop:540313",
@@ -14577,7 +14579,7 @@
     "https://static.ftshp.digital/img/p/1/9/2/6/6/5/2/1926652-full_product.webp"
    ],
    "url": "https://www.footshop.sk/sk/vesty/540313-cp-company-vest-black.html",
-   "checkedAt": "2026-12-25T19:30:24.626Z"
+   "checkedAt": "2026-12-25T19:32:12.068Z"
   },
   {
    "id": "sportrysy:atomic-backland-pro-black-red-23-24",
@@ -14608,7 +14610,7 @@
     "https://www.sportrysy.sk/_next/image?url=https%3A%2F%2Fwww.sportrysy.sk%2Fapi-eshop%2Fv1%2Fimage%3Fquery%3Dproduct%252F44%252F48%252F74%252Fatomic-backland-pro-blkred-skialp.lyz.2324-132800.jpg%26width%3D266%26height%3D248%26webp%3D1&w=640&q=75"
    ],
    "url": "https://www.sportrysy.sk/atomic-backland-pro-black-red-23-24",
-   "checkedAt": "2026-12-25T19:30:38.681Z"
+   "checkedAt": "2026-12-25T19:32:26.293Z"
   },
   {
    "id": "sportrysy:atomic-hawx-prime-95-w-gw-whitesilver-2324",
@@ -14639,7 +14641,7 @@
     "https://www.sportrysy.sk/_next/image?url=https%3A%2F%2Fwww.sportrysy.sk%2Fapi-eshop%2Fv1%2Fimage%3Fquery%3Dproduct%252F44%252F58%252F63%252Fatomic-hawx-prime-95-w-gw-whitesilver-2324-133573.jpg%26width%3D266%26height%3D248%26webp%3D1&w=640&q=75"
    ],
    "url": "https://www.sportrysy.sk/atomic-hawx-prime-95-w-gw-whitesilver-2324",
-   "checkedAt": "2026-12-25T19:30:38.681Z"
+   "checkedAt": "2026-12-25T19:32:26.293Z"
   },
   {
    "id": "sportrysy:scarpa-f1-lt-carbon-orange",
@@ -14672,7 +14674,7 @@
     "https://www.sportrysy.sk/_next/image?url=https%3A%2F%2Fwww.sportrysy.sk%2Fapi-eshop%2Fv1%2Fimage%3Fquery%3Dproduct%252F44%252F06%252F39%252Fscarpa-lyz.f1-lt-antracite-oran-2021-119839.jpg%26width%3D266%26height%3D248%26webp%3D1&w=640&q=75"
    ],
    "url": "https://www.sportrysy.sk/scarpa-f1-lt-carbon-orange",
-   "checkedAt": "2026-12-25T19:30:38.681Z"
+   "checkedAt": "2026-12-25T19:32:26.293Z"
   },
   {
    "id": "sportrysy:rossignol-outerlimits-insulated-ski-jacket-m-black",
@@ -14705,7 +14707,7 @@
     "https://www.sportrysy.sk/_next/image?url=https%3A%2F%2Fwww.sportrysy.sk%2Fapi-eshop%2Fv1%2Fimage%3Fquery%3Dproduct%252F47%252F09%252F81%252Frossignol-outerlimits-insulated-ski-jacket-m-black-20261213161651.png%26width%3D266%26height%3D248%26webp%3D1&w=640&q=75"
    ],
    "url": "https://www.sportrysy.sk/rossignol-outerlimits-insulated-ski-jacket-m-black",
-   "checkedAt": "2026-12-25T19:30:38.681Z"
+   "checkedAt": "2026-12-25T19:32:26.293Z"
   },
   {
    "id": "sportrysy:atomic-hawx-prime-pro-95-boa-w-black-26-27",
@@ -14736,7 +14738,7 @@
     "https://www.sportrysy.sk/_next/image?url=https%3A%2F%2Fwww.sportrysy.sk%2Fapi-eshop%2Fv1%2Fimage%3Fquery%3Dproduct%252F47%252F02%252F07%252F261022135823-atomic-hawx-prime-pro-95-boa-w-black-26-27.jpg%26width%3D266%26height%3D248%26webp%3D1&w=640&q=75"
    ],
    "url": "https://www.sportrysy.sk/atomic-hawx-prime-pro-95-boa-w-black-26-27",
-   "checkedAt": "2026-12-25T19:30:38.681Z"
+   "checkedAt": "2026-12-25T19:32:26.293Z"
   },
   {
    "id": "footshop:551059",
@@ -14769,7 +14771,7 @@
     "https://static.ftshp.digital/img/p/1/9/4/9/6/4/1/1949641-full_product.webp"
    ],
    "url": "https://www.footshop.sk/sk/kosele/551059-roa-logger-wool-check-long-sleeve-shirt-anthracite.html",
-   "checkedAt": "2026-12-25T19:30:24.626Z"
+   "checkedAt": "2026-12-25T19:32:12.068Z"
   },
   {
    "id": "sportrysy:atomic-savor-visor-stereo-dust-26-27",
@@ -14797,7 +14799,7 @@
     "https://www.sportrysy.sk/_next/image?url=https%3A%2F%2Fwww.sportrysy.sk%2Fapi-eshop%2Fv1%2Fimage%3Fquery%3Dproduct%252F47%252F03%252F99%252F261006163014-atomic-savor-visor-stereo-dust-26-27.jpg%26width%3D266%26height%3D248%26webp%3D1&w=640&q=75"
    ],
    "url": "https://www.sportrysy.sk/atomic-savor-visor-stereo-dust-26-27",
-   "checkedAt": "2026-12-25T19:30:38.681Z"
+   "checkedAt": "2026-12-25T19:32:26.293Z"
   },
   {
    "id": "sportrysy:atomic-savor-visor-stereo-white-heather-26-27",
@@ -14828,7 +14830,7 @@
     "https://www.sportrysy.sk/_next/image?url=https%3A%2F%2Fwww.sportrysy.sk%2Fapi-eshop%2Fv1%2Fimage%3Fquery%3Dproduct%252F47%252F03%252F98%252F261006162916-atomic-savor-visor-stereo-white-heather-26-27.jpg%26width%3D266%26height%3D248%26webp%3D1&w=640&q=75"
    ],
    "url": "https://www.sportrysy.sk/atomic-savor-visor-stereo-white-heather-26-27",
-   "checkedAt": "2026-12-25T19:30:38.681Z"
+   "checkedAt": "2026-12-25T19:32:26.293Z"
   },
   {
    "id": "sportrysy:scarpa-lyz.4-quatro-xt-men-ocean-blue",
@@ -14857,7 +14859,7 @@
     "https://www.sportrysy.sk/_next/image?url=https%3A%2F%2Fwww.sportrysy.sk%2Fapi-eshop%2Fv1%2Fimage%3Fquery%3Dproduct%252F44%252F07%252F44%252Fscarpa-lyz.4-quatro-xt-men-ocean-blue-132041.jpg%26width%3D266%26height%3D248%26webp%3D1&w=640&q=75"
    ],
    "url": "https://www.sportrysy.sk/scarpa-lyz.4-quatro-xt-men-ocean-blue",
-   "checkedAt": "2026-12-25T19:30:38.681Z"
+   "checkedAt": "2026-12-25T19:32:26.293Z"
   },
   {
    "id": "sportrysy:rossignol-outerlimits-insulated-bib-pants-m-black",
@@ -14890,7 +14892,7 @@
     "https://www.sportrysy.sk/_next/image?url=https%3A%2F%2Fwww.sportrysy.sk%2Fapi-eshop%2Fv1%2Fimage%3Fquery%3Dproduct%252F47%252F09%252F82%252Frossignol-outerlimits-insulated-bib-pants-m-black-20261116170722.jpg%26width%3D266%26height%3D248%26webp%3D1&w=640&q=75"
    ],
    "url": "https://www.sportrysy.sk/rossignol-outerlimits-insulated-bib-pants-m-black",
-   "checkedAt": "2026-12-25T19:30:38.681Z"
+   "checkedAt": "2026-12-25T19:32:26.293Z"
   },
   {
    "id": "sportrysy:atomic-hawx-magna-75-w-black-gold",
@@ -14919,7 +14921,7 @@
     "https://www.sportrysy.sk/_next/image?url=https%3A%2F%2Fwww.sportrysy.sk%2Fapi-eshop%2Fv1%2Fimage%3Fquery%3Dproduct%252F46%252F66%252F87%252F250820140543-atomic-hawx-magna-75-w-black-gold.jpg%26width%3D266%26height%3D248%26webp%3D1&w=640&q=75"
    ],
    "url": "https://www.sportrysy.sk/atomic-hawx-magna-75-w-black-gold",
-   "checkedAt": "2026-12-25T19:30:38.681Z"
+   "checkedAt": "2026-12-25T19:32:26.293Z"
   },
   {
    "id": "sportrysy:scarpa-lyz.f1-gt-wmn-petrol-aqua-2223",
@@ -14948,7 +14950,7 @@
     "https://www.sportrysy.sk/_next/image?url=https%3A%2F%2Fwww.sportrysy.sk%2Fapi-eshop%2Fv1%2Fimage%3Fquery%3Dproduct%252F44%252F07%252F23%252Fscarpa-lyz.f1-gt-wmn-petrol-aqua-2223-129482.jpg%26width%3D266%26height%3D248%26webp%3D1&w=640&q=75"
    ],
    "url": "https://www.sportrysy.sk/scarpa-lyz.f1-gt-wmn-petrol-aqua-2223",
-   "checkedAt": "2026-12-25T19:30:38.681Z"
+   "checkedAt": "2026-12-25T19:32:26.293Z"
   },
   {
    "id": "sportrysy:scarpa-alien-carbon-azure-2122-skialp.lyz.",
@@ -14981,7 +14983,7 @@
     "https://www.sportrysy.sk/_next/image?url=https%3A%2F%2Fwww.sportrysy.sk%2Fapi-eshop%2Fv1%2Fimage%3Fquery%3Dproduct%252F44%252F06%252F87%252Fscarpa-alien-carbon-azure-2122-skialp.lyz.-126412.jpg%26width%3D266%26height%3D248%26webp%3D1&w=640&q=75"
    ],
    "url": "https://www.sportrysy.sk/scarpa-alien-carbon-azure-2122-skialp.lyz.",
-   "checkedAt": "2026-12-25T19:30:38.681Z"
+   "checkedAt": "2026-12-25T19:32:26.293Z"
   },
   {
    "id": "sportrysy:scarpa-gea-emerald-black",
@@ -15014,7 +15016,7 @@
     "https://www.sportrysy.sk/_next/image?url=https%3A%2F%2Fwww.sportrysy.sk%2Fapi-eshop%2Fv1%2Fimage%3Fquery%3Dproduct%252F44%252F57%252F95%252Fscarpa-lyz.gea-emerald-black-2324-133393.jpg%26width%3D266%26height%3D248%26webp%3D1&w=640&q=75"
    ],
    "url": "https://www.sportrysy.sk/scarpa-gea-emerald-black",
-   "checkedAt": "2026-12-25T19:30:38.681Z"
+   "checkedAt": "2026-12-25T19:32:26.293Z"
   },
   {
    "id": "cultizm:rogue-territory-infantry-shorts-indigo-contrast",
@@ -15048,7 +15050,7 @@
     "https://cdn.shopify.com/s/files/1/0962/3833/8388/files/RGT_4034_Infantry_Shorts_Indigo_Contrast_indigo_2762.jpg?v=1781695111&width=700"
    ],
    "url": "https://cultizm.com/products/rogue-territory-infantry-shorts-indigo-contrast",
-   "checkedAt": "2026-12-25T19:30:13.378Z"
+   "checkedAt": "2026-12-25T19:31:59.541Z"
   },
   {
    "id": "sportrysy:salomon-s-pro-supra-boa-blue-120-gw-23-24",
@@ -15077,7 +15079,7 @@
     "https://www.sportrysy.sk/_next/image?url=https%3A%2F%2Fwww.sportrysy.sk%2Fapi-eshop%2Fv1%2Fimage%3Fquery%3Dproduct%252F44%252F59%252F02%252Fsalom.spro-supra-boa-blue-120-gw-lyziarky-2324-133612.jpg%26width%3D266%26height%3D248%26webp%3D1&w=640&q=75"
    ],
    "url": "https://www.sportrysy.sk/salomon-s-pro-supra-boa-blue-120-gw-23-24",
-   "checkedAt": "2026-12-25T19:30:38.681Z"
+   "checkedAt": "2026-12-25T19:32:26.293Z"
   },
   {
    "id": "sportrysy:atomic-hawx-prime-95-boa-w-gw-black-aqua-24-25",
@@ -15108,7 +15110,7 @@
     "https://www.sportrysy.sk/_next/image?url=https%3A%2F%2Fwww.sportrysy.sk%2Fapi-eshop%2Fv1%2Fimage%3Fquery%3Dproduct%252F46%252F38%252F40%252F241010172517-atomic-hawx-prime-95-boa-w-gw-black-24-25.jpg%26width%3D266%26height%3D248%26webp%3D1&w=640&q=75"
    ],
    "url": "https://www.sportrysy.sk/atomic-hawx-prime-95-boa-w-gw-black-aqua-24-25",
-   "checkedAt": "2026-12-25T19:30:38.681Z"
+   "checkedAt": "2026-12-25T19:32:26.293Z"
   },
   {
    "id": "sportrysy:atomic-backland-xtd-carbon-120-army-lyz.2324",
@@ -15141,7 +15143,7 @@
     "https://www.sportrysy.sk/_next/image?url=https%3A%2F%2Fwww.sportrysy.sk%2Fapi-eshop%2Fv1%2Fimage%3Fquery%3Dproduct%252F44%252F48%252F69%252Fatomic-backland-xtd-carbon-120-army-lyz.2324-132795.jpg%26width%3D266%26height%3D248%26webp%3D1&w=640&q=75"
    ],
    "url": "https://www.sportrysy.sk/atomic-backland-xtd-carbon-120-army-lyz.2324",
-   "checkedAt": "2026-12-25T19:30:38.681Z"
+   "checkedAt": "2026-12-25T19:32:26.293Z"
   },
   {
    "id": "footshop:509575",
@@ -15172,7 +15174,7 @@
     "https://static.ftshp.digital/img/p/1/8/5/4/1/6/9/1854169-full_product.jpg"
    ],
    "url": "https://www.footshop.sk/sk/panske-kosele/509575-y-3-chito-graphic-running-short-sleeve-tee-black.html",
-   "checkedAt": "2026-12-25T19:30:24.626Z"
+   "checkedAt": "2026-12-25T19:32:12.068Z"
   },
   {
    "id": "sportrysy:northfinder-finnley-jacket-m-black",
@@ -15203,7 +15205,7 @@
     "https://www.sportrysy.sk/_next/image?url=https%3A%2F%2Fwww.sportrysy.sk%2Fapi-eshop%2Fv1%2Fimage%3Fquery%3Dproduct%252F47%252F09%252F86%252Fnorthfinder-finnley-jacket-m-black-20261112154056.png%26width%3D266%26height%3D248%26webp%3D1&w=640&q=75"
    ],
    "url": "https://www.sportrysy.sk/northfinder-finnley-jacket-m-black",
-   "checkedAt": "2026-12-25T19:30:38.681Z"
+   "checkedAt": "2026-12-25T19:32:26.293Z"
   },
   {
    "id": "sportrysy:scarpa-4-quattro-sl-black-azure",
@@ -15233,7 +15235,7 @@
     "https://www.sportrysy.sk/_next/image?url=https%3A%2F%2Fwww.sportrysy.sk%2Fapi-eshop%2Fv1%2Fimage%3Fquery%3Dproduct%252F46%252F70%252F08%252F251010174217-scarpa-4-quattro-sl-black-azure.jpg%26width%3D266%26height%3D248%26webp%3D1&w=640&q=75"
    ],
    "url": "https://www.sportrysy.sk/scarpa-4-quattro-sl-black-azure",
-   "checkedAt": "2026-12-25T19:30:38.681Z"
+   "checkedAt": "2026-12-25T19:32:26.293Z"
   },
   {
    "id": "sportrysy:rossignol-pure-heat-gw-metal-silver-24-25",
@@ -15264,7 +15266,7 @@
     "https://www.sportrysy.sk/_next/image?url=https%3A%2F%2Fwww.sportrysy.sk%2Fapi-eshop%2Fv1%2Fimage%3Fquery%3Dproduct%252F46%252F39%252F82%252F241007141316-rossignol-pure-heat-gw-metal-silver.jpg%26width%3D266%26height%3D248%26webp%3D1&w=640&q=75"
    ],
    "url": "https://www.sportrysy.sk/rossignol-pure-heat-gw-metal-silver-24-25",
-   "checkedAt": "2026-12-25T19:30:38.681Z"
+   "checkedAt": "2026-12-25T19:32:26.293Z"
   },
   {
    "id": "skatedeluxe:carpet-company-jester-hoodie-brown_p183253",
@@ -15295,7 +15297,7 @@
     "https://cdn.skatedeluxe.com/thumb/atEXPcQD_6-xA0mMYhG02BQw_wQ=/fit-in/300x350/filters:fill(white):brightness(-4)/product/183253-2-CarpetCompany-Jester.jpg"
    ],
    "url": "https://www.skatedeluxe.com/en/p/carpet-company-jester-hoodie-brown_p183253",
-   "checkedAt": "2026-12-25T19:30:23.943Z",
+   "checkedAt": "2026-12-25T19:32:10.988Z",
    "stockUnknown": true
   },
   {
@@ -15327,7 +15329,7 @@
     "https://www.sportrysy.sk/_next/image?url=https%3A%2F%2Fwww.sportrysy.sk%2Fapi-eshop%2Fv1%2Fimage%3Fquery%3Dproduct%252F47%252F09%252F39%252Frossignol-outerlimits-insulated-ski-jacket-w-pale-lilac-20261111140534.jpg%26width%3D266%26height%3D248%26webp%3D1&w=640&q=75"
    ],
    "url": "https://www.sportrysy.sk/rossignol-outerlimits-insulated-ski-jacket-w-pale-lilac",
-   "checkedAt": "2026-12-25T19:30:38.681Z"
+   "checkedAt": "2026-12-25T19:32:26.293Z"
   }
  ],
  "links": [

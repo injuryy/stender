@@ -1,4 +1,52 @@
 {
+ "uskees:3052-coach-jacket-pastel-yellow-check": [
+  "polyester"
+ ],
+ "uskees:3006-khaki-twill-blazer": [
+  "bavlna"
+ ],
+ "uskees:7023-ski-club-t-shirt-white": [
+  "bavlna"
+ ],
+ "uskees:3006-unions-drill-blazer-buckthorn": [
+  "bavlna"
+ ],
+ "uskees:3006-unions-drill-blazer-oatmeal": [
+  "bavlna"
+ ],
+ "uskees:3052-coach-jacket-navy": [
+  "polyester"
+ ],
+ "uskees:7023-north-league-t-shirt-cyan": [
+  "bavlna"
+ ],
+ "uskees:7023-north-league-t-shirt-racing-green": [
+  "bavlna"
+ ],
+ "uskees:7023-pennant-t-shirt-cyan": [
+  "bavlna"
+ ],
+ "uskees:7023-slugger-t-shirt-burgundy": [
+  "bavlna"
+ ],
+ "uskees:7023-slugger-t-shirt-white": [
+  "bavlna"
+ ],
+ "uskees:7022-champ-shorts-grey-marl": [
+  "bavlna"
+ ],
+ "uskees:6011-timber-leah-shirt-blue-pebble-plaid": [
+  "bavlna"
+ ],
+ "uskees:6011-timber-leah-shirt-sand-pebble-plaid": [
+  "bavlna"
+ ],
+ "uskees:3052-coach-jacket-clay": [
+  "polyester"
+ ],
+ "uskees:7012-champ-joggers-grey-marl": [
+  "bavlna"
+ ],
  "careofcarl:tiger-of-sweden-des-jeans-ecru-2": [
   "bavlna"
  ],
@@ -208,10 +256,6 @@
  "careofcarl:boss-black-kieran-leather-suede-sneaker-dark-blue": [],
  "careofcarl:boss-black-kieran-leather-suede-sneaker-open-white": [],
  "careofcarl:gant-g-badge-wool-melton-cap-autumn-yellow": [
-  "vlna",
-  "polyester"
- ],
- "careofcarl:gant-g-badge-wool-melton-cap-dark-emerald": [
   "vlna",
   "polyester"
  ],
@@ -775,52 +819,8 @@
  "sportrysy:rossignol-outerlimits-insulated-ski-jacket-w-pale-lilac": [
   "nylon"
  ],
- "uskees:3052-coach-jacket-pastel-yellow-check": [
+ "careofcarl:gant-g-badge-wool-melton-cap-charred-wood-brown": [
+  "vlna",
   "polyester"
- ],
- "uskees:3006-khaki-twill-blazer": [
-  "bavlna"
- ],
- "uskees:7023-ski-club-t-shirt-white": [
-  "bavlna"
- ],
- "uskees:3006-unions-drill-blazer-buckthorn": [
-  "bavlna"
- ],
- "uskees:3006-unions-drill-blazer-oatmeal": [
-  "bavlna"
- ],
- "uskees:3052-coach-jacket-navy": [
-  "polyester"
- ],
- "uskees:7023-north-league-t-shirt-cyan": [
-  "bavlna"
- ],
- "uskees:7023-north-league-t-shirt-racing-green": [
-  "bavlna"
- ],
- "uskees:7023-pennant-t-shirt-cyan": [
-  "bavlna"
- ],
- "uskees:7023-slugger-t-shirt-burgundy": [
-  "bavlna"
- ],
- "uskees:7023-slugger-t-shirt-white": [
-  "bavlna"
- ],
- "uskees:7022-champ-shorts-grey-marl": [
-  "bavlna"
- ],
- "uskees:6011-timber-leah-shirt-blue-pebble-plaid": [
-  "bavlna"
- ],
- "uskees:6011-timber-leah-shirt-sand-pebble-plaid": [
-  "bavlna"
- ],
- "uskees:3052-coach-jacket-clay": [
-  "polyester"
- ],
- "uskees:7012-champ-joggers-grey-marl": [
-  "bavlna"
  ]
 }

@@ -1,5 +1,6 @@
 // Z údajov obchodu vyrobí produkt podľa KONTRAKT.md alebo povie, prečo ho vynechal.
 import { categoryFor, colorsFor, genderFor, isKids, isNotClothes, isRare, plain, skiFor, stylesFor, winterFor } from './triedenie.mjs';
+import { composition, materialsFromTitle } from './material.mjs';
 
 const BRANDS = { pompeii: 'Pompeii', 'pompeii brand': 'Pompeii', 'cp company': 'C.P. Company', stussy: 'Stüssy', adidas: 'adidas', 'adidas originals': 'adidas Originals', 'thinking mu': 'Thinking MU', arte: 'Arte Antwerp', 'stone island': 'Stone Island', 'by parra': 'Parra', 'columbia sportswear': 'Columbia', 'levis': "Levi's", 'boss black': 'BOSS', 'nn07': 'NN07', 'kway': 'K-Way', 'patagonia fishing': 'Patagonia', '-1 nordic denim': 'Nordic Denim', 'adidas terrex': 'adidas Terrex' };
 export function cleanBrand(v) {
@@ -12,6 +13,7 @@ const decode = s => String(s ?? '').replace(/&amp;/g, '&').replace(/&quot;|&#34;
 export function cleanTitle(title, brand) {
   let t = decode(title).replace(/\s+/g, ' ').trim();
   if (plain(t).startsWith(plain(brand) + ' ') && t.length > brand.length + 4) t = t.slice(brand.length).replace(/^[\s\-–:|]+/, '');
+  if (brand === 'BOSS') t = t.replace(/^(?:BOSS )?BLACK /, ''); // „BOSS Black“ je rad značky, nie farba
   if (t.length > 6 && t === t.toUpperCase()) t = t.toLowerCase().replace(/(^|[\s/(-])(\p{L})/gu, (_, a, b) => a + b.toUpperCase());
   return t;
 }
@@ -70,6 +72,8 @@ export function buildProduct(raw, shop, checkedAt) {
   const ski = raw.skiHint === true || skiFor(category, title, raw.type);
   const genderTags = tags.filter(t => t.length < 40 && !/size|collection|season|sale/i.test(t));
   const colorSrc = tags.filter(t => /^colou?r[:\-_]/i.test(t)).map(t => t.replace(/^colou?r[:\-_]/i, '')).join(' ');
+  const slug = decodeURIComponent(raw.url.split(/[?#]/)[0].split('/').filter(Boolean).pop() ?? '').replace(/[-_.]+/g, ' ');
+  const colors = [`${title} ${same[0].color ?? ''}`, colorSrc, slug].map(colorsFor).find(c => c.length) ?? [];
   return { product: {
     id: `${shop.id}:${raw.key}`, shop: shop.id, brand, title,
     styles: stylesFor(brand, shop.styles), category,
@@ -77,7 +81,7 @@ export function buildProduct(raw, shop, checkedAt) {
     winter: ski || winterFor(category, title, raw.type, raw.body), ski,
     price: round2(price), oldPrice: oldPrice && round2(oldPrice), currency: shop.currency ?? 'EUR', discount,
     sizes,
-    colors: (c => c.length ? c : colorsFor(colorSrc))(colorsFor(`${title} ${same[0].color ?? ''}`)),
+    colors, materials: [...new Set([...materialsFromTitle(title, slug), ...composition(raw.body) ?? []])],
     images: [...new Set(raw.images)].slice(0, 4), url: raw.url, checkedAt,
     ...(raw.stockUnknown ? { stockUnknown: true } : {}),
     ...(oldPrice && shop.oldPriceType ? { oldPriceType: shop.oldPriceType } : {}),

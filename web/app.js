@@ -1,5 +1,5 @@
 import {
-  STYLES, CATS, GENDERS, SORTS, MULTI, FLAGS, WINTER, normalize, parseFilters, filtersToUrl, matches, sortBy, countValues,
+  STYLES, CATS, COLORS, GENDERS, SORTS, MULTI, FLAGS, WINTER, normalize, parseFilters, filtersToUrl, matches, sortBy, countValues,
   pickVaried, isWear, fold, bySize, money, pieces, plural, when, isStale, safeUrl,
 } from './data.js';
 
@@ -254,9 +254,10 @@ function winterView() {
 }
 
 // ---- výpis ----
-const label = (k, v) => ({ styl: STYLES[v]?.name, pre: GENDERS[v], kat: CATS[v], obchod: DB.shops.get(v)?.name }[k] || v);
+const cap = (s) => s.charAt(0).toUpperCase() + s.slice(1);
+const label = (k, v) => ({ styl: STYLES[v]?.name, pre: GENDERS[v], kat: CATS[v], obchod: DB.shops.get(v)?.name, farba: cap(v), material: cap(v) }[k] || v);
 const current = () => parseFilters(new URLSearchParams(location.search));
-const openGroups = new Set(['styl', 'pre', 'kat', 'velkost', 'max']);
+const openGroups = new Set(['pre', 'velkost', 'farba', 'material', 'kat', 'max']);
 const facetQuery = { znacka: '', obchod: '' };
 let sheetOpen = false, sheetPushed = false;
 
@@ -360,6 +361,12 @@ function fillPanel(panel, f, n, active) {
     const counts = countValues(without(k), k);
     return h('div', { class: 'checks ' + cls }, vals.map((v) => check(`${k}=${v}`, label(k, v), counts.get(v) || 0, f[k].includes(v), () => flip(f, k, v))));
   };
+  // Viac hodnôt naraz ako tlačidlá (farba, materiál).
+  const choices = (k, vals) => {
+    const counts = countValues(without(k), k);
+    return h('div', { class: 'pills' }, vals.map((v) => { const c = counts.get(v) || 0, on = f[k].includes(v); return h('button', { type: 'button', class: 'pill', 'aria-pressed': String(on), 'data-key': `${k}=${v}`, disabled: !c && !on, onclick: () => flip(f, k, v) },
+      k === 'farba' && h('i', { class: 'dot dot-' + (COLORS[v] || 'viac'), 'aria-hidden': 'true' }), label(k, v), h('small', {}, c)); }));
+  };
   const pills = (k, vals, test) => h('div', { class: 'pills' }, vals.map(([v, t]) =>
     h('button', { type: 'button', class: 'pill', 'aria-pressed': String(f[k] === v), 'data-key': `${k}=${v}`, disabled: !test(v) && f[k] !== v, onclick: () => setFilters({ [k]: f[k] === v ? null : v }) }, t)));
   const flag = (k, text) => { const c = without(k).filter(FLAGS[k][1]).length; return check(k, text, c, f[k], () => setFilters({ [k]: !f[k] }), 'winter'); };
@@ -380,15 +387,18 @@ function fillPanel(panel, f, n, active) {
     h('div', { class: 'f-head only-phone' }, h('h2', {}, 'Filtre'), h('button', { type: 'button', class: 'iconbtn', 'data-key': 'close', 'aria-label': 'Zavrieť filtre', onclick: closeSheet }, icon('x'))),
     h('div', { class: 'f-body' },
       h('div', { class: 'winters' }, flag('zima', 'Iba zimné'), flag('lyze', 'Iba na lyže')),
-      group('styl', 'Štýl', f.styl.length, checks('styl', Object.keys(STYLES))),
       group('pre', 'Pre koho', f.pre.length, checks('pre', Object.keys(GENDERS).filter((g) => present('pre').has(g))), h('p', { class: 'hint' }, 'Unisex kusy sú v Mužoch aj v Ženách.')),
-      group('kat', 'Kategória', f.kat.length, checks('kat', Object.keys(CATS).filter((c) => present('kat').has(c)))),
       group('velkost', 'Veľkosť skladom', f.velkost.length, h('div', { class: 'pills scroll' }, sizes.map((s) =>
         h('button', { type: 'button', class: 'pill', 'aria-pressed': String(f.velkost.includes(s)), 'data-key': 'velkost=' + s, onclick: () => flip(f, 'velkost', s) }, s))),
         DB.products.some((p) => !p.sizes.length) && h('p', { class: 'hint' }, 'Kusy, pri ktorých veľkosti nepoznáme, sa pri výbere veľkosti skryjú.')),
+      group('farba', 'Farba', f.farba.length, choices('farba', [...present('farba')].sort((a, b) => Object.keys(COLORS).indexOf(a) - Object.keys(COLORS).indexOf(b)))),
+      group('material', 'Materiál', f.material.length, choices('material', [...present('material')].sort((a, b) => a.localeCompare(b, 'sk'))),
+        h('p', { class: 'hint' }, 'Pri niektorých kusoch obchod materiál neuvádza, tie sa pri výbere skryjú.')),
+      group('kat', 'Kategória', f.kat.length, checks('kat', Object.keys(CATS).filter((c) => present('kat').has(c)))),
       group('max', 'Najvyššia cena', f.max && 1, pills('max', [30, 50, 100, 200].map((v) => [v, `do ${v} €`]), (v) => priced.some((p) => p.eur !== null && p.eur <= v)),
         h('label', { class: 'own' }, 'Vlastná', h('input', { type: 'number', min: 1, max: 100000, inputmode: 'numeric', value: f.max || '', 'data-key': 'own', onchange: (e) => setFilters({ max: Number(e.target.value) > 0 ? Math.ceil(Number(e.target.value)) : null }) }), '€')),
       group('zlava', 'Zľava', f.zlava && 1, pills('zlava', [20, 30, 50, 70].map((v) => [v, `aspoň ${v} %`]), (v) => disc.some((p) => p.discount >= v))),
+      group('styl', 'Štýl', f.styl.length, checks('styl', Object.keys(STYLES))),
       group('znacka', 'Značka', f.znacka.length, searchable('znacka', brands, 'Nájsť značku')),
       group('obchod', 'Obchod', f.obchod.length, searchable('obchod', [...present('obchod')].sort((a, b) => f.obchod.includes(b) - f.obchod.includes(a) || label('obchod', a).localeCompare(label('obchod', b), 'sk')), 'Nájsť obchod'))),
     h('div', { class: 'f-foot' }, active > 0 && h('button', { type: 'button', class: 'btn btn-line', onclick: () => { const inSheet = sheetOpen; setFilters(cleared(f), { refocus: !inSheet }); if (inSheet) $('[data-key=close]').focus(); } }, 'Zrušiť filtre'),
@@ -476,6 +486,7 @@ function itemView(params) {
             h('dt', {}, 'Cena overená'), h('dd', { class: stale ? 'warn' : null }, when(p.checkedAt), stale ? '. Overené pred viac ako 48 hodinami, cena sa mohla zmeniť.' : '', shop?.failed && ' Pri poslednej kontrole obchod neodpovedal.'),
             h('dt', {}, 'Doručenie'), h('dd', {}, shop?.shipsToSk === false && h('span', { class: 'warn' }, 'Podľa našich údajov obchod neposiela na Slovensko. '), shipping, 'K cene sa môže pripočítať doprava.'),
             p.colors.length > 0 && [h('dt', {}, 'Farba'), h('dd', {}, p.colors.join(', '))],
+            p.materials.length > 0 && [h('dt', {}, 'Materiál'), h('dd', {}, p.materials.join(', '))],
             h('dt', {}, 'Zaradenie'), h('dd', {}, [CATS[p.category], ...p.styles.map((s) => STYLES[s].name), p.gender && (GENDERS[p.gender] || 'Unisex'), p.ski ? 'Na lyže' : p.winter && 'Zima'].filter(Boolean).join(', ')))))),
     similar.length > 0 && h('section', { class: 'wrap' }, head('Podobné kusy', null, more(`/ponuky?kat=${p.category}`, CATS[p.category])), grid(similar)),
   ];

@@ -193,6 +193,12 @@ section.wrap, .cold { margin-top: 80px; }
 .hint { font-size: 14px; color: var(--muted); }
 .pills { display: flex; flex-wrap: wrap; gap: 6px; align-content: flex-start; }
 .pill { min-width: 44px; min-height: 40px; padding: 4px 10px; border: 1px solid var(--line); background: #fff; border-radius: 6px; font-size: 15px; }
+.pill small { margin-left: 6px; font-size: 13px; color: var(--muted); }
+.pill[aria-pressed=true] small { color: #fff; }
+.dot { display: inline-block; width: 16px; height: 16px; border-radius: 50%; border: 1px solid #8b919c; margin-right: 7px; vertical-align: -2px; }
+.dot-cierna { background: #14171c; } .dot-biela { background: #fff; } .dot-siva { background: #9aa0aa; } .dot-bezova { background: #dcc7a1; } .dot-hneda { background: #7a4a2b; }
+.dot-modra { background: #2457c5; } .dot-zelena { background: #3f7d3a; } .dot-zlta { background: #f5cf2e; } .dot-oranzova { background: #ee7a1f; } .dot-cervena { background: #cc2222; }
+.dot-ruzova { background: #f29bc0; } .dot-fialova { background: #7c4bb3; } .dot-viac { background: conic-gradient(#cc2222, #f5cf2e, #3f7d3a, #2457c5, #7c4bb3, #cc2222); }
 .pill:hover:enabled { border-color: var(--ink); }
 .pill[aria-pressed=true] { background: var(--ink); color: #fff; border-color: var(--ink); }
 .pill:disabled { color: #686f7c; background: var(--tile); border-color: var(--tile); }

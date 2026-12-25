@@ -17,6 +17,11 @@ const CAT_WORDS = {
   lyziarky: 'lyziarky lyziarska obuv', 'lyziarske-nohavice': 'lyziarske nohavice oteplovacky', prilby: 'prilba prilby helma',
   okuliare: 'lyziarske okuliare', rukavice: 'rukavice', ciapky: 'ciapka ciapky', termo: 'termo termopradlo', ine: '',
 };
+// Poradie vo filtri. Hodnota je trieda farebnej bodky v style.css.
+export const COLORS = {
+  'čierna': 'cierna', biela: 'biela', 'sivá': 'siva', 'béžová': 'bezova', 'hnedá': 'hneda', 'modrá': 'modra', 'zelená': 'zelena',
+  'žltá': 'zlta', 'oranžová': 'oranzova', 'červená': 'cervena', 'ružová': 'ruzova', 'fialová': 'fialova', 'viacfarebná': 'viac',
+};
 export const GENDERS = { muzi: 'Muži', zeny: 'Ženy', neuvedene: 'Neuvedené' };
 export const SORTS = { zlava: 'Najväčšia zľava', cena: 'Najnižšia cena', drahsie: 'Najvyššia cena', overene: 'Naposledy overené' };
 export const STALE_MS = 48 * 3600e3;
@@ -68,6 +73,7 @@ export function normalize(raw) {
     const brand = brandNames.get(brandKey);
     const category = Object.hasOwn(CATS, p.category) ? p.category : 'ine';
     const shop = text(p.shop), ski = p.ski === true;
+    const colors = uniq(list(p.colors).map((c) => text(c, 40)).filter(Boolean)), materials = uniq(list(p.materials).map((c) => text(c, 40)).filter(Boolean));
     products.push({
       id, shop, shopName: shops.get(shop)?.name || shop || 'obchod', brand, title, url, price, old, currency, eur,
       rrp: old !== null && p.oldPriceType === 'odporucana', // odporúčaná cena, nie predošlá cena obchodu
@@ -77,9 +83,9 @@ export function normalize(raw) {
       gender: ['muzi', 'zeny', 'unisex'].includes(p.gender) ? p.gender : null, winter: p.winter === true || ski, ski,
       stockUnknown: p.stockUnknown === true,
       sizes: uniq((p.stockUnknown === true ? [] : list(p.sizes)).map((s) => text(s, 24).replace(/^EU (?=\d)/, '')).filter(Boolean)).sort(bySize),
-      colors: uniq(list(p.colors).map((c) => text(c, 40)).filter(Boolean)),
+      colors, materials,
       images: uniq(list(p.images).map(safeUrl).filter(Boolean)).slice(0, 12), checkedAt: time(p.checkedAt),
-      hay: fold(`${brand} ${title} ${CAT_WORDS[category]}`), tight: fold(brand + title).replace(/ /g, ''),
+      hay: fold(`${brand} ${title} ${CAT_WORDS[category]} ${colors.join(' ')} ${materials.join(' ')}`), tight: fold(brand + title).replace(/ /g, ''),
     });
   }
   const links = list(raw.links).map((l) => l && {
@@ -101,7 +107,7 @@ export function bySize(a, b) {
 }
 
 // ---- filtre a URL ----
-export const MULTI = { styl: 'Štýl', pre: 'Pre koho', kat: 'Kategória', velkost: 'Veľkosť', znacka: 'Značka', obchod: 'Obchod' };
+export const MULTI = { styl: 'Štýl', pre: 'Pre koho', kat: 'Kategória', velkost: 'Veľkosť', farba: 'Farba', material: 'Materiál', znacka: 'Značka', obchod: 'Obchod' };
 export const FLAGS = { zima: ['Zimné', (p) => p.winter], lyze: ['Na lyže', (p) => p.ski] };
 export function parseFilters(params = new URLSearchParams()) {
   const f = { q: (params.get('q') || '').trim().slice(0, 80) };
@@ -130,6 +136,8 @@ export const VALUES = {
   pre: (p) => (p.gender === 'unisex' ? ['muzi', 'zeny'] : [p.gender || 'neuvedene']),
   kat: (p) => [p.category],
   velkost: (p) => p.sizes,
+  farba: (p) => p.colors,
+  material: (p) => p.materials,
   znacka: (p) => [p.brand],
   obchod: (p) => [p.shop],
 };

@@ -8,7 +8,7 @@
   "products": [{
     "id": "shop:handle", "shop": "slug", "brand": "Stone Island", "title": "…",
     "styles": ["casual"], "category": "bundy", "gender": "muzi | zeny | unisex | null",
-    "winter": true, "price": 89.9, "oldPrice": 179.9, "currency": "EUR",
+    "materials": ["bavlna"], "winter": true, "price": 89.9, "oldPrice": 179.9, "currency": "EUR",
     "discount": 50, "sizes": ["M","L"], "colors": ["čierna"],
     "images": ["https://…"], "url": "https://…", "checkedAt": "ISO"
   }],

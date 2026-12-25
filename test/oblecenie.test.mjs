@@ -6,6 +6,8 @@ import { PARSERS, euro } from '../scripts/lib/html.mjs';
 import { agentsAllow, checkShopifyPage, parseJsonLd, parseShopify } from '../scripts/lib/zdroje.mjs';
 import { buildProduct, cleanSize, dedupe, priceProblem } from '../scripts/lib/produkt.mjs';
 import { categoryFor, genderFor, isKids, skiFor, stylesFor, winterFor } from '../scripts/lib/triedenie.mjs';
+import { addMaterials, composition, materialsFromTitle } from '../scripts/lib/material.mjs';
+import { colorsFor } from '../scripts/lib/triedenie.mjs';
 import { pick } from '../scripts/lib/vyber.mjs';
 import { update } from '../scripts/aktualizuj.mjs';
 import { SHOPS } from '../scripts/obchody.mjs';
@@ -142,4 +144,31 @@ test('sportokay: neznámy sklad a odporúčaná cena sú priznané', () => {
 
 test('detské veľkosti v centimetroch sa vynechajú', () => {
   assert.equal(buildProduct(raw({ variants: ['116', '128'].map(size => ({ price: 20, old: 40, available: true, size })) }), shop, T).skip, 'detské');
+});
+
+test('materiál: zloženie musí dať presne 100 %, zľavy sa nerátajú', () => {
+  assert.deepEqual(composition('Zloženie: 88% bavlna, 12% polyester'), ['bavlna']);
+  assert.deepEqual(composition('76% lyocel (TENCEL™), 19% vlna, 5% elastan'), ['viskóza']);
+  assert.deepEqual(composition('52% linen, 47% cotton, 1% elastane'), ['ľan', 'bavlna']);
+  assert.deepEqual(composition('70% cotton (Organic cotton), 30% polyester'), ['bavlna', 'polyester']);
+  assert.deepEqual(composition('Materiál: 100% Recyklovaný polyester'), ['polyester']);
+  assert.equal(composition('60% Linen Pants Navy 220€ 60% Dondup'), null);
+  assert.equal(composition('Save 50% XMAS'), null);
+});
+test('materiál a farba z názvu', () => {
+  assert.deepEqual(materialsFromTitle('Chillow Jeans'), ['rifľovina']);
+  assert.deepEqual(materialsFromTitle('Ventest Polar Fleece Vest'), ['fleece']);
+  assert.deepEqual(materialsFromTitle('Faux Leather Jacket'), []);
+  assert.deepEqual(colorsFor('Jeans Black Stone Washed'), ['čierna']);
+  assert.deepEqual(colorsFor('Bunda Gordie - taupe'), ['hnedá']);
+});
+test('stránka výrobku sa kvôli materiálu číta iba raz', async () => {
+  let n = 0;
+  const opts = { shops: [{ id: 'x', type: 'html' }], makeClient: () => ({ text: async () => { n++; return { body: '<p>100% Cotton</p>' }; } }) };
+  const mk = () => [{ id: 'x:1', shop: 'x', url: 'https://x.sk/1', category: 'tricka', materials: [] }];
+  const first = mk(), cache = await addMaterials(first, opts);
+  assert.deepEqual(first[0].materials, ['bavlna']);
+  const second = mk(); await addMaterials(second, { ...opts, cache });
+  assert.deepEqual(second[0].materials, ['bavlna']);
+  assert.equal(n, 1);
 });

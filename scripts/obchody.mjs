@@ -3,6 +3,7 @@
 // type 'html':    parser z lib/html.mjs + lists (adresa alebo {url, gender, category, ski, brand}); category platí pre celý výpis.
 // type 'jsonld':  lists + linkRe (1. skupina = odkaz na výrobok), údaje zo schema.org na stránke výrobku.
 // styles = štýl pre značky, ktoré triedenie nepozná. trust = prečo obchodu veríme.
+// noDetail = stránky výrobkov sa nedajú čítať, materiál berieme iba z názvu.
 // ibaDoma = obchod obmedzuje zverejnenie svojho obsahu: na verejnej stránke je iba odkaz.
 // oldPriceType 'odporucana' = obchod uvádza odporúčanú cenu (OPC), nie svoju predošlú cenu.
 const uk = 'Posiela z Británie.';
@@ -23,7 +24,7 @@ export const SHOPS = [
   { id: 'careofcarl', name: 'Care of Carl', type: 'html', parser: 'careofcarl', url: `${COC}/sale`, styles: ['casual'], gender: 'muzi',
     lists: ['fred-perry', 'lacoste', 'belstaff'].map(b => `${COC}/${b}/sale`).concat(['sale-clothing', 'sale-50-off', 'sale-60-off', 'sale-70-off', 'sale-accessories', 'sale-shoes'].map(s => `${COC}/sale/${s}`)),
     shippingNote: 'Doručuje do celej EÚ, poštovné ukáže košík.', trust: 'Care of Carl AB, Borås, Švédsko, č. 556800-5739, vrátenie 14 dní.' },
-  { id: 'footshop', name: 'Footshop', type: 'html', parser: 'footshop', url: `${FS}/872-zlavy`, styles: ['underground'],
+  { id: 'footshop', name: 'Footshop', type: 'html', parser: 'footshop', noDetail: true, url: `${FS}/872-zlavy`, styles: ['underground'],
     lists: [`${FS}/872-zlavy/znacka-carhartt_wip`, ...['619-panske-oblecenie', '495-bundy', '1392-mikiny', '1396-tricka', '33-dzinsy-a-nohavice', '1118-svetre', '1112-kosele', '1107-kabaty', '1990-vesty', '61-doplnky', '620-damske-oblecenie'].map(c => `${FS}/${c}/${all}`)],
     shippingNote: 'Zásielkovňa 3,99 €, od 200 € zadarmo.', trust: 'Footshop a.s., Praha, IČO 14027348, slovenský obchod, predajňa v Bratislave.' },
   { id: 'skatedeluxe', name: 'skatedeluxe', type: 'html', parser: 'skatedeluxe', url: SD, styles: ['underground'],

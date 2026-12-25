@@ -7,6 +7,7 @@ import { READERS } from './lib/zdroje.mjs';
 import { pick, score } from './lib/vyber.mjs';
 import { SHOPS } from './obchody.mjs';
 import { LINKS } from './odkazy.mjs';
+import { addMaterials } from './lib/material.mjs';
 
 const OUT = resolve(dirname(fileURLToPath(import.meta.url)), '../data/ponuky.json');
 
@@ -86,6 +87,9 @@ if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
       shops: web ? SHOPS.filter(s => !s.ibaDoma) : SHOPS,
       links: web ? [...LINKS, ...SHOPS.filter(s => s.ibaDoma).map(s => ({ brand: s.name, style: s.styles[0], label: s.id === 'sportokay' ? 'Lyžiarky a lyžovanie' : 'Výpredaj', url: s.url, note: 'bez cien: iba odkaz na obchod' }))] : LINKS,
     });
+    const matFile = resolve(dirname(OUT), 'materialy.json');
+    const cache = await readFile(matFile, 'utf8').then(JSON.parse).catch(() => ({})); // zlá cache sa iba načíta nanovo
+    await save(matFile, await addMaterials(data.products, { shops: SHOPS, cache, log: m => console.log(m) }));
     await save(OUT, data);
     const c = f => data.products.filter(f).length;
     console.log(`Hotovo za ${Math.round((Date.now() - t) / 1000)} s: ${data.products.length} kusov | casual ${c(p => p.styles.includes('casual'))}, mestský ${c(p => p.styles.includes('mestsky'))}, underground ${c(p => p.styles.includes('underground'))} | zima ${c(p => p.winter)}, lyže ${c(p => p.ski)}`);

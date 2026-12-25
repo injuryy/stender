@@ -92,18 +92,18 @@ export function winterFor(category, title, type = '', body = '') {
 }
 
 const COLORS = [
-  ['čierna', /\b(?:black|schwarz|negr[oa]|ciern\w*|cern[ay]\w*|noir|anthracite|jet)\b/],
-  ['biela', /\b(?:white|weiss|blanc[oa]|biel[ay]|bil[ay]|off-white|ecru|egret|crudo)\b/],
-  ['sivá', /\b(?:gr[ea]y|grau|gris|siv[ay]|sed[ay]|charcoal|silver|heather(?:ed)?|ash)\b/],
-  ['modrá', /\b(?:blue|navy|blau|azul|marino|modr[ay]|indigo|cobalt)\b/],
-  ['zelená', /\b(?:green|olive|khaki|grun|verde|zelen[ay]|oliva|sage|forest|moss)\b/],
-  ['hnedá', /\b(?:brown|braun|marron|hned[ay]|tobacco|chocolate|hamilton|camel|rust|auburn)\b/],
-  ['béžová', /\b(?:beige|sand|cream|bezov[ay]|tan|stone(?! island)|oat|bone|wheat|natural)\b/],
-  ['červená', /\b(?:red|rot|roj[oa]|cerven[ay]|burgundy|bordeaux|maroon|wine)\b/],
-  ['oranžová', /\b(?:orange|naranja|oranzov[ay])\b/],
-  ['žltá', /\b(?:yellow|gelb|amarill[oa]|zlt[ay]|zlut[ay]|mustard)\b/],
-  ['ružová', /\b(?:pink|rosa|ruzov[ay]|rose)\b/],
-  ['fialová', /\b(?:purple|violet|lila|fialov[ay]|lavender|morado)\b/],
-  ['viacfarebná', /\b(?:multi\w*|viacfareb\w*)\b/],
+  ['čierna', /\b(?:black|schwarz|negr[oa]|ciern\w*|cern[ay]\w*|noir|jet|carbon)\b/],
+  ['biela', /\b(?:white|weiss|blanc[oa]|biel[ay]|bil[ay]|off-?white|ecru|egret|crudo|ivory|snowstorm)\b/],
+  ['sivá', /\b(?:gr[ea]y(?:melange)?|grau|gris|siv[ay]|sed[ay]|charcoal|anthracite|silver|heather(?:ed)?|ash|graphite)\b/],
+  ['modrá', /\b(?:blue|navy|blau|azul|marino?e?|modr[ay]|indigo|cobalt|cyan|azure|aqua|petrol|royal|teal|blueberry|curacao|hydro|sky|total eclipse|sea spray|moonbeam)\b/],
+  ['zelená', /\b(?:green|olive|khaki|grun|verde|zelen[ay]|oliva|sage|forest|moss\w*|lime|mint|coriander|mallard|dark army|cypress)\b/],
+  ['hnedá', /\b(?:brown|braun|marron|hned[ay]|tobacco|chocolate|hamilton|camel|rust|auburn|terra ?cotta|clay|caramel|caribou|taupe|raisin|brindle|malaga)\b/],
+  ['béžová', /\b(?:beige|greige|sandy?|cream|bezov[ay]|tan|stone(?! (?:island|wash))|oat(?:meal)?|bone|wheat|natural|fossil)\b/],
+  ['červená', /\b(?:red|rot|roj[oa]|cerven[ay]|burgundy|bordeaux|maroon|wine|claret)\b/],
+  ['oranžová', /\b(?:orange|naranja|oranzov[ay]|coral|peach|apricot)\b/],
+  ['žltá', /\b(?:yellow|gelb|amarill[oa]|zlt[ay]|zlut[ay]|mustard|golden|buckthorn)\b/],
+  ['ružová', /\b(?:pink|rosa|ruzov[ay]|rose|magnolia)\b/],
+  ['fialová', /\b(?:purple|violet|lila|lilac|fialov[ay]|lavender|morado|berry|plum)\b/],
+  ['viacfarebná', /\b(?:multi\w*|viacfareb\w*|camo\w*|mosaic|color dots)\b/],
 ];
 export const colorsFor = text => { const s = plain(text); return COLORS.filter(([, re]) => re.test(s)).map(([n]) => n).slice(0, 3); };

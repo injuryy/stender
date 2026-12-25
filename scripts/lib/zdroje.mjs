@@ -43,7 +43,7 @@ export async function readShopify(shop, http, log) {
     const col = typeof c === 'string' ? { handle: c } : c;
     try {
       for (let page = 1; page <= (col.pages ?? 1); page++) {
-        const { data } = await http.json(`${shop.base}/collections/${col.handle}/products.json?limit=250${page > 1 ? `&page=${page}` : ''}`);
+        const { data } = await http.json(`${shop.base}/collections/${col.handle}/products.json?country=SK&limit=250${page > 1 ? `&page=${page}` : ''}`);
         const items = parseShopify(data, shop.base, col);
         for (const p of items) if (!out.has(p.key)) out.set(p.key, p);
         if (items.length) ok++;
@@ -54,7 +54,7 @@ export async function readShopify(shop, http, log) {
   if (!ok) throw lastErr ?? new Error('Všetky kolekcie sú prázdne');
   const sample = [...out.values()].find(p => p.variants.some(v => v.available && Number(v.price) > 0));
   if (sample) {
-    const { body } = await http.text(sample.url);
+    const { body } = await http.text(sample.url + (sample.url.includes('?') ? '&' : '?') + 'country=SK'); // ceny pre Slovensko, aj keď čítame z inej krajiny
     checkShopifyPage(body, shop.currency ?? 'EUR', sample.variants.find(v => v.available && Number(v.price) > 0).price);
   }
   return [...out.values()];

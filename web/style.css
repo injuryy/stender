@@ -193,6 +193,7 @@ section.wrap, .cold { margin-top: 80px; }
 .hint { font-size: 14px; color: var(--muted); }
 .pills { display: flex; flex-wrap: wrap; gap: 6px; align-content: flex-start; }
 .pill { min-width: 44px; min-height: 40px; padding: 4px 10px; border: 1px solid var(--line); background: #fff; border-radius: 6px; font-size: 15px; }
+.topbrands { margin-bottom: 12px; }
 .pill small { margin-left: 6px; font-size: 13px; color: var(--muted); }
 .pill[aria-pressed=true] small { color: #fff; }
 .dot { display: inline-block; width: 16px; height: 16px; border-radius: 50%; border: 1px solid #8b919c; margin-right: 7px; vertical-align: -2px; }

@@ -62,7 +62,7 @@ export async function update({ shops = SHOPS, links = LINKS, prev = null, limits
     fresh = fresh.map(p => p.currency === 'EUR' ? p : { ...p, priceEur: Math.round(p.price * rate[p.currency] * 100) / 100 });
   }
   const keptIds = new Set(kept.map(p => p.id));
-  const max = Math.max(0, (limits.max ?? 520) - kept.length);
+  const max = Math.max(0, (limits.max ?? 700) - kept.length);
   const chosen = pick(dedupe(fresh.filter(p => !keptIds.has(p.id))), { ...limits, max });
   const products = [...chosen, ...kept].sort((a, b) => score(b) - score(a));
   if (!products.length) throw new Error('Žiadny obchod nedal údaje, súbor nemením.');

@@ -2,7 +2,7 @@
 import { categoryFor, colorsFor, genderFor, isKids, isNotClothes, isRare, plain, skiFor, stylesFor, winterFor } from './triedenie.mjs';
 import { composition, materialsFromTitle } from './material.mjs';
 
-const BRANDS = { pompeii: 'Pompeii', 'pompeii brand': 'Pompeii', 'cp company': 'C.P. Company', stussy: 'Stüssy', adidas: 'adidas', 'adidas originals': 'adidas Originals', 'thinking mu': 'Thinking MU', arte: 'Arte Antwerp', 'stone island': 'Stone Island', 'by parra': 'Parra', 'columbia sportswear': 'Columbia', 'levis': "Levi's", 'boss black': 'BOSS', 'nn07': 'NN07', 'kway': 'K-Way', 'patagonia fishing': 'Patagonia', '-1 nordic denim': 'Nordic Denim', 'adidas terrex': 'adidas Terrex' };
+const BRANDS = { 'a.p.c.': 'A.P.C.', pompeii: 'Pompeii', 'pompeii brand': 'Pompeii', 'cp company': 'C.P. Company', stussy: 'Stüssy', adidas: 'adidas', 'adidas originals': 'adidas', 'adidas performance': 'adidas', 'adidas sportswear': 'adidas', 'nike acg': 'Nike', 'nike sb': 'Nike', 'nike sportswear': 'Nike', 'air jordan': 'Jordan', 'thinking mu': 'Thinking MU', arte: 'Arte Antwerp', 'stone island': 'Stone Island', 'by parra': 'Parra', 'columbia sportswear': 'Columbia', 'levis': "Levi's", 'boss black': 'BOSS', 'nn07': 'NN07', 'kway': 'K-Way', 'patagonia fishing': 'Patagonia', '-1 nordic denim': 'Nordic Denim', 'adidas terrex': 'adidas' };
 export function cleanBrand(v) {
   let b = String(v ?? '').replace(/\s+/g, ' ').trim().replace(/\s*-\s*(?:MEN|WMN|UNI)$/, '');
   if (BRANDS[plain(b)]) return BRANDS[plain(b)];

@@ -15,7 +15,7 @@ export function stylesFor(brand, fallback) {
   return hit.length ? hit : [...fallback];
 }
 // Značky, ktoré používateľ výslovne chce.
-const WANTED = new Set(['stone island', 'c.p. company', 'columbia', 'the north face', 'patagonia', 'lacoste', 'fred perry', 'carhartt wip', 'dickies', 'stussy']);
+const WANTED = new Set(['stone island', 'c.p. company', 'columbia', 'the north face', 'patagonia', 'lacoste', 'fred perry', 'carhartt wip', 'dickies', 'stussy', 'nike', 'adidas', 'jordan']);
 // Málo dostupné, preto do výberu ide každý zľavnený kus.
 export const isRare = brand => ['stone island', 'c.p. company'].includes(plain(brand));
 export const isWanted = brand => WANTED.has(plain(brand));

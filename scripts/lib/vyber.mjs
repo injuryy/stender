@@ -9,7 +9,7 @@ export function score(p) {
   return Math.min(p.discount ?? 10, 70) + cheap * 35 + (isWanted(p.brand) ? 24 : isKnownBrand(p.brand) ? 10 : 0) + (p.stockUnknown ? 9 : Math.min(p.sizes[0] === 'Univerzálna' ? 4 : p.sizes.length, 5) * 4) + (p.gender === 'zeny' ? -12 : 0) + (p.winter ? 4 : 0);
 }
 
-export function pick(products, { max = 520, perBrand = 30, perShop = 78, perCategory = { lyziarky: 60, topanky: 60, nohavice: 90, doplnky: 45, ine: 15 }, minStyle = 110, minWinter = 240, maxSki = 130 } = {}) {
+export function pick(products, { max = 700, perBrand = 30, perShop = 165, perCategory = { lyziarky: 60, topanky: 60, nohavice: 90, doplnky: 45, ine: 15 }, minStyle = 110, minWinter = 240, maxSki = 130 } = {}) {
   const sorted = products.map(p => [score(p), p]).sort((a, b) => b[0] - a[0] || a[1].id.localeCompare(b[1].id)).map(x => x[1]);
   const chosen = new Set(), brand = {}, shop = {}, cat = {};
   const fits = p => (brand[p.brand] ?? 0) < perBrand * (isWanted(p.brand) ? 1.4 : isKnownBrand(p.brand) ? 1 : 0.4) && (shop[p.shop] ?? 0) < perShop && (cat[p.category] ?? 0) < (perCategory[p.category] ?? 120);

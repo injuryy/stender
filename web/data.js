@@ -22,6 +22,8 @@ export const COLORS = {
   'čierna': 'cierna', biela: 'biela', 'sivá': 'siva', 'béžová': 'bezova', 'hnedá': 'hneda', 'modrá': 'modra', 'zelená': 'zelena',
   'žltá': 'zlta', 'oranžová': 'oranzova', 'červená': 'cervena', 'ružová': 'ruzova', 'fialová': 'fialova', 'viacfarebná': 'viac',
 };
+// Známe značky, ktoré sú vo filtri hore ako tlačidlá (iba ak ich práve máme).
+export const TOP_BRANDS = ['Nike', 'adidas', 'The North Face', 'Jordan', 'Carhartt WIP', 'Columbia', 'Stone Island', 'C.P. Company', 'Lacoste', 'Fred Perry', 'Patagonia', 'Dickies', 'Napapijri', 'Calvin Klein'];
 export const GENDERS = { muzi: 'Muži', zeny: 'Ženy', neuvedene: 'Neuvedené' };
 export const SORTS = { zlava: 'Najväčšia zľava', cena: 'Najnižšia cena', drahsie: 'Najvyššia cena', overene: 'Naposledy overené' };
 export const STALE_MS = 48 * 3600e3;

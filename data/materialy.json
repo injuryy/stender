@@ -41,10 +41,6 @@
  "uskees:6011-timber-leah-shirt-sand-pebble-plaid": [
   "bavlna"
  ],
- "uskees:5005-coriander-twill-workwear-pants": [
-  "bavlna"
- ],
- "uskees:5016-charcoal-twill-commuter-pants": [],
  "careofcarl:tiger-of-sweden-des-jeans-ecru-2": [
   "bavlna"
  ],
@@ -211,10 +207,6 @@
   "bavlna",
   "ľan"
  ],
- "careofcarl:fred-perry-tipped-taped-track-jacket-black": [
-  "polyester",
-  "bavlna"
- ],
  "careofcarl:lacoste-rib-interlock-half-zip-flour": [
   "bavlna"
  ],
@@ -229,6 +221,10 @@
  "careofcarl:fred-perry-checkboard-knitted-polo-dark-airforce": [
   "bavlna",
   "nylon"
+ ],
+ "careofcarl:fred-perry-tipped-taped-track-jacket-black": [
+  "polyester",
+  "bavlna"
  ],
  "careofcarl:lacoste-crew-neck-sweatshirt-oxalis": [
   "bavlna"
@@ -352,9 +348,6 @@
  "careofcarl:gant-lambswool-cable-crew-neck-evening-blue": [
   "vlna"
  ],
- "careofcarl:fred-perry-crew-neck-sweatshirt-dark-airforce": [
-  "bavlna"
- ],
  "careofcarl:boss-black-kieran-grained-leather-sneaker-dark-brown-2": [],
  "careofcarl:gant-cotton-cable-half-zip-black-brown-melange": [
   "bavlna"
@@ -428,9 +421,6 @@
  "careofcarl:lacoste-heavy-wool-knitted-sweater-navy-blue": [
   "vlna"
  ],
- "careofcarl:polo-ralph-lauren-classic-wool-scarf-cream-multi": [
-  "vlna"
- ],
  "careofcarl:polo-ralph-lauren-merino-beanie-clarity-blue-heather": [
   "vlna"
  ],
@@ -478,32 +468,6 @@
  ],
  "careofcarl:polo-ralph-lauren-wool-cashmere-cable-crew-neck-andover-cream": [],
  "careofcarl:polo-ralph-lauren-wool-cashmere-cable-crew-neck-dark-granite-heather": [],
- "careofcarl:eton-twill-merino-wool-scarf-light-grey": [
-  "vlna"
- ],
- "careofcarl:le-bonnet-lambswool-scarf-ice": [
-  "vlna"
- ],
- "careofcarl:paul-smith-cashmere-beanie-black-3": [
-  "vlna"
- ],
- "careofcarl:tiger-of-sweden-ecus-leather-western-belt-black": [
-  "koža"
- ],
- "careofcarl:les-deux-boucle-overshirt-black": [
-  "polyester"
- ],
- "careofcarl:rlx-ralph-lauren-golf-bear-cap-refined-navy": [
-  "polyester"
- ],
- "careofcarl:hestra-wilhelm-herringbone-wool-elkskin-glove-grey": [
-  "vlna",
-  "nylon"
- ],
- "careofcarl:sail-racing-race-down-mitten-carbon": [
-  "polyester",
-  "koža"
- ],
  "skatedeluxe:antix-reflecta-softshell-jacket-black_p151449": [
   "polyester"
  ],
@@ -758,25 +722,6 @@
  "edwin:regular-straight-jeans-kaihara-pure-indigo-openend-denim-12-5oz-100-cotton-blue-light-used-i035086-01-5t": [
   "bavlna"
  ],
- "edwin:japanese-sun-t-shirt-single-jersey-100-cotton-165g-m-black-i025020-89-67": [
-  "bavlna"
- ],
- "edwin:torii-t-shirt-jersey-100-cotton-180g-m-black-i035003-89-00": [
-  "bavlna"
- ],
- "edwin:torii-t-shirt-jersey-100-cotton-180g-m-maritime-blue-i035003-0dm-00": [
-  "bavlna"
- ],
- "edwin:axiom-hoodie-sweat-heavy-brushed-inside-felpa-100-cotton-350g-m-grey-marble-fade-out-i036579-91-5z": [
-  "bavlna"
- ],
- "edwin:high-life-low-levels-t-shirt-single-jersey-100-cotton-160g-m-black-i036610-89-67": [
-  "bavlna"
- ],
- "edwin:ekoda-bath-house-t-shirt-jersey-100-cotton-180g-m-white-i037318-02-67": [
-  "bavlna"
- ],
- "edwin:dogma-jacket-leather-100-cow-leather-0-9-1-0-mm-brown-burgundy-i035716-42i-00": [],
  "horsefeathers:bunda-chuck-distort_z39958": [
   "polyester"
  ],
@@ -946,9 +891,6 @@
   "ľan",
   "bavlna"
  ],
- "bushman:vesta-reika-black": [
-  "polyester"
- ],
  "bushman:mikina-devon-sandy-brown": [
   "bavlna"
  ],
@@ -988,9 +930,6 @@
  "bushman:kupacie-kratasy-gao-green": [
   "polyester"
  ],
- "bushman:mikina-lambert-dark-khaki": [
-  "bavlna"
- ],
  "bushman:nohavice-nanga-i-blue": [
   "bavlna"
  ],
@@ -1003,6 +942,10 @@
  "bushman:nohavice-birsay-stone": [
   "ľan",
   "bavlna"
+ ],
+ "bushman:topanky-paws-blue": [
+  "bavlna",
+  "ľan"
  ],
  "sportrysy:northfinder-erma-w-black": [
   "polyester"
@@ -1052,8 +995,69 @@
  "sportrysy:rossignol-outerlimits-insulated-ski-jacket-w-pale-lilac": [
   "nylon"
  ],
- "bushman:topanky-paws-blue": [
-  "bavlna",
-  "ľan"
+ "bushman:tricko-mia-white": [
+  "bavlna"
+ ],
+ "careofcarl:boss-black-hainz-leather-glove-dark-brown": [
+  "vlna"
+ ],
+ "careofcarl:eton-twill-merino-wool-scarf-light-grey": [
+  "vlna"
+ ],
+ "careofcarl:le-bonnet-lambswool-scarf-ice": [
+  "vlna"
+ ],
+ "careofcarl:paul-smith-cashmere-beanie-black-3": [
+  "vlna"
+ ],
+ "uskees:3052-coach-jacket-clay": [
+  "polyester"
+ ],
+ "bushman:tricko-elena-beige": [
+  "bavlna"
+ ],
+ "edwin:slim-tapered-jeans-kaihara-right-hand-black-denim-13oz-100-cotton-black-dark-used-i035080-89-oc": [
+  "bavlna"
+ ],
+ "edwin:japanese-sun-t-shirt-single-jersey-100-cotton-165g-m-black-i025020-89-67": [
+  "bavlna"
+ ],
+ "edwin:torii-t-shirt-jersey-100-cotton-180g-m-black-i035003-89-00": [
+  "bavlna"
+ ],
+ "edwin:torii-t-shirt-jersey-100-cotton-180g-m-maritime-blue-i035003-0dm-00": [
+  "bavlna"
+ ],
+ "edwin:axiom-hoodie-sweat-heavy-brushed-inside-felpa-100-cotton-350g-m-grey-marble-fade-out-i036579-91-5z": [
+  "bavlna"
+ ],
+ "edwin:high-life-low-levels-t-shirt-single-jersey-100-cotton-160g-m-black-i036610-89-67": [
+  "bavlna"
+ ],
+ "edwin:ekoda-bath-house-t-shirt-jersey-100-cotton-180g-m-white-i037318-02-67": [
+  "bavlna"
+ ],
+ "careofcarl:polo-ralph-lauren-merino-beanie-camel-melange-2": [
+  "vlna"
+ ],
+ "careofcarl:tiger-of-sweden-ecus-leather-western-belt-black": [
+  "koža"
+ ],
+ "careofcarl:les-deux-boucle-overshirt-black": [
+  "polyester"
+ ],
+ "careofcarl:rlx-ralph-lauren-golf-bear-cap-refined-navy": [
+  "polyester"
+ ],
+ "careofcarl:hestra-wilhelm-herringbone-wool-elkskin-glove-grey": [
+  "vlna",
+  "nylon"
+ ],
+ "careofcarl:sail-racing-race-down-mitten-carbon": [
+  "polyester",
+  "koža"
+ ],
+ "uskees:7012-champ-joggers-grey-marl": [
+  "bavlna"
  ]
 }

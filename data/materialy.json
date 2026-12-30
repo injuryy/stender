@@ -17,35 +17,6 @@
  "uskees:3052-coach-jacket-navy": [
   "polyester"
  ],
- "uskees:7023-north-league-t-shirt-cyan": [
-  "bavlna"
- ],
- "uskees:7023-north-league-t-shirt-racing-green": [
-  "bavlna"
- ],
- "uskees:7023-pennant-t-shirt-cyan": [
-  "bavlna"
- ],
- "uskees:7023-slugger-t-shirt-burgundy": [
-  "bavlna"
- ],
- "uskees:7023-slugger-t-shirt-white": [
-  "bavlna"
- ],
- "uskees:7022-champ-shorts-grey-marl": [
-  "bavlna"
- ],
- "uskees:6011-timber-leah-shirt-blue-pebble-plaid": [
-  "bavlna"
- ],
- "uskees:6011-timber-leah-shirt-sand-pebble-plaid": [
-  "bavlna"
- ],
- "uskees:5016-charcoal-twill-commuter-pants": [],
- "uskees:5016-coriander-twill-commuter-pants": [],
- "uskees:3052-coach-jacket-clay": [
-  "polyester"
- ],
  "careofcarl:les-deux-charlie-poppy-aop-short-sleeve-shirt-olive-night": [
   "bavlna"
  ],
@@ -113,9 +84,6 @@
  "careofcarl:nn07-julio-linen-resort-shirt-black": [
   "ľan"
  ],
- "careofcarl:nn07-julio-linen-resort-shirt-navy-blue-3": [
-  "ľan"
- ],
  "careofcarl:nn07-julio-linen-resort-shirt-oat-3": [
   "ľan"
  ],
@@ -132,17 +100,6 @@
   "bavlna"
  ],
  "careofcarl:nn07-marco-slim-fit-stretch-chinos-black": [
-  "bavlna"
- ],
- "careofcarl:morris-jack-linen-trousers-navy": [
-  "ľan",
-  "polyester"
- ],
- "careofcarl:boss-black-cai-linen-overshirt-white": [
-  "ľan"
- ],
- "careofcarl:morris-fenix-linen-trousers-khaki": [
-  "ľan",
   "bavlna"
  ],
  "skatedeluxe:antix-reflecta-softshell-jacket-black_p151449": [
@@ -241,6 +198,111 @@
  "skatedeluxe:carhartt-wip-landon-robertson-jeans-blue-stone-washed_p151412": [
   "bavlna"
  ],
+ "skatedeluxe:dickies-874-work-recycled-pants-khaki_p156686": [
+  "polyester",
+  "bavlna"
+ ],
+ "skatedeluxe:volcom-chillow-jeans-desert-dirt-indigo_p172844": [
+  "bavlna"
+ ],
+ "skatedeluxe:antix-contra-organic-hoodie-black_p171650": [
+  "bavlna"
+ ],
+ "skatedeluxe:antix-simplex-organic-hoodie-cream_p171645": [
+  "bavlna"
+ ],
+ "skatedeluxe:carhartt-wip-wireless-sweatshirt-black-wax_p183068": [
+  "bavlna"
+ ],
+ "skatedeluxe:thrasher-x-anti-hero-eaglegram-hoodie-black_p171312": [
+  "bavlna",
+  "polyester"
+ ],
+ "skatedeluxe:volcom-hammered-hoodie-black_p179290": [
+  "bavlna"
+ ],
+ "skatedeluxe:antix-danza-organic-t-shirt-royal-blue_p171676": [
+  "bavlna"
+ ],
+ "skatedeluxe:reell-chloe-baggy-jeans-women-classic-mid-blue_p170868": [
+  "bavlna"
+ ],
+ "skatedeluxe:carhartt-wip-simple-pant-norco-jeans-black-stone-washed_p159998": [
+  "bavlna"
+ ],
+ "skatedeluxe:patagonia-better-sweater-1-4-jacket-black_p126788": [
+  "polyester"
+ ],
+ "skatedeluxe:vans-torrey-pigment-canvas-coaches-jacket-asphalt_p179697": [
+  "bavlna"
+ ],
+ "skatedeluxe:nike-acg-uv-five-towers-jacket-anthracite-anthracite-summit-whi_p180972": [
+  "nylon"
+ ],
+ "skatedeluxe:patagonia-lw-synch-snap-t-sweatshirt-deep-freeze-forge-grey_p183933": [
+  "polyester"
+ ],
+ "skatedeluxe:carhartt-wip-aaron-pant-camano-jeans-blue-rinsed_p176497": [
+  "bavlna"
+ ],
+ "skatedeluxe:carhartt-wip-w-chester-organic-t-shirt-women-white_p157394": [
+  "bavlna"
+ ],
+ "skatedeluxe:polar-ringer-t-shirt-dirty-black-egyptian-blue_p184135": [
+  "bavlna"
+ ],
+ "skatedeluxe:dc-lynx-zipper-sweatshirt-anthracite_p182507": [
+  "polyester"
+ ],
+ "skatedeluxe:carhartt-wip-windbreaker-pullover-supplex-jacket-black-white_p157273": [
+  "nylon"
+ ],
+ "skatedeluxe:volcom-featured-artist-mickey-mason-1-t-shirt-dirty-white_p179286": [
+  "bavlna"
+ ],
+ "skatedeluxe:carhartt-wip-landon-robertson-jeans-black-stone-washed_p158859": [
+  "bavlna"
+ ],
+ "skatedeluxe:anuell-majesty-fleece-vest-black-grey_p171682": [
+  "polyester"
+ ],
+ "skatedeluxe:thrasher-flame-hoodie-black_p32724": [
+  "bavlna",
+  "polyester"
+ ],
+ "skatedeluxe:thrasher-flame-hoodie-heather-grey_p90782": [
+  "bavlna"
+ ],
+ "skatedeluxe:volcom-hernan-10k-jacket-wintermoss_p169186": [
+  "polyester",
+  "bavlna"
+ ],
+ "skatedeluxe:sour-solution-booze-t-shirt-white_p185427": [
+  "bavlna"
+ ],
+ "skatedeluxe:the-north-face-yumiori-sweatshirt-tnf-black_p177100": [
+  "polyester"
+ ],
+ "skatedeluxe:carhartt-wip-detroit-1-2-zip-sweatshirt-wip-h-brown_p183002": [],
+ "skatedeluxe:sour-solution-micro-fleece-half-zip-sweatshirt-black_p181132": [
+  "polyester"
+ ],
+ "skatedeluxe:anuell-grunnor-fleece-hooded-jacket-coffee_p174916": [
+  "polyester"
+ ],
+ "skatedeluxe:gramicci-waffle-sweatshirt-fossil-pigment_p183456": [
+  "bavlna"
+ ],
+ "skatedeluxe:polar-frankie-tribal-half-zip-sweatshirt-grey-blue-silver_p186971": [
+  "bavlna"
+ ],
+ "skatedeluxe:gramicci-mohair-splatter-sweatshirt-slate_p183462": [
+  "nylon"
+ ],
+ "skatedeluxe:carpet-company-jester-hoodie-brown_p183253": [
+  "bavlna"
+ ],
+ "skatedeluxe:carpet-company-jester-knit-sweatshirt-argyle_p183263": [],
  "edwin:bandana-100-cotton-red-i004443-60-00": [
   "bavlna"
  ],
@@ -281,31 +343,12 @@
  "edwin:ellis-hibiki-sweater-knit-80-fine-wool-20-polyamid-navy-pink-i037514-29c-67": [
   "vlna"
  ],
- "edwin:japanese-sun-t-shirt-single-jersey-100-cotton-165g-m-black-i025020-89-67": [
-  "bavlna"
- ],
- "edwin:torii-t-shirt-jersey-100-cotton-180g-m-black-i035003-89-00": [
-  "bavlna"
- ],
- "edwin:torii-t-shirt-jersey-100-cotton-180g-m-maritime-blue-i035003-0dm-00": [
-  "bavlna"
- ],
- "edwin:axiom-hoodie-sweat-heavy-brushed-inside-felpa-100-cotton-350g-m-grey-marble-fade-out-i036579-91-5z": [
-  "bavlna"
- ],
- "edwin:high-life-low-levels-t-shirt-single-jersey-100-cotton-160g-m-black-i036610-89-67": [
-  "bavlna"
- ],
- "edwin:ekoda-bath-house-t-shirt-jersey-100-cotton-180g-m-white-i037318-02-67": [
-  "bavlna"
- ],
  "horsefeathers:bunda-chuck-distort_z39958": [
   "polyester"
  ],
  "horsefeathers:siltovka-vinny-olive-night_z40527": [
   "bavlna"
  ],
- "horsefeathers:popruh-na-okuliare-tropical_z38294": [],
  "horsefeathers:fleecova-mikina-darko-desert-camo_z40226": [
   "polyester"
  ],
@@ -331,52 +374,26 @@
  "horsefeathers:bunda-seeker-black_z35579": [
   "nylon"
  ],
- "meatfly:snb-ski-ponozky-meatfly-leeway-green-mountains_z122876": [
-  "bavlna"
- ],
- "meatfly:snb-ski-ponozky-meatfly-leeway-pink-grey_z122875": [
-  "bavlna"
- ],
- "meatfly:snb-ski-ponozky-meatfly-leeway-safety-green-grey_z122874": [
-  "bavlna"
- ],
- "meatfly:panska-snb-ski-bunda-meatfly-manifold-black-orange_z131772": [
+ "horsefeathers:fleecova-vesta-duval-iceberg-green_z40976": [
   "polyester"
  ],
- "meatfly:panska-snb-ski-bunda-meatfly-manifold-blue-black_z131775": [
+ "horsefeathers:mikina-altitude-fossil_z42127": [
+  "bavlna",
   "polyester"
  ],
- "meatfly:panska-snb-ski-bunda-meatfly-manifold-wood-blue_z131773": [
+ "horsefeathers:fleecova-vesta-duval-taupe_z40975": [
   "polyester"
  ],
- "meatfly:panska-snb-ski-bunda-meatfly-vertigo-merlot-black_z131768": [
+ "horsefeathers:bunda-gordie-black-olive-night_z41064": [
   "polyester"
  ],
- "meatfly:damska-snb-ski-bunda-meatfly-gaia-black_z128797": [
+ "horsefeathers:fleecova-vesta-duval-asphalt_z40974": [
   "polyester"
  ],
- "meatfly:damska-snb-ski-bunda-meatfly-gaia-sea-spray_z128814": [
+ "horsefeathers:presivana-bunda-elias-black_z42183": [
   "polyester"
  ],
- "meatfly:panska-snb-ski-bunda-meatfly-zenith-dark-grey-petunia_z131764": [
-  "polyester"
- ],
- "meatfly:panska-snb-ski-bunda-meatfly-zenith-orange-black_z131763": [
-  "polyester"
- ],
- "meatfly:panska-snb-ski-bunda-meatfly-cronos-morph-black_z131757": [
-  "polyester"
- ],
- "meatfly:damska-snb-ski-bunda-meatfly-aiko-beet-red-blue_z131813": [
-  "polyester"
- ],
- "meatfly:damska-snb-ski-bunda-meatfly-kirsten-dusty-color-dots_z131807": [
-  "polyester"
- ],
- "meatfly:damska-snb-ski-bunda-meatfly-kirsten-latte-dusty-rose_z131800": [
-  "polyester"
- ],
- "meatfly:damska-snb-ski-bunda-meatfly-kirsten-magnolia-black_z131804": [
+ "horsefeathers:bunda-gordie-black-iceberg-green_z41060": [
   "polyester"
  ],
  "bushman:saty-runa-dark-green": [
@@ -478,13 +495,13 @@
  "sportrysy:northfinder-luper-jacket-m-mustard": [
   "nylon"
  ],
- "sportrysy:rossignol-quarter-zip-polar-fleece-w-savage-black": [
-  "polyester"
- ],
  "sportrysy:northfinder-anttoni-jacket-m-dark-green": [
   "polyester"
  ],
  "sportrysy:rossignol-polar-fleece-jacker-w-savage-black": [
+  "polyester"
+ ],
+ "sportrysy:rossignol-quarter-zip-polar-fleece-w-savage-black": [
   "polyester"
  ],
  "sportrysy:northfinder-candace-jacket-w-red-print": [
@@ -517,12 +534,64 @@
  "sportrysy:rossignol-outerlimits-insulated-ski-jacket-w-pale-lilac": [
   "nylon"
  ],
- "horsefeathers:fleecova-vesta-duval-iceberg-green_z40976": [
+ "meatfly:panska-snb-ski-bunda-meatfly-cronos-wood-black_z131755": [
   "polyester"
  ],
- "horsefeathers:mikina-altitude-fossil_z42127": [
-  "bavlna",
+ "meatfly:snb-ski-ponozky-meatfly-leeway-green-mountains_z122876": [
+  "bavlna"
+ ],
+ "meatfly:snb-ski-ponozky-meatfly-leeway-pink-grey_z122875": [
+  "bavlna"
+ ],
+ "meatfly:snb-ski-ponozky-meatfly-leeway-safety-green-grey_z122874": [
+  "bavlna"
+ ],
+ "meatfly:panska-snb-ski-bunda-meatfly-manifold-black-orange_z131772": [
   "polyester"
+ ],
+ "meatfly:panska-snb-ski-bunda-meatfly-manifold-blue-black_z131775": [
+  "polyester"
+ ],
+ "meatfly:panska-snb-ski-bunda-meatfly-manifold-wood-blue_z131773": [
+  "polyester"
+ ],
+ "meatfly:panska-snb-ski-bunda-meatfly-vertigo-merlot-black_z131768": [
+  "polyester"
+ ],
+ "meatfly:damska-snb-ski-bunda-meatfly-gaia-black_z128797": [
+  "polyester"
+ ],
+ "meatfly:damska-snb-ski-bunda-meatfly-gaia-sea-spray_z128814": [
+  "polyester"
+ ],
+ "meatfly:panska-snb-ski-bunda-meatfly-zenith-dark-grey-petunia_z131764": [
+  "polyester"
+ ],
+ "meatfly:panska-snb-ski-bunda-meatfly-zenith-orange-black_z131763": [
+  "polyester"
+ ],
+ "meatfly:panska-snb-ski-bunda-meatfly-cronos-morph-black_z131757": [
+  "polyester"
+ ],
+ "meatfly:damska-snb-ski-bunda-meatfly-kirsten-dusty-color-dots_z131807": [
+  "polyester"
+ ],
+ "meatfly:damska-snb-ski-bunda-meatfly-kirsten-latte-dusty-rose_z131800": [
+  "polyester"
+ ],
+ "meatfly:damska-snb-ski-bunda-meatfly-kirsten-magnolia-black_z131804": [
+  "polyester"
+ ],
+ "careofcarl:les-deux-liam-aoe-flower-short-sleeve-shirt-black": [
+  "bavlna"
+ ],
+ "careofcarl:morris-jack-linen-trousers-navy": [
+  "ľan",
+  "polyester"
+ ],
+ "careofcarl:morris-fenix-linen-trousers-khaki": [
+  "ľan",
+  "bavlna"
  ],
  "careofcarl:nn07-kay-linen-viscose-drawstring-trousers-ivory": [
   "viskóza",
@@ -537,60 +606,8 @@
  "careofcarl:jlindeberg-barry-wr-tech-blazer-moonbeam": [
   "nylon"
  ],
- "careofcarl:fred-perry-taped-track-jacket-rich-brown": [
-  "polyester",
-  "bavlna"
- ],
- "careofcarl:les-deux-bouquet-knitted-short-sleeve-shirt-eggnog-white": [
-  "bavlna"
- ],
- "careofcarl:pendleton-blandet-lined-bomber-jacket-sage": [
-  "bavlna"
- ],
- "careofcarl:beams-plus-short-sleeve-mesh-knit-polo-navy": [
-  "bavlna"
- ],
- "careofcarl:knowledgecotton-apparel-loose-linen-shorts-total-eclipse": [
-  "ľan"
- ],
- "careofcarl:morris-jack-washed-cotton-trousers-olive": [
-  "bavlna"
- ],
- "careofcarl:altea-terry-bowling-shirt-navy": [],
- "careofcarl:fred-perry-taped-track-jacket-ecru-3": [
-  "polyester",
-  "bavlna"
- ],
- "careofcarl:sunflower-loose-jeans-black-stone": [
-  "bavlna"
- ],
- "skatedeluxe:dickies-874-work-recycled-pants-khaki_p156686": [
-  "polyester",
-  "bavlna"
- ],
- "skatedeluxe:volcom-chillow-jeans-desert-dirt-indigo_p172844": [
-  "bavlna"
- ],
- "skatedeluxe:antix-contra-organic-hoodie-black_p171650": [
-  "bavlna"
- ],
- "skatedeluxe:antix-simplex-organic-hoodie-cream_p171645": [
-  "bavlna"
- ],
- "horsefeathers:fleecova-vesta-duval-taupe_z40975": [
-  "polyester"
- ],
- "horsefeathers:bunda-gordie-black-olive-night_z41064": [
-  "polyester"
- ],
- "horsefeathers:fleecova-vesta-duval-asphalt_z40974": [
-  "polyester"
- ],
- "horsefeathers:presivana-bunda-elias-black_z42183": [
-  "polyester"
- ],
- "horsefeathers:bunda-gordie-black-iceberg-green_z41060": [
-  "polyester"
+ "horsefeathers:bunda-seeker-taupe_z41637": [
+  "nylon"
  ],
  "horsefeathers:bunda-donnie-black-phantom_z41051": [
   "polyester"
@@ -626,15 +643,49 @@
  "horsefeathers:3-vrstvova-bunda-terra-red_z41050": [
   "polyester"
  ],
- "edwin:dogma-jacket-leather-100-cow-leather-0-9-1-0-mm-brown-burgundy-i035716-42i-00": [],
- "skatedeluxe:carhartt-wip-wireless-sweatshirt-black-wax_p183068": [
+ "uskees:7006-plain-t-shirt-lichen": [
   "bavlna"
  ],
- "skatedeluxe:thrasher-x-anti-hero-eaglegram-hoodie-black_p171312": [
-  "bavlna",
+ "meatfly:damska-snb-ski-bunda-meatfly-kirsten-white-sunflower_z131802": [
   "polyester"
  ],
- "skatedeluxe:volcom-hammered-hoodie-black_p179290": [
+ "edwin:regular-straight-jeans-kaihara-pure-indigo-openend-denim-12-5oz-100-cotton-blue-light-used-i035086-01-5t": [
+  "bavlna"
+ ],
+ "careofcarl:jlindeberg-remus-knitted-resort-shirt-skywriting": [
+  "bavlna",
+  "ľan"
+ ],
+ "uskees:7023-b-boy-crew-t-shirt-navy": [
+  "bavlna"
+ ],
+ "careofcarl:morris-jack-linen-trousers-khaki": [
+  "ľan",
+  "polyester"
+ ],
+ "careofcarl:fred-perry-taped-track-jacket-rich-brown": [
+  "polyester",
+  "bavlna"
+ ],
+ "careofcarl:polo-ralph-lauren-heritage-court-sneakers-white-college-green": [],
+ "careofcarl:les-deux-bouquet-knitted-short-sleeve-shirt-eggnog-white": [
+  "bavlna"
+ ],
+ "careofcarl:beams-plus-short-sleeve-mesh-knit-polo-navy": [
+  "bavlna"
+ ],
+ "careofcarl:knowledgecotton-apparel-loose-linen-shorts-total-eclipse": [
+  "ľan"
+ ],
+ "careofcarl:morris-jack-washed-cotton-trousers-olive": [
+  "bavlna"
+ ],
+ "careofcarl:altea-terry-bowling-shirt-navy": [],
+ "careofcarl:fred-perry-taped-track-jacket-ecru-3": [
+  "polyester",
+  "bavlna"
+ ],
+ "careofcarl:sunflower-loose-jeans-black-stone": [
   "bavlna"
  ],
  "careofcarl:les-deux-pleated-chino-pants-black": [
@@ -649,90 +700,14 @@
  "careofcarl:les-deux-court-printed-t-shirt-pine-green": [
   "bavlna"
  ],
- "careofcarl:polo-ralph-lauren-heritage-court-sneakers-white-college-green": [],
- "skatedeluxe:antix-danza-organic-t-shirt-royal-blue_p171676": [
-  "bavlna"
- ],
- "skatedeluxe:reell-chloe-baggy-jeans-women-classic-mid-blue_p170868": [
-  "bavlna"
- ],
- "skatedeluxe:carhartt-wip-simple-pant-norco-jeans-black-stone-washed_p159998": [
-  "bavlna"
- ],
- "skatedeluxe:patagonia-better-sweater-1-4-jacket-black_p126788": [
-  "polyester"
- ],
- "skatedeluxe:vans-torrey-pigment-canvas-coaches-jacket-asphalt_p179697": [
-  "bavlna"
- ],
- "skatedeluxe:nike-acg-uv-five-towers-jacket-anthracite-anthracite-summit-whi_p180972": [
-  "nylon"
- ],
- "skatedeluxe:patagonia-lw-synch-snap-t-sweatshirt-deep-freeze-forge-grey_p183933": [
-  "polyester"
- ],
- "skatedeluxe:carhartt-wip-aaron-pant-camano-jeans-blue-rinsed_p176497": [
-  "bavlna"
- ],
- "skatedeluxe:carhartt-wip-w-chester-organic-t-shirt-women-white_p157394": [
-  "bavlna"
- ],
- "skatedeluxe:polar-ringer-t-shirt-dirty-black-egyptian-blue_p184135": [
-  "bavlna"
- ],
- "skatedeluxe:dc-lynx-zipper-sweatshirt-anthracite_p182507": [
-  "polyester"
- ],
- "skatedeluxe:carhartt-wip-windbreaker-pullover-supplex-jacket-black-white_p157273": [
-  "nylon"
- ],
- "skatedeluxe:volcom-featured-artist-mickey-mason-1-t-shirt-dirty-white_p179286": [
-  "bavlna"
- ],
- "skatedeluxe:carhartt-wip-landon-robertson-jeans-black-stone-washed_p158859": [
-  "bavlna"
- ],
- "skatedeluxe:anuell-majesty-fleece-vest-black-grey_p171682": [
-  "polyester"
- ],
- "skatedeluxe:thrasher-flame-hoodie-black_p32724": [
-  "bavlna",
-  "polyester"
- ],
- "skatedeluxe:thrasher-flame-hoodie-heather-grey_p90782": [
-  "bavlna"
- ],
  "careofcarl:carhartt-wip-mitch-hubbard-canvas-shirt-jacket-tobacco": [
   "bavlna"
  ],
  "careofcarl:-1-nordic-denim-regular-fit-selvedge-jeans-summer-breeze": [
   "bavlna"
  ],
- "skatedeluxe:volcom-hernan-10k-jacket-wintermoss_p169186": [
-  "polyester",
-  "bavlna"
- ],
- "skatedeluxe:sour-solution-booze-t-shirt-white_p185427": [
-  "bavlna"
- ],
- "skatedeluxe:the-north-face-yumiori-sweatshirt-tnf-black_p177100": [
-  "polyester"
- ],
- "skatedeluxe:carhartt-wip-detroit-1-2-zip-sweatshirt-wip-h-brown_p183002": [],
- "skatedeluxe:sour-solution-micro-fleece-half-zip-sweatshirt-black_p181132": [
-  "polyester"
- ],
- "skatedeluxe:anuell-grunnor-fleece-hooded-jacket-coffee_p174916": [
-  "polyester"
- ],
- "skatedeluxe:gramicci-waffle-sweatshirt-fossil-pigment_p183456": [
-  "bavlna"
- ],
  "careofcarl:rains-jacket-navy": [
   "polyester"
- ],
- "careofcarl:fred-perry-full-zip-sweatshirt-ecru": [
-  "bavlna"
  ],
  "careofcarl:foret-searcher-fatigue-pants-cloud": [
   "bavlna"
@@ -745,9 +720,6 @@
  ],
  "careofcarl:fred-perry-spencer-leather-sneaker-white": [],
  "careofcarl:fred-perry-spencer-suede-sneaker-black": [],
- "skatedeluxe:polar-frankie-tribal-half-zip-sweatshirt-grey-blue-silver_p186971": [
-  "bavlna"
- ],
  "careofcarl:stenstroms-flower-printed-short-sleeve-linen-shirt-green": [
   "ľan"
  ],
@@ -766,17 +738,14 @@
  ],
  "careofcarl:fred-perry-b4-leather-suede-sneaker-oatmeal": [],
  "careofcarl:fred-perry-b4-leather-suede-sneaker-white": [],
+ "careofcarl:fred-perry-full-zip-sweatshirt-ecru": [
+  "bavlna"
+ ],
  "careofcarl:apc-otis-cotton-chino-shorts-beige": [
   "bavlna"
  ],
  "careofcarl:fred-perry-tipped-taped-track-jacket-black": [
   "polyester",
-  "bavlna"
- ],
- "skatedeluxe:gramicci-mohair-splatter-sweatshirt-slate_p183462": [
-  "nylon"
- ],
- "skatedeluxe:carpet-company-jester-hoodie-brown_p183253": [
   "bavlna"
  ],
  "careofcarl:samsoe-samsoe-ryan-cotton-striped-shirt-windsurfer": [
@@ -839,43 +808,17 @@
  "careofcarl:fred-perry-twin-tipped-polo-shirt-ecru": [
   "bavlna"
  ],
- "careofcarl:fred-perry-twin-tipped-polo-shirt-night-green-4": [
-  "bavlna"
- ],
  "careofcarl:orlebar-brown-dane-iii-long-leg-swim-shorts-black": [],
  "careofcarl:arcteryx-norvan-ld-4-trail-sneaker-atmos-solitude": [],
- "skatedeluxe:carpet-company-jester-knit-sweatshirt-argyle_p183263": [],
  "careofcarl:gant-prepdale-suede-chelsea-boot-black": [],
- "careofcarl:fred-perry-hawley-suede-chukka-boot-black": [],
- "careofcarl:fred-perry-hawley-suede-chukka-boot-rich-brown": [],
- "careofcarl:lacoste-wool-knitted-beanie-black": [
-  "vlna"
- ],
- "careofcarl:lacoste-pique-track-pants-black": [
-  "polyester",
-  "bavlna"
- ],
- "careofcarl:lacoste-monogram-track-pants-calluna-graphite": [
-  "polyester",
-  "bavlna"
- ],
  "careofcarl:jlindeberg-julius-drape-linen-overshirt-navy": [
   "ľan"
- ],
- "careofcarl:lacoste-hoodie-navy": [
-  "bavlna"
- ],
- "careofcarl:fred-perry-waffle-stitch-jumper-black-2": [
-  "bavlna"
  ],
  "careofcarl:auralee-silk-linen-chore-jacket-beige-check": [
   "ľan"
  ],
  "careofcarl:doxa-rerun-short-sleeve-t-shirt-black": [
   "nylon"
- ],
- "careofcarl:lacoste-slim-fit-polo-pike-naturel-clair": [
-  "bavlna"
  ],
  "careofcarl:veja-campo-sneaker-white-grenat": [],
  "careofcarl:stenstroms-knitted-lambswool-crew-neck-dark-grey-melange": [
@@ -973,7 +916,6 @@
  "careofcarl:gant-handstitched-wool-cashmere-jacket-evening-blue": [
   "vlna"
  ],
- "careofcarl:lundhags-tived-insulated-boot-dark-almond": [],
  "careofcarl:tiger-of-sweden-travis-wool-half-zip-black": [
   "vlna"
  ],
@@ -1001,6 +943,7 @@
   "bavlna",
   "nylon"
  ],
+ "careofcarl:lundhags-tived-insulated-boot-dark-almond": [],
  "careofcarl:ralph-lauren-purple-label-long-sleeve-shirt-racing-navy": [
   "bavlna",
   "ľan"
@@ -1029,10 +972,91 @@
  "careofcarl:briglia-1949-slim-fit-corduroy-trousers-off-white-3": [
   "bavlna"
  ],
+ "edwin:slim-tapered-jeans-kaihara-right-hand-black-denim-13oz-100-cotton-black-dark-used-i035080-89-oc": [
+  "bavlna"
+ ],
+ "edwin:japanese-sun-t-shirt-single-jersey-100-cotton-165g-m-black-i025020-89-67": [
+  "bavlna"
+ ],
+ "edwin:torii-t-shirt-jersey-100-cotton-180g-m-black-i035003-89-00": [
+  "bavlna"
+ ],
+ "edwin:torii-t-shirt-jersey-100-cotton-180g-m-maritime-blue-i035003-0dm-00": [
+  "bavlna"
+ ],
+ "edwin:axiom-hoodie-sweat-heavy-brushed-inside-felpa-100-cotton-350g-m-grey-marble-fade-out-i036579-91-5z": [
+  "bavlna"
+ ],
+ "edwin:high-life-low-levels-t-shirt-single-jersey-100-cotton-160g-m-black-i036610-89-67": [
+  "bavlna"
+ ],
+ "edwin:ekoda-bath-house-t-shirt-jersey-100-cotton-180g-m-white-i037318-02-67": [
+  "bavlna"
+ ],
+ "edwin:dogma-jacket-leather-100-cow-leather-0-9-1-0-mm-brown-burgundy-i035716-42i-00": [],
+ "uskees:7023-bboy-crew-t-shirt-white": [
+  "bavlna"
+ ],
+ "careofcarl:boss-black-northon-leather-backpack-black": [
+  "koža"
+ ],
  "careofcarl:gant-suede-shoulder-bag-soil-brown": [
   "koža"
  ],
  "careofcarl:nn07-nylon-ripstop-messenger-bag-black": [
+  "polyester"
+ ],
+ "uskees:7023-grand-slam-t-shirt-orchid": [
+  "bavlna"
+ ],
+ "careofcarl:prada-eyewear-0pr-03zs-sunglasses-black": [],
+ "careofcarl:rlx-ralph-lauren-golf-bear-cap-refined-navy": [
+  "polyester"
+ ],
+ "uskees:7023-grand-slam-t-shirt-white": [
+  "bavlna"
+ ],
+ "uskees:7023-north-league-t-shirt-cyan": [
+  "bavlna"
+ ],
+ "uskees:7023-north-league-t-shirt-racing-green": [
+  "bavlna"
+ ],
+ "uskees:7023-pennant-t-shirt-cyan": [
+  "bavlna"
+ ],
+ "careofcarl:saint-laurent-sl-28-sunglasses-black-grey": [],
+ "uskees:7023-racquet-club-t-shirt-cardinal": [
+  "bavlna"
+ ],
+ "careofcarl:common-projects-original-achilles-suede-sneaker-moss": [],
+ "uskees:7023-racquet-club-t-shirt-white": [
+  "bavlna"
+ ],
+ "uskees:7023-slugger-t-shirt-burgundy": [
+  "bavlna"
+ ],
+ "uskees:7023-slugger-t-shirt-white": [
+  "bavlna"
+ ],
+ "uskees:7022-champ-shorts-grey-marl": [
+  "bavlna"
+ ],
+ "uskees:6011-timber-leah-shirt-blue-pebble-plaid": [
+  "bavlna"
+ ],
+ "uskees:6011-timber-leah-shirt-sand-pebble-plaid": [
+  "bavlna"
+ ],
+ "uskees:5016-charcoal-twill-commuter-pants": [],
+ "careofcarl:fedeli-140s-fine-wool-long-sleeve-polo-navy": [
+  "vlna"
+ ],
+ "careofcarl:drakes-clock-twill-baseball-cap-navy": [
+  "bavlna"
+ ],
+ "careofcarl:ray-ban-0rb3507-clubmaster-sunglasses-black-arista-polar-green": [],
+ "careofcarl:canada-goose-workman-gloves-black-2": [
   "polyester"
  ]
 }

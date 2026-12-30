@@ -61,6 +61,93 @@
  "careofcarl:nn07-kay-relaxed-fit-cotton-drawstring-shorts-navy-blue": [
   "bavlna"
  ],
+ "careofcarl:levis-511-slim-jeans-overnighter": [
+  "bavlna"
+ ],
+ "careofcarl:knowledgecotton-apparel-printed-linen-mix-shirt-blue": [
+  "viskóza"
+ ],
+ "careofcarl:samsoe-samsoe-martin-knitted-short-sleeve-shirt-black": [
+  "bavlna",
+  "polyester"
+ ],
+ "careofcarl:nn07-kay-relaxed-fit-cotton-drawstring-shorts-desert-khaki": [
+  "bavlna"
+ ],
+ "careofcarl:nn07-theo-linen-trousers-oat": [
+  "ľan"
+ ],
+ "careofcarl:gant-regular-fit-classic-cargo-shorts-black": [
+  "bavlna"
+ ],
+ "careofcarl:gant-regular-fit-linen-drawstring-shorts-oat-beige": [
+  "ľan"
+ ],
+ "careofcarl:goldwin-nylon-wind-shirt-arid-beige": [
+  "nylon"
+ ],
+ "careofcarl:jlindeberg-joff-linen-drawstring-shorts-navy": [
+  "ľan"
+ ],
+ "careofcarl:morris-fenix-linen-shorts-dark-blue": [
+  "ľan",
+  "bavlna"
+ ],
+ "careofcarl:morris-fenix-linen-shorts-khaki-2": [
+  "ľan",
+  "bavlna"
+ ],
+ "careofcarl:morris-fenix-linen-shorts-off-white": [
+  "ľan",
+  "bavlna"
+ ],
+ "careofcarl:jlindeberg-donso-geo-printed-resort-shirt-estate-navy": [
+  "bavlna"
+ ],
+ "careofcarl:samsoe-samsoe-avan-linen-striped-short-sleeve-shirt-black-olive": [
+  "ľan"
+ ],
+ "careofcarl:nn07-deon-linen-short-sleeve-shirt-oat": [
+  "ľan"
+ ],
+ "careofcarl:nn07-julio-linen-resort-shirt-black": [
+  "ľan"
+ ],
+ "careofcarl:nn07-julio-linen-resort-shirt-navy-blue-3": [
+  "ľan"
+ ],
+ "careofcarl:nn07-julio-linen-resort-shirt-oat-3": [
+  "ľan"
+ ],
+ "careofcarl:a-days-march-redwood-linen-trousers-black": [
+  "ľan"
+ ],
+ "careofcarl:knowledgecotton-apparel-relaxed-printed-linen-short-sleeve-shirt-blue": [
+  "ľan"
+ ],
+ "careofcarl:jlindeberg-simon-knitted-shorts-moonbeam": [
+  "viskóza"
+ ],
+ "careofcarl:morris-fenix-summer-cord-shorts-khaki": [
+  "bavlna"
+ ],
+ "careofcarl:nn07-marco-slim-fit-stretch-chinos-black": [
+  "bavlna"
+ ],
+ "careofcarl:les-deux-liam-aoe-flower-short-sleeve-shirt-black": [
+  "bavlna"
+ ],
+ "careofcarl:morris-jack-linen-trousers-navy": [
+  "ľan",
+  "polyester"
+ ],
+ "careofcarl:boss-black-cai-linen-overshirt-white": [
+  "ľan"
+ ],
+ "careofcarl:morris-fenix-linen-trousers-khaki": [
+  "ľan",
+  "bavlna"
+ ],
  "skatedeluxe:antix-reflecta-softshell-jacket-black_p151449": [
   "polyester"
  ],
@@ -308,14 +395,29 @@
  "edwin:slim-tapered-jeans-kaihara-right-hand-black-denim-13oz-100-cotton-black-dark-used-i035080-89-oc": [
   "bavlna"
  ],
+ "edwin:japanese-sun-t-shirt-single-jersey-100-cotton-165g-m-black-i025020-89-67": [
+  "bavlna"
+ ],
+ "edwin:torii-t-shirt-jersey-100-cotton-180g-m-black-i035003-89-00": [
+  "bavlna"
+ ],
+ "edwin:torii-t-shirt-jersey-100-cotton-180g-m-maritime-blue-i035003-0dm-00": [
+  "bavlna"
+ ],
+ "edwin:axiom-hoodie-sweat-heavy-brushed-inside-felpa-100-cotton-350g-m-grey-marble-fade-out-i036579-91-5z": [
+  "bavlna"
+ ],
+ "edwin:high-life-low-levels-t-shirt-single-jersey-100-cotton-160g-m-black-i036610-89-67": [
+  "bavlna"
+ ],
+ "edwin:ekoda-bath-house-t-shirt-jersey-100-cotton-180g-m-white-i037318-02-67": [
+  "bavlna"
+ ],
  "horsefeathers:bunda-chuck-distort_z39958": [
   "polyester"
  ],
  "horsefeathers:siltovka-vinny-olive-night_z40527": [
   "bavlna"
- ],
- "horsefeathers:bunda-larra-ii-silver-birch_z38870": [
-  "polyester"
  ],
  "meatfly:snb-ski-ponozky-meatfly-leeway-green-mountains_z122876": [
   "bavlna"
@@ -390,6 +492,68 @@
   "ľan",
   "bavlna"
  ],
+ "bushman:vesta-reika-black": [
+  "polyester"
+ ],
+ "bushman:mikina-devon-burgundy": [
+  "bavlna"
+ ],
+ "bushman:mikina-devon-sandy-brown": [
+  "bavlna"
+ ],
+ "bushman:kosela-ortit-brown": [
+  "bavlna"
+ ],
+ "bushman:tricko-natalie-ii-bsh-lime": [
+  "bavlna"
+ ],
+ "bushman:tricko-natalie-ii-bsh-terracotta": [
+  "bavlna"
+ ],
+ "bushman:tricko-natalie-ii-bsh-yellow": [
+  "bavlna"
+ ],
+ "bushman:tricko-osire-beige": [
+  "bavlna",
+  "viskóza"
+ ],
+ "bushman:mikina-ylva-burgundy": [
+  "bavlna"
+ ],
+ "bushman:saty-kleena-olive": [
+  "bavlna"
+ ],
+ "bushman:penazenka-flipo-green-uni": [],
+ "bushman:penazenka-hipo-green-uni": [],
+ "bushman:tricko-zee-terracotta": [
+  "bavlna"
+ ],
+ "bushman:kupacie-kratasy-gao-green": [
+  "polyester"
+ ],
+ "bushman:mikina-lambert-dark-brown": [
+  "bavlna"
+ ],
+ "bushman:tricko-natalie-ii-old-rose": [
+  "bavlna"
+ ],
+ "bushman:tricko-natalie-ii-yellow": [
+  "bavlna"
+ ],
+ "bushman:nohavice-birsay-stone": [
+  "ľan",
+  "bavlna"
+ ],
+ "bushman:topanky-paws-blue": [
+  "bavlna",
+  "ľan"
+ ],
+ "bushman:tricko-mia-white": [
+  "bavlna"
+ ],
+ "bushman:tricko-elena-beige": [
+  "bavlna"
+ ],
  "sportrysy:northfinder-erma-w-black": [
   "polyester"
  ],
@@ -438,6 +602,32 @@
  "sportrysy:rossignol-outerlimits-insulated-ski-jacket-w-pale-lilac": [
   "nylon"
  ],
+ "horsefeathers:popruh-na-okuliare-tropical_z38294": [],
+ "bushman:tricko-moanda-green": [
+  "bavlna"
+ ],
+ "careofcarl:nn07-sonny-regular-fit-jeans-light-blue-washed": [
+  "bavlna"
+ ],
+ "careofcarl:fred-perry-twin-tipped-t-shirt-dark-airforce-2": [
+  "bavlna"
+ ],
+ "careofcarl:jlindeberg-barry-wr-tech-blazer-moonbeam": [
+  "nylon"
+ ],
+ "careofcarl:fred-perry-taped-track-jacket-rich-brown": [
+  "polyester",
+  "bavlna"
+ ],
+ "careofcarl:les-deux-bouquet-knitted-short-sleeve-shirt-eggnog-white": [
+  "bavlna"
+ ],
+ "horsefeathers:fleecova-mikina-darko-desert-camo_z40226": [
+  "polyester"
+ ],
+ "horsefeathers:bunda-larra-ii-silver-birch_z38870": [
+  "polyester"
+ ],
  "horsefeathers:nakrcnik-lota-mojave-black_z40112": [],
  "horsefeathers:kratasy-macks-black_z14211": [
   "bavlna"
@@ -451,9 +641,6 @@
  "horsefeathers:nohavice-orca-yellow_z41072": [
   "polyester"
  ],
- "horsefeathers:bunda-rheie-snowstorm_z40065": [
-  "polyester"
- ],
  "horsefeathers:mikina-dows-sage_z42092": [
   "bavlna",
   "polyester"
@@ -461,7 +648,7 @@
  "horsefeathers:bunda-seeker-black_z35579": [
   "nylon"
  ],
- "horsefeathers:fleecova-vesta-duval-iceberg-green_z40976": [
+ "horsefeathers:vesta-rogue-chimera_z40968": [
   "polyester"
  ],
  "horsefeathers:mikina-altitude-fossil_z42127": [
@@ -479,9 +666,6 @@
  ],
  "horsefeathers:bunda-gordie-black-iceberg-green_z41060": [
   "polyester"
- ],
- "horsefeathers:bunda-seeker-taupe_z41637": [
-  "nylon"
  ],
  "horsefeathers:bunda-donnie-black-phantom_z41051": [
   "polyester"
@@ -517,214 +701,7 @@
  "horsefeathers:3-vrstvova-bunda-terra-red_z41050": [
   "polyester"
  ],
- "bushman:vesta-reika-black": [
-  "polyester"
- ],
- "bushman:mikina-devon-burgundy": [
-  "bavlna"
- ],
- "bushman:mikina-devon-sandy-brown": [
-  "bavlna"
- ],
- "bushman:kosela-ortit-brown": [
-  "bavlna"
- ],
- "bushman:tricko-natalie-ii-bsh-lime": [
-  "bavlna"
- ],
- "bushman:tricko-natalie-ii-bsh-terracotta": [
-  "bavlna"
- ],
- "bushman:tricko-natalie-ii-bsh-yellow": [
-  "bavlna"
- ],
- "bushman:tricko-osire-beige": [
-  "bavlna",
-  "viskóza"
- ],
- "bushman:mikina-ylva-burgundy": [
-  "bavlna"
- ],
- "bushman:saty-kleena-olive": [
-  "bavlna"
- ],
- "bushman:penazenka-flipo-green-uni": [],
- "bushman:penazenka-hipo-green-uni": [],
- "bushman:tricko-zee-terracotta": [
-  "bavlna"
- ],
- "careofcarl:levis-511-slim-jeans-overnighter": [
-  "bavlna"
- ],
- "careofcarl:knowledgecotton-apparel-printed-linen-mix-shirt-blue": [
-  "viskóza"
- ],
- "careofcarl:jlindeberg-elio-linen-short-sleeve-shirt-bay-green": [
-  "ľan"
- ],
- "careofcarl:samsoe-samsoe-martin-knitted-short-sleeve-shirt-black": [
-  "bavlna",
-  "polyester"
- ],
- "careofcarl:nn07-kay-relaxed-fit-cotton-drawstring-shorts-desert-khaki": [
-  "bavlna"
- ],
- "careofcarl:nn07-theo-linen-trousers-oat": [
-  "ľan"
- ],
- "careofcarl:gant-regular-fit-classic-cargo-shorts-black": [
-  "bavlna"
- ],
- "careofcarl:gant-regular-fit-linen-drawstring-shorts-oat-beige": [
-  "ľan"
- ],
- "careofcarl:goldwin-nylon-wind-shirt-arid-beige": [
-  "nylon"
- ],
- "careofcarl:jlindeberg-joff-linen-drawstring-shorts-navy": [
-  "ľan"
- ],
- "careofcarl:morris-fenix-linen-shorts-dark-blue": [
-  "ľan",
-  "bavlna"
- ],
- "careofcarl:morris-fenix-linen-shorts-khaki-2": [
-  "ľan",
-  "bavlna"
- ],
- "careofcarl:morris-fenix-linen-shorts-off-white": [
-  "ľan",
-  "bavlna"
- ],
- "careofcarl:jlindeberg-donso-geo-printed-resort-shirt-estate-navy": [
-  "bavlna"
- ],
- "careofcarl:samsoe-samsoe-avan-linen-striped-short-sleeve-shirt-black-olive": [
-  "ľan"
- ],
- "careofcarl:nn07-deon-linen-short-sleeve-shirt-oat": [
-  "ľan"
- ],
- "careofcarl:nn07-julio-linen-resort-shirt-black": [
-  "ľan"
- ],
- "careofcarl:nn07-julio-linen-resort-shirt-navy-blue-3": [
-  "ľan"
- ],
- "careofcarl:nn07-julio-linen-resort-shirt-oat-3": [
-  "ľan"
- ],
- "careofcarl:a-days-march-redwood-linen-trousers-black": [
-  "ľan"
- ],
- "careofcarl:a-days-march-redwood-linen-trousers-navy": [
-  "ľan"
- ],
- "careofcarl:knowledgecotton-apparel-relaxed-printed-linen-short-sleeve-shirt-blue": [
-  "ľan"
- ],
- "edwin:soft-washed-6-panel-cap-twill-100-cotton-black-stone-washed-i036545-89-06": [
-  "bavlna"
- ],
- "edwin:japanese-sun-t-shirt-single-jersey-100-cotton-165g-m-black-i025020-89-67": [
-  "bavlna"
- ],
- "edwin:torii-t-shirt-jersey-100-cotton-180g-m-black-i035003-89-00": [
-  "bavlna"
- ],
- "edwin:torii-t-shirt-jersey-100-cotton-180g-m-maritime-blue-i035003-0dm-00": [
-  "bavlna"
- ],
- "edwin:axiom-hoodie-sweat-heavy-brushed-inside-felpa-100-cotton-350g-m-grey-marble-fade-out-i036579-91-5z": [
-  "bavlna"
- ],
- "edwin:high-life-low-levels-t-shirt-single-jersey-100-cotton-160g-m-black-i036610-89-67": [
-  "bavlna"
- ],
- "edwin:ekoda-bath-house-t-shirt-jersey-100-cotton-180g-m-white-i037318-02-67": [
-  "bavlna"
- ],
- "bushman:mikina-lambert-dark-khaki": [
-  "bavlna"
- ],
- "bushman:kupacie-kratasy-gao-green": [
-  "polyester"
- ],
- "bushman:mikina-lambert-dark-brown": [
-  "bavlna"
- ],
- "bushman:tricko-natalie-ii-old-rose": [
-  "bavlna"
- ],
- "bushman:tricko-natalie-ii-yellow": [
-  "bavlna"
- ],
- "bushman:nohavice-birsay-stone": [
-  "ľan",
-  "bavlna"
- ],
- "bushman:topanky-paws-blue": [
-  "bavlna",
-  "ľan"
- ],
- "bushman:tricko-mia-white": [
-  "bavlna"
- ],
- "bushman:tricko-elena-beige": [
-  "bavlna"
- ],
- "careofcarl:morris-douglas-button-down-linen-shirt-pink": [
-  "ľan"
- ],
- "careofcarl:jlindeberg-ellis-border-resort-shirt-glitch-kalamata": [
-  "bavlna",
-  "viskóza"
- ],
- "careofcarl:jlindeberg-simon-knitted-shorts-moonbeam": [
-  "viskóza"
- ],
- "careofcarl:morris-fenix-summer-cord-shorts-khaki": [
-  "bavlna"
- ],
- "careofcarl:nn07-marco-slim-fit-stretch-chinos-black": [
-  "bavlna"
- ],
- "careofcarl:les-deux-liam-aoe-flower-short-sleeve-shirt-black": [
-  "bavlna"
- ],
- "careofcarl:morris-jack-linen-trousers-navy": [
-  "ľan",
-  "polyester"
- ],
- "careofcarl:boss-black-cai-linen-overshirt-white": [
-  "ľan"
- ],
- "careofcarl:morris-fenix-linen-trousers-khaki": [
-  "ľan",
-  "bavlna"
- ],
- "careofcarl:gant-relaxed-fit-seersucker-camp-collar-shirt-light-mustard-yellow": [
-  "bavlna"
- ],
- "careofcarl:fred-perry-twin-tipped-t-shirt-dark-airforce-2": [
-  "bavlna"
- ],
- "careofcarl:jlindeberg-barry-wr-tech-blazer-moonbeam": [
-  "nylon"
- ],
- "careofcarl:jlindeberg-remus-knitted-resort-shirt-skywriting": [
-  "bavlna",
-  "ľan"
- ],
- "careofcarl:morris-jack-linen-trousers-khaki": [
-  "ľan",
-  "polyester"
- ],
- "careofcarl:fred-perry-taped-track-jacket-rich-brown": [
-  "polyester",
-  "bavlna"
- ],
- "careofcarl:les-deux-bouquet-knitted-short-sleeve-shirt-eggnog-white": [
+ "careofcarl:pendleton-blandet-lined-bomber-jacket-sage": [
   "bavlna"
  ],
  "careofcarl:beams-plus-short-sleeve-mesh-knit-polo-navy": [
@@ -739,6 +716,9 @@
  "careofcarl:altea-terry-bowling-shirt-navy": [],
  "careofcarl:fred-perry-taped-track-jacket-ecru-3": [
   "polyester",
+  "bavlna"
+ ],
+ "careofcarl:sunflower-loose-jeans-black-stone": [
   "bavlna"
  ],
  "careofcarl:fred-perry-twin-tipped-t-shirt-ecru-4": [
@@ -870,6 +850,7 @@
   "bavlna"
  ],
  "careofcarl:orlebar-brown-dane-iii-long-leg-swim-shorts-black": [],
+ "careofcarl:arcteryx-norvan-ld-4-trail-sneaker-atmos-solitude": [],
  "careofcarl:fred-perry-hawley-suede-chukka-boot-black": [],
  "careofcarl:fred-perry-hawley-suede-chukka-boot-rich-brown": [],
  "careofcarl:lacoste-wool-knitted-beanie-black": [
@@ -915,9 +896,6 @@
  "careofcarl:fred-perry-twin-tipped-polo-shirt-navy-7": [
   "bavlna"
  ],
- "careofcarl:fred-perry-twin-tipped-polo-shirt-rich-brown": [
-  "bavlna"
- ],
  "careofcarl:stenstroms-knitted-lambswool-crew-neck-dark-grey-melange": [
   "vlna"
  ],
@@ -950,8 +928,9 @@
  ],
  "careofcarl:boss-orange-derrel-wool-cap-black": [],
  "careofcarl:boss-black-hedley-suede-tassle-loafer-dark-beige": [],
- "careofcarl:gant-cuzmo-leather-suede-sneaker-beige-brown": [],
  "careofcarl:amanda-christensen-wool-flannel-8cm-tie-beige": [],
+ "careofcarl:a-days-march-leather-marching-sneaker-white": [],
+ "careofcarl:a-days-march-marching-suede-sneaker-navy-2": [],
  "careofcarl:brioni-cotton-linen-drawstring-shorts-beige": [
   "ľan",
   "bavlna"
@@ -970,6 +949,11 @@
   "polyester",
   "vlna"
  ],
+ "careofcarl:rrl-2-packet-pocket-tee-black": [
+  "bavlna"
+ ],
+ "careofcarl:gant-cuzmo-leather-suede-sneaker-beige-brown": [],
+ "careofcarl:gant-kinzoon-suede-derby-sneaker-espresso-brown-2": [],
  "careofcarl:lacoste-carded-wool-cable-crew-neck-navy-blue": [
   "vlna"
  ],
@@ -999,9 +983,6 @@
   "polyester"
  ],
  "careofcarl:gant-cuzmo-leather-suede-sneaker-port-wine": [],
- "careofcarl:belstaff-outpost-cotton-herringbone-overshirt-pale-stone": [
-  "bavlna"
- ],
  "careofcarl:fred-perry-merino-wool-beanie-navy": [
   "vlna",
   "bavlna"
@@ -1010,7 +991,7 @@
   "vlna",
   "bavlna"
  ],
- "careofcarl:gant-prepdale-leather-chelsea-boot-dark-brown-6": [],
+ "careofcarl:a-days-march-marching-suede-sneaker-chocolate": [],
  "careofcarl:gant-waxed-double-decker-jacket-evening-blue": [
   "bavlna"
  ],
@@ -1018,16 +999,14 @@
   "vlna"
  ],
  "careofcarl:les-deux-suede-sneaker-mole-brown": [],
- "careofcarl:finamore-napoli-milano-slim-royal-oxford-dress-shirt-light-blue-stripe": [
+ "careofcarl:belstaff-signature-half-zip-sweatshirt-black": [
   "bavlna"
  ],
  "careofcarl:jlindeberg-marlon-flannel-shirt-moonbeam": [
   "bavlna"
  ],
+ "careofcarl:gant-prepdale-leather-chelsea-boot-dark-brown-6": [],
  "careofcarl:tiger-of-sweden-travis-wool-half-zip-black": [
-  "vlna"
- ],
- "careofcarl:gant-wool-scarf-evening-blue": [
   "vlna"
  ],
  "careofcarl:nn07-theo-brushed-cotton-trousers-black-multi": [
@@ -1046,6 +1025,9 @@
  ],
  "careofcarl:paul-smith-cashmere-beanie-black-3": [
   "vlna"
+ ],
+ "careofcarl:les-deux-boucle-overshirt-black": [
+  "polyester"
  ],
  "careofcarl:rlx-ralph-lauren-golf-bear-cap-refined-navy": [
   "polyester"
